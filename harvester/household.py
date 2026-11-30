@@ -953,8 +953,9 @@ def write_site() -> list[Path]:
     out = site.OUT if is_live() else ROOT / "_preview"
     out.mkdir(parents=True, exist_ok=True)
     done = []
-    for name, title, fn in ((PAGE_BILLS, "Bills", body_bills), (PAGE_DISC, "Disconnections", body_disconnections)):
-        (out / name).write_text(site.page(title, fn(site), "household", extra_head=STYLE))
+    for name, title, fn, on in ((PAGE_BILLS, "Bills", body_bills, "bills"),
+                                (PAGE_DISC, "Disconnections", body_disconnections, "disconnections")):
+        (out / name).write_text(site.page(title, fn(site), on, extra_head=STYLE))
         done.append(out / name)
         print(f"household: page written to {(out / name).relative_to(ROOT)}"
               + ("" if is_live() else " (preview only: not live until data/reference/household.json says so)"))

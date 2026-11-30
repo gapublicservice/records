@@ -131,9 +131,19 @@ def ghost_nav() -> dict:
 # tools/sun_icons.py writes a .k-<key> class per section into style.css; the
 # Public Service bar, the Records tabs and the band under the header use them.
 # Records is graphite. Ghost's menu items are matched by their address.
-TAB_SUN = {"today": "lastnight", "corrections": "records"}
+TAB_SUN = {"today": "lastnight", "corrections": "records", "bills": "records", "disconnections": "records"}
 SECTIONS = {"dockets": "Dockets", "calendar": "Calendar", "wire": "Wire", "today": "Last night",
-            "regions": "Regions", "positions": "Positions", "legislature": "Legislature", "about": "About"}
+            "regions": "Regions", "positions": "Positions", "bills": "Bills", "disconnections": "Disconnections",
+            "legislature": "Legislature", "about": "About"}
+
+
+def household_live() -> bool:
+    """The Bills and Disconnections tabs show once those pages are live
+    (data/reference/household.json; Paul put them live and in the menu Nov 30, 2026)."""
+    try:
+        return bool(json.loads((ROOT / "data" / "reference" / "household.json").read_text()).get("live"))
+    except (OSError, ValueError):
+        return False
 
 
 def _ps_sun(url: str) -> str:
@@ -189,9 +199,10 @@ def _page(title: str, body: str, on: str, depth: int = 0, extra_head: str = "") 
     up = "../" * depth
     nav = [("index.html", "Search", "search"), ("dockets.html", "Dockets", "dockets"),
            ("calendar.html", "Calendar", "calendar"), ("wire.html", "Wire", "wire"), ("today.html", "Last night", "today"),
-           ("regions.html", "Regions", "regions"), ("positions.html", "Positions", "positions"),
-           ("legislature/index.html", "Legislature", "legislature"),
-           ("about.html", "About", "about")]
+           ("regions.html", "Regions", "regions"), ("positions.html", "Positions", "positions")]
+    if household_live():
+        nav += [("bills.html", "Bills", "bills"), ("disconnections.html", "Disconnections", "disconnections")]
+    nav += [("legislature/index.html", "Legislature", "legislature"), ("about.html", "About", "about")]
     if corrections.enabled():
         nav.append(("corrections.html", "Corrections", "corrections"))
     links = "".join(f'<a href="{up}{h}" class="{"on " if k == on else ""}k-{TAB_SUN.get(k, k)}">{t}</a>' for h, t, k in nav)

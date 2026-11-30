@@ -197,3 +197,15 @@ class BillChangesTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MenuTabsTest(unittest.TestCase):
+    def test_tabs_follow_live_switch(self):
+        from unittest import mock
+        from harvester import site
+        with mock.patch.object(site, "household_live", return_value=True):
+            html_ = site.page("Bills", "<p>x</p>", "bills")
+        self.assertIn('href="bills.html" class="on k-records">Bills</a>', html_)
+        self.assertIn('href="disconnections.html" class="k-records">Disconnections</a>', html_)
+        with mock.patch.object(site, "household_live", return_value=False):
+            self.assertNotIn("disconnections.html", site.page("Search", "<p>x</p>", "search"))
