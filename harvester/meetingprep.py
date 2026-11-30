@@ -149,6 +149,8 @@ def _att_line(att: dict) -> str:
     if tf and (ROOT / tf).exists():
         n = len((ROOT / tf).read_text(errors="replace"))
         where = f"text: {tf} ({n:,} characters)"
+    elif tf:
+        where = f"text: {tf}"  # a sparse checkout without data/text: read it with git show
     else:
         where = "no stored text"
     review = f"; flagged: {att['review']}" if att.get("review") else ""
