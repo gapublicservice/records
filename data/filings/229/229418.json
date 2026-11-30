@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110338,
+      "bytes": 204505,
+      "fetched": "2026-11-30T15:18:37+00:00",
       "name": "20261111_ga_surrender_request_elvs.pdf",
-      "text": "not read yet",
+      "sha256": "7346ca492ba5f772c090bdd79d1b4699f6cc25e9a64b420392a7dd21721f8af2",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229418/110338.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229418/110338"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 229418,
   "filed_date": "2026-11-12",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-11-12",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229418"
 }

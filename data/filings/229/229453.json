@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110375,
+      "bytes": 74341,
+      "fetched": "2026-11-30T15:11:52+00:00",
       "name": "public_dislcosure_-_scana_-_dn_55356_-_p_16_3_-_3rd_qtr_2026_report.zip",
-      "text": "not read yet",
+      "sha256": "cec1dff5300fadbb7c2f5fc167e12ddc51f02ac9560fdc80f7ad05c40974a8e4",
+      "text": "zip (3 read, 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229453/110375.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229453/110375"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229453,
   "filed_date": "2026-11-16",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-11-16",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229453"
 }

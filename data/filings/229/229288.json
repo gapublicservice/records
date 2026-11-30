@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110182,
+      "bytes": 2196601,
+      "fetched": "2026-11-30T15:20:59+00:00",
       "name": "ga_ixc_application_public_version.pdf",
-      "text": "not read yet",
+      "sha256": "ffd5b30659b1fa04b3eb77e34506deecab1a702e4be8d9eec73dc208a05675df",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229288/110182.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229288/110182"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229288,
   "filed_date": "2026-10-29",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-29",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229288"
 }

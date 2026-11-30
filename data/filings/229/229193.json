@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 110108,
+      "bytes": 218519,
+      "fetched": "2026-11-30T15:11:12+00:00",
       "name": "order 32235_XXXXXX_disbursements.docx",
-      "text": "not read yet",
+      "sha256": "b13c84f2d3404191eada2cc2bb7f5cc04384bb3539478ec68c6c3e3ecb6d5052",
+      "text": "docx",
+      "text_file": "data/text/229/229193/110108.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229193/110108"
     },
     {
       "attachment_id": 110109,
+      "bytes": 1032909,
+      "fetched": "2026-11-30T15:11:18+00:00",
       "name": "229193.pdf",
-      "text": "not read yet",
+      "sha256": "b4881ccd377ca2e9e86d4bc1e68dd5baf1d47832907c70e33ede6dc7c55f84bf",
+      "text": "ocr (tesseract; 3 pages)",
+      "text_file": "data/text/229/229193/110109.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229193/110109"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 229193,
   "filed_date": "2026-10-20",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-20",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229193"
 }

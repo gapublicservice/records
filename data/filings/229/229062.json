@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109982,
+      "bytes": 165260,
+      "fetched": "2026-11-30T15:11:26+00:00",
       "name": "DN 42315 Staff's 56th Set of DRs - WP 5.docx",
-      "text": "not read yet",
+      "sha256": "32869686e9ef535b262f2e1d7eacd4dce7a3ee2ca327de36277071262cb6d9f9",
+      "text": "docx",
+      "text_file": "data/text/229/229062/109982.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229062/109982"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229062,
   "filed_date": "2026-10-08",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-08",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229062"
 }

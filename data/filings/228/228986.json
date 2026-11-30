@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109907,
+      "bytes": 618215,
+      "fetched": "2026-11-30T15:11:51+00:00",
       "name": "2024 2025 trs audit final report REDACTED.pdf",
-      "text": "not read yet",
+      "sha256": "bcff425895c58a2d5a34f5448f12e76cebf5105e75096a20f130cd36503260ca",
+      "text": "pdftotext",
+      "text_file": "data/text/228/228986/109907.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228986/109907"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 228986,
   "filed_date": "2026-09-30",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-09-30",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228986"
 }

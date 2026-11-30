@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108641,
+      "bytes": 151611,
+      "fetched": "2026-11-30T15:11:51+00:00",
       "name": "2nd_qtr_2026_gpsc_trs_contributions.pdf",
-      "text": "not read yet",
+      "sha256": "d19bd6be0d4cd5019ec55c20a9b4fc989c29ec7186a7174453893aa19a3e08a4",
+      "text": "pdftotext",
+      "text_file": "data/text/227/227359/108641.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227359/108641"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 227359,
   "filed_date": "2026-07-29",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-07-29",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227359"
 }

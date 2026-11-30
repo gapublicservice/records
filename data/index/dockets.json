@@ -7150,7 +7150,7 @@
     ],
     "contested": false,
     "counties": {
-      "Bulloch": 11,
+      "Bulloch": 12,
       "Troup": 1
     },
     "disagreeing_filers": [],
@@ -7164,6 +7164,7 @@
     "laws_cited": {
       "46-5-165": 1,
       "46-5-166": 1,
+      "46-5-167": 1,
       "515-12-1-.39": 1
     },
     "proceedings": {},
@@ -7171,6 +7172,7 @@
       "Coastal": 11
     },
     "regions_in_text": {
+      "Coastal": 1,
       "Three Rivers": 1
     },
     "units": [
@@ -12337,8 +12339,15 @@
     "filings": 274,
     "first_filed": "2022-09-15",
     "last_filed": "2026-11-24",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-23": 1,
+      "46-2-23.1": 1,
+      "46-4-151": 1
+    },
     "proceedings": {
       "Rate case": "the docket's title says \"Rate Case\""
     },
@@ -12940,7 +12949,9 @@
     "first_filed": "2022-09-30",
     "last_filed": "2026-11-23",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "46-2-23.1": 1
+    },
     "proceedings": {
       "Rate case": "the docket's title says \"Rate Case\""
     },
@@ -19299,7 +19310,9 @@
     "first_filed": "2022-12-30",
     "last_filed": "2026-10-22",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "46-5-30": 1
+    },
     "proceedings": {},
     "regions": {
       "Coastal": 1
@@ -28108,7 +28121,9 @@
     "first_filed": "2023-10-17",
     "last_filed": "2026-11-16",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "46-4-166": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -32098,8 +32113,14 @@
     "filings": 5,
     "first_filed": "2025-05-08",
     "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -32298,8 +32319,12 @@
     "filings": 6,
     "first_filed": "2024-12-11",
     "last_filed": "2026-08-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -33388,8 +33413,12 @@
     "filings": 5,
     "first_filed": "2025-03-19",
     "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -33617,8 +33646,14 @@
     "filings": 5,
     "first_filed": "2025-05-08",
     "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 2,
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-20": 2,
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -33875,8 +33910,14 @@
     "filings": 5,
     "first_filed": "2025-03-19",
     "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 2,
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-20": 2,
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -33891,8 +33932,12 @@
     "filings": 6,
     "first_filed": "2025-03-19",
     "last_filed": "2026-10-02",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -34999,8 +35044,14 @@
     "filings": 5,
     "first_filed": "2025-03-19",
     "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -35047,8 +35098,14 @@
     "filings": 5,
     "first_filed": "2025-03-19",
     "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -37148,8 +37205,24 @@
     "filings": 4,
     "first_filed": "2024-12-18",
     "last_filed": "2026-11-12",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Penalties": 1,
+      "Rate-setting law": 1
+    },
+    "laws_cited": {
+      "46-2-23": 1,
+      "46-2-25": 1,
+      "46-2-25.1": 1,
+      "46-2-25.2": 1,
+      "46-2-25.3": 1,
+      "46-2-91": 1,
+      "46-5-163": 1,
+      "46-5-168": 1,
+      "46-5-251": 1,
+      "46-5-41": 1,
+      "46-5-43": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
@@ -39028,10 +39101,30 @@
     "first_filed": "2025-04-15",
     "last_filed": "2026-11-25",
     "laws": {
-      "Commission powers": 1
+      "Commission powers": 2,
+      "Facility protection rules": 1,
+      "Gas rules": 1,
+      "Penalties": 1
     },
     "laws_cited": {
-      "46-2-23": 1
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-23": 1,
+      "46-2-30": 1,
+      "46-2-53": 1,
+      "46-2-90": 1,
+      "46-2-91": 1,
+      "46-4-1": 1,
+      "46-4-154": 1,
+      "46-4-155": 1,
+      "46-4-158": 1,
+      "46-4-31": 1,
+      "515-7-1-.01": 1,
+      "515-9-1-.01": 1,
+      "515-9-3-.01": 1,
+      "515-9-3-.03": 1,
+      "515-9-6-.01": 1,
+      "515-9-7-.01": 1
     },
     "proceedings": {},
     "regions": {},
@@ -39851,8 +39944,12 @@
     "filings": 2,
     "first_filed": "2026-04-27",
     "last_filed": "2026-07-23",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -40484,8 +40581,12 @@
     "filings": 3,
     "first_filed": "2026-02-23",
     "last_filed": "2026-08-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -40516,8 +40617,12 @@
     "filings": 3,
     "first_filed": "2026-02-23",
     "last_filed": "2026-08-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -40548,8 +40653,12 @@
     "filings": 2,
     "first_filed": "2026-04-27",
     "last_filed": "2026-07-23",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -41155,8 +41264,12 @@
     "filings": 2,
     "first_filed": "2026-04-27",
     "last_filed": "2026-07-23",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -41295,8 +41408,12 @@
     "filings": 2,
     "first_filed": "2026-04-27",
     "last_filed": "2026-07-23",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -41637,8 +41754,12 @@
     "filings": 3,
     "first_filed": "2026-02-23",
     "last_filed": "2026-08-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 2
+    },
+    "laws_cited": {
+      "46-2-91": 2
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -42029,8 +42150,12 @@
     "filings": 2,
     "first_filed": "2026-04-27",
     "last_filed": "2026-07-23",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -42213,8 +42338,12 @@
     "filings": 3,
     "first_filed": "2026-02-23",
     "last_filed": "2026-08-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -51104,7 +51233,9 @@
     "first_filed": "2026-11-09",
     "last_filed": "2026-11-09",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "515-8-1-.05": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},

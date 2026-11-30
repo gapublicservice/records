@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 109963,
+      "bytes": 225244,
+      "fetched": "2026-11-30T15:12:06+00:00",
       "name": "DN 55356 Order Approving 22nd USF Disbursement for Regulated Provider.docx",
-      "text": "not read yet",
+      "sha256": "8b8db22bd3ff6fda72a7dc1a0e894911ccb89b174e9dcae91b40ba2f967d342b",
+      "text": "docx",
+      "text_file": "data/text/229/229040/109963.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229040/109963"
     },
     {
       "attachment_id": 109964,
+      "bytes": 789760,
+      "fetched": "2026-11-30T15:12:11+00:00",
       "name": "229040.pdf",
-      "text": "not read yet",
+      "sha256": "f3215e7b537cf9d842ded916ae50fc303e9d75fb0da83c6d9d85f693b3c9a3b1",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229040/109964.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229040/109964"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 229040,
   "filed_date": "2026-10-06",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-06",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229040"
 }

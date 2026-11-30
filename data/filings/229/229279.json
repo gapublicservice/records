@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 110172,
+      "bytes": 218314,
+      "fetched": "2026-11-30T15:18:47+00:00",
       "name": "DN 56177 ORDER DENYING IN PART AND GRANTING IN PART ATLANTA GAS LIGHT’S MOTION TO DISMISS IN RESPONSE TO SCANA ENERGY MARKETING,.docx",
-      "text": "not read yet",
+      "sha256": "e30f77d8e3480729219f33c7577df7467ab70ad9bd43b3067124c3f218374a6d",
+      "text": "docx",
+      "text_file": "data/text/229/229279/110172.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229279/110172"
     },
     {
       "attachment_id": 110173,
+      "bytes": 1742357,
+      "fetched": "2026-11-30T15:18:56+00:00",
       "name": "229279.pdf",
-      "text": "not read yet",
+      "sha256": "59626b6d8b897b332577ea3c8b6ad0bbb851dd86c3c4aea80f308fea17f231a7",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "data/text/229/229279/110173.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229279/110173"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 229279,
   "filed_date": "2026-10-28",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-28",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229279"
 }

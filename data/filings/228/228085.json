@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 109234,
+      "bytes": 1295371,
+      "fetched": "2026-11-30T15:20:49+00:00",
       "name": "56426 FINAL ORDER.pdf",
-      "text": "not read yet",
+      "sha256": "9dcde0e7a7aa3a7613119f03466603c2f00b23c0f3c4ecbf890869ec145e8c22",
+      "text": "ocr (tesseract; 4 pages), after pdftotext found little text",
+      "text_file": "data/text/228/228085/109234.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228085/109234"
     },
     {
       "attachment_id": 110508,
+      "bytes": 1232689,
+      "fetched": "2026-11-30T15:20:56+00:00",
       "name": "228085 - 56426.pdf",
-      "text": "not read yet",
+      "sha256": "5777ffec0be5864d483bee18025fffdd2d689441ad62a1cd7ab8d9bec926be86",
+      "text": "ocr (tesseract; 4 pages)",
+      "text_file": "data/text/228/228085/110508.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228085/110508"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 228085,
   "filed_date": "2026-08-25",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-08-25",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228085"
 }

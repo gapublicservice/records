@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109981,
+      "bytes": 435167,
+      "fetched": "2026-11-30T15:11:27+00:00",
       "name": "DN 42315 Staff's 55th Set - WP 4 Group.docx",
-      "text": "not read yet",
+      "sha256": "1c20c6f1ace59a9e3a3a4516b85e473d8c75925fb8cad6ae63ec8233a6a58ea8",
+      "text": "docx",
+      "text_file": "data/text/229/229061/109981.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229061/109981"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229061,
   "filed_date": "2026-10-08",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-08",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229061"
 }

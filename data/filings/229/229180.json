@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110091,
+      "bytes": 4427092,
+      "fetched": "2026-11-30T15:20:57+00:00",
       "name": "att_ga_and_comsouth_filed.pdf",
-      "text": "not read yet",
+      "sha256": "aed8f7dd9d6027f45b7b8210c049aeb647e70917afa687c03a529ca07f3ac185",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229180/110091.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229180/110091"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229180,
   "filed_date": "2026-10-19",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-10-19",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229180"
 }

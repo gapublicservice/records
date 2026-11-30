@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108762,
+      "bytes": 246974,
+      "fetched": "2026-11-30T15:11:43+00:00",
       "name": "DN 42959 Staff's 34th Set of DRs - Tariff Revision.docx",
-      "text": "not read yet",
+      "sha256": "c3df92989d6f36341f9b3252c68f1bfa58d635718570926325e5e6bf732d1f70",
+      "text": "docx",
+      "text_file": "data/text/227/227501/108762.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227501/108762"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 227501,
   "filed_date": "2026-08-06",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-08-06",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227501"
 }

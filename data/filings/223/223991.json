@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 106202,
+      "bytes": 878975,
+      "fetched": "2026-11-30T15:18:36+00:00",
       "name": "document 223991 docket 55883.pdf",
-      "text": "not read yet",
+      "sha256": "c62f0bf69ddf3e7ae5d53ad861cf154f6a17b6cedc8795c8f0fee0509740e2c3",
+      "text": "ocr (tesseract; 25 pages)",
+      "text_file": "data/text/223/223991/106202.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223991/106202"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 223991,
   "filed_date": "2025-09-17",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2025-09-17",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=223991"
 }

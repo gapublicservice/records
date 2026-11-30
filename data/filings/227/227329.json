@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108567,
+      "bytes": 3309235,
+      "fetched": "2026-11-30T15:11:49+00:00",
       "name": "rtu_stipulation.zip",
-      "text": "not read yet",
+      "sha256": "654a116e6bf5de22b48333a2470f728b58289b8fdb02549442639cb14756d51d",
+      "text": "zip (5 read)",
+      "text_file": "data/text/227/227329/108567.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227329/108567"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 227329,
   "filed_date": "2026-07-24",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-07-24",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227329"
 }

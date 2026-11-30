@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109316,
+      "bytes": 1245790,
+      "fetched": "2026-11-30T15:11:43+00:00",
       "name": "42959 Final Order.pdf",
-      "text": "not read yet",
+      "sha256": "36aa0d2c6ff674fe93458603c372f00bb8ec66e2f6e96479815e454ac5895874",
+      "text": "ocr (tesseract; 3 pages), after pdftotext found little text",
+      "text_file": "data/text/228/228185/109316.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228185/109316"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 228185,
   "filed_date": "2026-08-27",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-08-27",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228185"
 }

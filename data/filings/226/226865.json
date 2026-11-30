@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 108208,
+      "bytes": 254726,
+      "fetched": "2026-11-30T15:11:29+00:00",
       "name": "DN 42315 Staff Statement of Confirmation 2025 GRAM RTU.docx",
-      "text": "not read yet",
+      "sha256": "0cccda3fa65f8e952245afe5579f86646b268c674747e733c7e24284951af9d4",
+      "text": "docx",
+      "text_file": "data/text/226/226865/108208.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226865/108208"
     },
     {
       "attachment_id": 108209,
+      "bytes": 1195482,
+      "fetched": "2026-11-30T15:11:30+00:00",
       "name": "DN 42315 Staff Statement of Confirmation 2025 GRAM RTU.pdf",
-      "text": "not read yet",
+      "sha256": "6bd2906193b1edd7d087d24eab4f5d7cb38ad3820fdaf7c970d332485cd470a8",
+      "text": "pdftotext",
+      "text_file": "data/text/226/226865/108209.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226865/108209"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 226865,
   "filed_date": "2026-06-15",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-06-15",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226865"
 }

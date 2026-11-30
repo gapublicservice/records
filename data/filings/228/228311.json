@@ -2,22 +2,34 @@
   "attachments": [
     {
       "attachment_id": 109528,
+      "bytes": 76696,
+      "fetched": "2026-11-30T15:12:13+00:00",
       "name": "rp_cost_adjustment_factor_calc_2026_july_pd.zip",
-      "text": "not read yet",
+      "sha256": "a13a854d6a221e65e3176f645742d00715bee13ef8e815023f74b69f6599d799",
+      "text": "zip (3 read, 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/228/228311/109528.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228311/109528"
     },
     {
       "attachment_id": 109530,
+      "bytes": 60081,
+      "fetched": "2026-11-30T15:12:14+00:00",
       "name": "Filing Letter - SCANA - DN 55356- P 3.113 - 2026 July COG True Up Report.docx",
-      "text": "not read yet",
+      "sha256": "ce1bfe05d90fbfd1072d2038eb1223953ecd74684555fc5197f0a81c97d61b3a",
+      "text": "docx",
+      "text_file": "data/text/228/228311/109530.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228311/109530"
     },
     {
       "attachment_id": 109531,
+      "bytes": 56458,
+      "fetched": "2026-11-30T15:12:15+00:00",
       "name": "Filing Letter - SCANA - DN 55356- P 3.113 - 2026 July COG True Up Report.pdf",
-      "text": "not read yet",
+      "sha256": "9f96844127db35af25c0676591282353b3b061ec17f71a17483e6a7c6414b021",
+      "text": "pdftotext",
+      "text_file": "data/text/228/228311/109531.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228311/109531"
     }
@@ -29,7 +41,7 @@
   ],
   "document_id": 228311,
   "filed_date": "2026-09-04",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-09-04",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228311"
 }

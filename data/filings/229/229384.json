@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110313,
+      "bytes": 907857,
+      "fetched": "2026-11-30T15:21:07+00:00",
       "name": "executed_-_license_application_for_tsoe.pdf",
-      "text": "not read yet",
+      "sha256": "9da6e7ffadc42840808897343b64fe599c03590ba367bfc102c9a75bfb0a9f79",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/229/229384/110313.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229384/110313"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229384,
   "filed_date": "2026-11-09",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-11-09",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229384"
 }

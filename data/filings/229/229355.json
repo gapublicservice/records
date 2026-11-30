@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110221,
+      "bytes": 338265,
+      "fetched": "2026-11-30T15:11:36+00:00",
       "name": "DN 42959 - Staff 35th Set of DRs - 2027 GRAM .docx",
-      "text": "not read yet",
+      "sha256": "7b04205d75b121722b053a5e30f586b8b916ba8f551d8eaaf8546a6425e5d26a",
+      "text": "docx",
+      "text_file": "data/text/229/229355/110221.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229355/110221"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229355,
   "filed_date": "2026-11-05",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-11-05",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229355"
 }
