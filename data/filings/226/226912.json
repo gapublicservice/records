@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108256,
+      "bytes": 227371,
+      "fetched": "2026-11-30T15:27:14+00:00",
       "name": "scana_energy_marketing_llcs_reply_to_respondents_opposition_of_emc_natural_gas_inc__and_texican_natural_gas_companys_app-1.zip",
-      "text": "not read yet",
+      "sha256": "5df3b4f3330030d2ecf566928ceaee0d71ad8ac96c3d60b9cd3d8475e15281f3",
+      "text": "zip (2 read)",
+      "text_file": "data/text/226/226912/108256.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226912/108256"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 226912,
   "filed_date": "2026-06-17",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-06-17",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226912"
 }

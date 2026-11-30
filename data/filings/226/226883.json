@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108225,
+      "bytes": 1097731,
+      "fetched": "2026-11-30T15:27:22+00:00",
       "name": "56177_-_true_and_texican_response_to_agl_motion_june_16_2026.pdf",
-      "text": "not read yet",
+      "sha256": "8a0105122a1a75014251136f7dba83fda684e8512fe42785cf99c35413dce67e",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "data/text/226/226883/108225.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226883/108225"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 226883,
   "filed_date": "2026-06-16",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-06-16",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226883"
 }

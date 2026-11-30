@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108134,
+      "bytes": 380975,
+      "fetched": "2026-11-30T15:27:22+00:00",
       "name": "agls_opposition_to_leave_to_intervene.zip",
-      "text": "not read yet",
+      "sha256": "66c8a9757dff9e8fb68d0b1800b943eb553b7be9a3a2b7bc3905ddca6d468edd",
+      "text": "zip (3 read)",
+      "text_file": "data/text/226/226801/108134.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226801/108134"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 226801,
   "filed_date": "2026-06-05",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-06-05",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226801"
 }

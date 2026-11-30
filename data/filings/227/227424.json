@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108662,
+      "bytes": 2870711,
+      "fetched": "2026-11-30T15:27:06+00:00",
       "name": "liberty_tariff.zip",
-      "text": "not read yet",
+      "sha256": "2b8ef28feb473a81ddc348fc3395c3b81767d15f2d806005678362903b58fa55",
+      "text": "zip (30 read)",
+      "text_file": "data/text/227/227424/108662.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227424/108662"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 227424,
   "filed_date": "2026-07-31",
-  "harvested": "2026-11-19",
+  "harvested": "2026-11-30",
   "received_date": "2026-07-31",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227424"
 }
