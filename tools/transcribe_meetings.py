@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Unofficial transcripts of Georgia PSC administrative sessions and committee
-meetings, made on your own computer.
+"""Unofficial transcripts of Georgia PSC administrative sessions, committee
+meetings, public forums, special sessions and hearings, made on your own computer.
 
 YouTube turns away the cloud computers that build Public Service Records, so
 this script does the one step they can't: it reads the Commission's YouTube
@@ -33,6 +33,12 @@ Options:
     --limit 2          do at most this many meetings this run
     --since 2026-10-01 skip meetings before this day
     --model small.en   speech-to-text model (medium.en is more accurate, slower)
+    --held             show passages held back from hearing transcripts
+    --release ID       put one hearing's held passages back on Records, after reading them
+
+Hearing transcripts hold back any passage near words like "trade secret", "closed
+session" or "clear the room". The held text stays on this computer; Records gets
+"[Passage held for review]" in its place until it is released.
 
 It reads YouTube and the public Records repository on GitHub. Without the key
 it uploads nothing and writes files only in ~/.psc-transcripts and the zips it
@@ -80,7 +86,7 @@ NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commissi
 # "PSC Committee Meetings - 03/01/2018", "PSC Public Forum Savannah 9-15-2026". The kind comes from
 # how the title starts (or a regular session joined to a special committee); the date is the
 # first date in the title. Special sessions and special committee meetings are their own kind,
-# "special"; docket hearings and GUFPA hearings don't match.
+# "special", and docket, GUFPA and Rule NISI hearings and oral arguments are "hearing".
 TITLES = [
     ("session", re.compile(r"^(?:PSC\s+)?Administrative\s+Sess(?:ions?|oins)\b"
                            r"|^PSC\s+Special\s+Energy\s+Committee\b.*&\s*(?:PSC\s+)?Administrative\s+Session\b", re.I)),
@@ -88,6 +94,11 @@ TITLES = [
     ("forum", re.compile(r"^(?:PSC\s+)?Public\s+Forums?\b", re.I)),
     ("special", re.compile(r"^(?:PSC\s+)?Special\s+(?:(?:Energy|Telecom)\s+)?"
                            r"(?:Administrative\s+Session|Admin\s+Session|Session|Committee)\b", re.I)),
+    # Hearings: a docket number, GUFPA (Gas Utility... facilities protection), Rule NISI or an oral
+    # argument, with a date. Several can fall on one day, so their id adds the docket (or "gufpa")
+    # and any day or part number: 2025-10-21-hearing-56298-56310-p2.
+    ("hearing", re.compile(r"\b(?:Dockets?|Doc\.?)\s*(?:No\.?|#)?\s*\d{3,6}|\bGUFPA\b|\bRule\s+NISI\b"
+                           r"|\bOral\s+Argument\b|^Hearing\b", re.I)),
 ]
 DATE = re.compile(r"(?<![\d/.-])(\d{1,2})[-/.](\d{1,2})[-/.](\d{4}|\d{2})(?![\d/.-])")
 
@@ -197,6 +208,47 @@ def meeting_of(title: str):
     return None
 
 
+NUMBER = re.compile(r"(?<![\d/.-])\d{4,6}(?![\d/.-])")
+
+
+def kind_of(title: str) -> str | None:
+    """The kind a title names, whether or not it has a date."""
+    t = (title or "").strip()
+    return next((kind for kind, rx in TITLES if rx.search(t)), None)
+
+
+def meeting_id(title: str, date: str | None = None) -> str | None:
+    """The id a stream title gets: 2026-11-17-session, or for a hearing
+    2026-11-12-hearing-57171, 2025-10-21-hearing-56298-56310-p2, 2026-10-21-hearing-gufpa.
+    A hearing whose title has no date takes the date the video was streamed, passed in."""
+    got = meeting_of(title)
+    if got:
+        kind, date = got
+    elif kind_of(title) == "hearing" and date and re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+        kind = "hearing"
+    else:
+        return None
+    if kind != "hearing":
+        return f"{date}-{kind}"
+    t = title or ""
+    tag = []
+    if re.search(r"\bGUFPA\b", t, re.I):
+        tag.append("gufpa")
+    if re.search(r"\bRule\s+NISI\b", t, re.I):
+        tag.append("nisi")
+    for n in NUMBER.findall(t):
+        if not (1990 <= int(n) <= 2040) and n not in tag:
+            tag.append(n)
+    tag = tag[:4] or (["oral"] if re.search(r"\bOral\s+Argument\b", t, re.I) else ["other"])
+    day = re.search(r"\bDay\s*(\d{1,2})\b", t, re.I)
+    part = re.search(r"\b(?:Part|PT)\s*(\d{1,2})\b", t, re.I)
+    if day:
+        tag.append(f"d{int(day.group(1))}")
+    if part:
+        tag.append(f"p{int(part.group(1))}")
+    return f"{date}-hearing-" + "-".join(tag)
+
+
 def on_records() -> set[str]:
     """Meetings Records already has, from the public repository."""
     try:
@@ -227,38 +279,75 @@ def yt_dlp(*args: str, capture: bool = False) -> str:
     return r.stdout if capture else ""
 
 
-def find(since: str, skip: set[str]) -> list[dict]:
-    say("Looking at the Commission's YouTube channel.")
+DATES = HOME / "video-dates.json"
+
+
+def stream_dates(ids: list[str]) -> dict:
+    """The day each video was streamed, for hearings whose title has no date. Looked up once
+    per video and kept in ~/.psc-transcripts/video-dates.json."""
+    try:
+        known = json.loads(DATES.read_text())
+    except (OSError, ValueError):
+        known = {}
+    need = [v for v in ids if v not in known]
+    if need:
+        say(f"Looking up the date of {len(need)} hearing video(s) whose title has no date.")
+        exe = shutil.which("yt-dlp", path=str(env_bin())) or "yt-dlp"
+        r = subprocess.run([exe, "--skip-download", "--no-warnings", "--ignore-errors", "--print",
+                            "%(id)s %(release_date,upload_date)s",
+                            *[f"https://www.youtube.com/watch?v={v}" for v in need]],
+                           capture_output=True, text=True)
+        for line in r.stdout.splitlines():
+            vid, _, day = line.strip().partition(" ")
+            if re.fullmatch(r"\d{8}", day):
+                known[vid] = f"{day[:4]}-{day[4:6]}-{day[6:]}"
+        try:
+            HOME.mkdir(parents=True, exist_ok=True)
+            DATES.write_text(json.dumps(known, indent=1, sort_keys=True) + "\n")
+        except OSError:
+            pass
+    return known
+
+
+def find(since: str, skip: set[str], end: str | None = None, quiet: bool = False) -> list[dict]:
+    if not quiet:
+        say("Looking at the Commission's YouTube channel.")
     # The channel's Live tab is newest first. 120 videos reach back about 18 months; going
     # further back reads the whole list (a few thousand videos, a minute or two).
-    end = "120" if since >= (dt.date.today() - dt.timedelta(days=365)).isoformat() else "5000"
+    if end is None:
+        end = "120" if since >= (dt.date.today() - dt.timedelta(days=365)).isoformat() else "5000"
     out = yt_dlp("--flat-playlist", "--dump-json", "--playlist-end", end, CHANNEL, capture=True)
-    todo, seen, odd = [], set(), []
+    vids = []
     for line in out.splitlines():
         try:
-            v = json.loads(line)
+            vids.append(json.loads(line))
         except json.JSONDecodeError:
             continue
-        got = meeting_of(v.get("title") or "")
-        if not got:
-            odd.append(v.get("title") or "")
+    undated = [v["id"] for v in vids if v.get("id") and not meeting_of(v.get("title") or "")
+               and kind_of(v.get("title") or "") == "hearing"]
+    days = stream_dates(undated) if undated else {}
+    todo, seen, odd = [], set(), []
+    for v in vids:
+        title = v.get("title") or ""
+        mid = meeting_id(title, days.get(v.get("id")))
+        if not mid:
+            odd.append(title)
             continue
         if v.get("live_status") in ("is_live", "is_upcoming"):
             continue
-        kind, date = got
-        mid = f"{date}-{kind}"
+        date, kind = mid[:10], mid[11:].split("-")[0]
         if date < since or mid in skip or mid in seen:
             continue
         seen.add(mid)
-        todo.append({"id": mid, "date": date, "kind": kind, "title": v.get("title"),
+        todo.append({"id": mid, "date": date, "kind": kind, "title": title,
                      "url": f"https://www.youtube.com/watch?v={v['id']}"})
-    if odd and end != "120":
-        say(f"{len(odd)} video(s) on the channel don't look like a session or committee meeting by title "
+    if odd and end == "5000" and not quiet:
+        say(f"{len(odd)} video(s) on the channel don't look like a meeting or hearing by title "
             "and were skipped. A few of them:")
         for t in odd[:15]:
             say("   " + t)
     # Newest first, so the latest meetings are ready to use soonest.
-    todo.sort(key=lambda x: (x["date"], x["kind"]), reverse=True)
+    todo.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
     return todo
 
 
@@ -297,6 +386,44 @@ def decode(path: Path):
     return np.concatenate(parts, axis=1).reshape(-1).astype(np.float32) / 32768.0
 
 
+# Hearing transcripts hold back any passage near words that can mean confidential material
+# (a trade secret, a closed session, clearing the room), from two minutes before to three
+# minutes after. The held text stays on this Mac in held.json, next to the transcript, and
+# Records gets a marker in its place. Paul reads them with --held and puts them back with
+# --release.
+HOLD_WORDS = re.compile(r"trade[\s-]*secrets?|closed\s+(?:session|portion|hearing)|executive\s+session"
+                        r"|clear(?:ed|ing)?\s+the\s+(?:room|courtroom|hearing\s+room)|confidential"
+                        r"|under\s+seal|proprietary|protective\s+(?:order|agreement)|off\s+the\s+record"
+                        r"|in\s+camera|non[\s-]*disclosure", re.I)
+HOLD_TEXT = "[Passage held for review]"
+
+
+def hold(segs: list[dict]) -> tuple[list[dict], list[dict]]:
+    """(segments with held runs replaced by a marker, the held runs)."""
+    hits = [(s["start"], s["end"], m.group(0).lower()) for s in segs for m in [HOLD_WORDS.search(s["text"])] if m]
+    if not hits:
+        return segs, []
+    out, runs, run = [], [], None
+    for s in segs:
+        why = [w for a, b, w in hits if a - 120 <= s["start"] <= b + 180]
+        if why:
+            if run is None:
+                run = {"start": s["start"], "end": s["end"], "why": [], "segments": []}
+            run["end"] = s["end"]
+            run["segments"].append(s)
+            run["why"] = sorted(set(run["why"]) | set(why))
+            continue
+        if run:
+            runs.append(run)
+            out.append({"start": run["start"], "end": run["end"], "text": HOLD_TEXT})
+            run = None
+        out.append(s)
+    if run:
+        runs.append(run)
+        out.append({"start": run["start"], "end": run["end"], "text": HOLD_TEXT})
+    return out, runs
+
+
 def do_one(m: dict, model, model_name: str) -> None:
     with tempfile.TemporaryDirectory(prefix="psc-audio-") as tmp:
         work = Path(tmp)
@@ -319,10 +446,18 @@ def do_one(m: dict, model, model_name: str) -> None:
             if s.start - last >= 300:
                 last = s.start
                 say(f"  {clock(s.start)} of {clock(dur)}")
+        held = []
+        if m["kind"] == "hearing":
+            segs, held = hold(segs)
         rec = {"id": m["id"], "model": f"faster-whisper {model_name}", "language": lang.language,
                "made": now(), "note": NOTE, "segments": segs}
         d = OUT / m["id"]
         d.mkdir(parents=True, exist_ok=True)
+        if held:
+            (d / "held.json").write_text(json.dumps({"id": m["id"], "title": meta["title"],
+                                                     "video": meta["source_page"], "runs": held},
+                                                    indent=1, ensure_ascii=False) + "\n")
+            say(f"Held {len(held)} passage(s) for review; they stay on this Mac. See them with --held.")
         (d / "meta.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n")
         (d / "transcript.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False) + "\n")
         say(f"Done: {m['id']}, {len(segs)} lines. The sound file is deleted.")
@@ -370,10 +505,13 @@ def zip_bytes(mid: str) -> bytes:
     return buf.getvalue()
 
 
-def send(mid: str, key: str) -> bool:
-    """Put one meeting's zip in the Records inbox. True if it is there."""
-    code, body = gh("PUT", f"{INBOX_URL}/{mid}.zip", key,
-                    {"message": f"Transcript {mid} from Paul's computer (unofficial)",
+def send(mid: str, key: str, release: bool = False) -> bool:
+    """Put one meeting's zip in the Records inbox. True if it is there. A release zip
+    replaces the transcript Records already has (used to put held passages back)."""
+    name = f"{mid}.release.zip" if release else f"{mid}.zip"
+    what = "Released passages for" if release else "Transcript"
+    code, body = gh("PUT", f"{INBOX_URL}/{name}", key,
+                    {"message": f"{what} {mid} from Paul's computer (unofficial)",
                      "content": base64.b64encode(zip_bytes(mid)).decode()})
     if code in (200, 201):
         say(f"Sent {mid} to Records. It goes live once GitHub checks it.")
@@ -499,6 +637,52 @@ def uninstall() -> int:
     return 0
 
 
+def show_held() -> int:
+    """Print every passage held back from Records, for Paul to read."""
+    files = sorted(OUT.glob("*/held.json"), reverse=True)
+    if not files:
+        say("Nothing is held. Every transcript went to Records whole.")
+        return 0
+    for f in files:
+        h = json.loads(f.read_text())
+        say(f"\n=== {h['id']}  {h.get('title') or ''}")
+        for r in h["runs"]:
+            link = f"{h.get('video') or ''}&t={int(r['start'])}s" if h.get("video") else ""
+            say(f"--- {clock(r['start'])} to {clock(r['end'])}  (words: {', '.join(r['why'])})  {link}")
+            for seg in r["segments"]:
+                say("  " + seg["text"])
+    say("\nTo put a meeting's held passages back on Records: "
+        "python3 transcribe_meetings.py --release <id>")
+    return 0
+
+
+def release(mid: str) -> int:
+    """Put a meeting's held passages back into its transcript and send it to Records."""
+    f = OUT / mid / "held.json"
+    if not f.exists():
+        say(f"Nothing is held for {mid}. (Ids with held passages: "
+            + (", ".join(p.parent.name for p in OUT.glob("*/held.json")) or "none") + ")")
+        return 1
+    runs = {(r["start"], r["end"]): r["segments"] for r in json.loads(f.read_text())["runs"]}
+    tf = OUT / mid / "transcript.json"
+    tr = json.loads(tf.read_text())
+    segs = []
+    for seg in tr["segments"]:
+        back = runs.get((seg["start"], seg["end"])) if seg["text"] == HOLD_TEXT else None
+        segs.extend(back if back else [seg])
+    tr["segments"] = segs
+    tf.write_text(json.dumps(tr, indent=1, ensure_ascii=False) + "\n")
+    key = github_key()
+    if not key:
+        say("No saved GitHub key on this Mac, so it couldn't be sent. Run with --install first.")
+        return 1
+    if send(mid, key, release=True):
+        f.rename(f.with_name("held.released.json"))
+        say(f"{mid} goes back to Records whole once GitHub checks it.")
+        return 0
+    return 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--since", default="2026-07-01")
@@ -506,10 +690,16 @@ def main() -> int:
     ap.add_argument("--model", default="small.en")
     ap.add_argument("--install", action="store_true", help="run it automatically on this Mac")
     ap.add_argument("--uninstall", action="store_true", help="stop running it automatically")
+    ap.add_argument("--held", action="store_true", help="show passages held back from hearing transcripts")
+    ap.add_argument("--release", metavar="ID", help="put one meeting's held passages back on Records")
     ap.add_argument("--auto", action="store_true", help=argparse.SUPPRESS)
     a = ap.parse_args()
     if a.uninstall:
         return uninstall()
+    if a.held:
+        return show_held()
+    if a.release:
+        return release(a.release.strip())
     if not in_env() or not os.environ.get("PSC_TRANSCRIPTS_READY"):
         setup()
         return 0
@@ -539,7 +729,7 @@ def main() -> int:
     if a.limit:
         todo = todo[:a.limit]
     if not todo and not waiting:
-        say("Records already has every session and committee meeting. Nothing to do.")
+        say("Records already has every meeting and hearing. Nothing to do.")
         return 0
     if todo:
         say(f"{len(todo)} meeting(s) to transcribe: " + ", ".join(m["id"] for m in todo))
@@ -581,12 +771,22 @@ def main() -> int:
             if a.limit and done_n >= a.limit:
                 break
             # Look again after each meeting, so one posted while older ones are being
-            # worked through goes next instead of waiting behind them.
+            # worked through goes next instead of waiting behind them. Only the newest 30
+            # videos: anything older is already on the list.
+            todo = [t for t in todo if t["id"] not in tried]
             try:
-                todo = find(a.since, have | {p.parent.name for p in OUT.glob("*/transcript.json")} | tried)
+                skip = have | {p.parent.name for p in OUT.glob("*/transcript.json")} | tried
+                fresh = [t for t in find(a.since, skip, end="30", quiet=True)
+                         if t["id"] not in {x["id"] for x in todo}]
+                if fresh:
+                    say("New on the channel since this run started: " + ", ".join(t["id"] for t in fresh))
+                todo = sorted(fresh + todo, key=lambda x: (x["date"], x["id"]), reverse=True)
             except Exception as err:
                 say(f"Couldn't look at the channel again ({err}); going on with the list I have.")
-                todo = [t for t in todo if t["id"] not in tried]
+    held = sorted(p.parent.name for p in OUT.glob("*/held.json"))
+    if held:
+        say(f"{len(held)} hearing transcript(s) have passages held back for your review: "
+            + ", ".join(held) + ". Read them with: python3 transcribe_meetings.py --held")
     ids = sorted({p.parent.name for p in OUT.glob("*/transcript.json")} - have - set(sent))
     if key and not ids:
         say(f"All done. {len(sent)} transcript(s) sent to Records this run." if sent else "Nothing new this run.")

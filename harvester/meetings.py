@@ -1,9 +1,12 @@
 """Unofficial transcripts of Commission administrative sessions and committee
 meetings, made by speech-to-text from the Commission's own YouTube stream.
 
-Hearings are left out: the Commission files a court reporter's transcript for
-each hearing in its docket, and that is the record. Sessions and committee
-meetings get no filed transcript, so this is the only text of what was said.
+Sessions and committee meetings get no filed transcript, so this is the only
+text of what was said. Hearings have a court reporter's transcript in the
+docket, which is the record; these are a quicker, searchable stand-in. A hearing
+transcript comes with any passage near words like "trade secret" or "closed
+session" held back on Paul's computer, and "take" refuses one that wasn't.
+The site doesn't list hearing transcripts until site.HEARING_TRANSCRIPTS_ON.
 
     python -m harvester.meetings find [--since 2026-07-01] [--limit 3]
     python -m harvester.meetings pull <youtube url> --date 2026-11-17 --kind session
@@ -47,7 +50,7 @@ NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commissi
 # "PSC Committee Meetings - 03/01/2018", "PSC Public Forum Savannah 9-15-2026". The kind comes from
 # how the title starts (or a regular session joined to a special committee); the date is the
 # first date in the title. Special sessions and special committee meetings are their own kind,
-# "special"; docket hearings and GUFPA hearings don't match.
+# "special", and docket, GUFPA and Rule NISI hearings and oral arguments are "hearing".
 TITLES = [
     ("session", re.compile(r"^(?:PSC\s+)?Administrative\s+Sess(?:ions?|oins)\b"
                            r"|^PSC\s+Special\s+Energy\s+Committee\b.*&\s*(?:PSC\s+)?Administrative\s+Session\b", re.I)),
@@ -55,6 +58,11 @@ TITLES = [
     ("forum", re.compile(r"^(?:PSC\s+)?Public\s+Forums?\b", re.I)),
     ("special", re.compile(r"^(?:PSC\s+)?Special\s+(?:(?:Energy|Telecom)\s+)?"
                            r"(?:Administrative\s+Session|Admin\s+Session|Session|Committee)\b", re.I)),
+    # Hearings: a docket number, GUFPA (Gas Utility... facilities protection), Rule NISI or an oral
+    # argument, with a date. Several can fall on one day, so their id adds the docket (or "gufpa")
+    # and any day or part number: 2025-10-21-hearing-56298-56310-p2.
+    ("hearing", re.compile(r"\b(?:Dockets?|Doc\.?)\s*(?:No\.?|#)?\s*\d{3,6}|\bGUFPA\b|\bRule\s+NISI\b"
+                           r"|\bOral\s+Argument\b|^Hearing\b", re.I)),
 ]
 DATE = re.compile(r"(?<![\d/.-])(\d{1,2})[-/.](\d{1,2})[-/.](\d{4}|\d{2})(?![\d/.-])")
 
@@ -77,6 +85,47 @@ def meeting_of(title: str) -> tuple[str, str] | None:
     return None
 
 
+NUMBER = re.compile(r"(?<![\d/.-])\d{4,6}(?![\d/.-])")
+
+
+def kind_of(title: str) -> str | None:
+    """The kind a title names, whether or not it has a date."""
+    t = (title or "").strip()
+    return next((kind for kind, rx in TITLES if rx.search(t)), None)
+
+
+def meeting_id(title: str, date: str | None = None) -> str | None:
+    """The id a stream title gets: 2026-11-17-session, or for a hearing
+    2026-11-12-hearing-57171, 2025-10-21-hearing-56298-56310-p2, 2026-10-21-hearing-gufpa.
+    A hearing whose title has no date takes the date the video was streamed, passed in."""
+    got = meeting_of(title)
+    if got:
+        kind, date = got
+    elif kind_of(title) == "hearing" and date and re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
+        kind = "hearing"
+    else:
+        return None
+    if kind != "hearing":
+        return f"{date}-{kind}"
+    t = title or ""
+    tag = []
+    if re.search(r"\bGUFPA\b", t, re.I):
+        tag.append("gufpa")
+    if re.search(r"\bRule\s+NISI\b", t, re.I):
+        tag.append("nisi")
+    for n in NUMBER.findall(t):
+        if not (1990 <= int(n) <= 2040) and n not in tag:
+            tag.append(n)
+    tag = tag[:4] or (["oral"] if re.search(r"\bOral\s+Argument\b", t, re.I) else ["other"])
+    day = re.search(r"\bDay\s*(\d{1,2})\b", t, re.I)
+    part = re.search(r"\b(?:Part|PT)\s*(\d{1,2})\b", t, re.I)
+    if day:
+        tag.append(f"d{int(day.group(1))}")
+    if part:
+        tag.append(f"p{int(part.group(1))}")
+    return f"{date}-hearing-" + "-".join(tag)
+
+
 def mid(date: str, kind: str) -> str:
     return f"{date}-{kind}"
 
@@ -92,11 +141,11 @@ def find(since: str, limit: int) -> list[dict]:
     todo = []
     for line in out.splitlines():
         v = json.loads(line)
-        got = meeting_of(v.get("title") or "")
-        if not got:
+        vid = meeting_id(v.get("title") or "")
+        if not vid:
             continue
-        kind, date = got
-        if date < since or done(mid(date, kind)) or v.get("live_status") in ("is_live", "is_upcoming"):
+        date, kind = vid[:10], vid[11:].split("-")[0]
+        if date < since or done(vid) or v.get("live_status") in ("is_live", "is_upcoming"):
             continue
         todo.append({"url": f"https://www.youtube.com/watch?v={v['id']}", "date": date, "kind": kind,
                      "title": v.get("title")})
@@ -140,7 +189,14 @@ def transcribe(vid: str, work: Path, model: str) -> dict:
     return rec
 
 
-ID = re.compile(r"^(\d{4}-\d{2}-\d{2})-(session|committee|forum|special)$")
+# The same words tools/transcribe_meetings.py holds back from hearing transcripts.
+HOLD_WORDS = re.compile(r"trade[\s-]*secrets?|closed\s+(?:session|portion|hearing)|executive\s+session"
+                        r"|clear(?:ed|ing)?\s+the\s+(?:room|courtroom|hearing\s+room)|confidential"
+                        r"|under\s+seal|proprietary|protective\s+(?:order|agreement)|off\s+the\s+record"
+                        r"|in\s+camera|non[\s-]*disclosure", re.I)
+HOLD_TEXT = "[Passage held for review]"
+
+ID = re.compile(r"^(\d{4}-\d{2}-\d{2})-(session|committee|forum|special|hearing)(?:-[a-z0-9]+)*$")
 YT = re.compile(r"^https://www\.youtube\.com/watch\?v=[\w-]{6,20}$")
 META_KEYS = ("id", "date", "kind", "source_page", "title", "duration", "audio_file", "audio_sha256",
              "pulled", "made_with")
@@ -156,8 +212,8 @@ def _check(mid: str, meta: dict, tr: dict) -> str | None:
         return "its files name another meeting"
     if meta.get("date") != m.group(1) or meta.get("kind") != m.group(2):
         return "its date or kind doesn't match its name"
-    if meeting_of(meta.get("title") or "") != (m.group(2), m.group(1)):
-        return "its video title isn't that session, committee meeting, public forum or special meeting"
+    if meeting_id(meta.get("title") or "", meta.get("date")) != mid:
+        return "its video title isn't that meeting or hearing"
     if not YT.match(meta.get("source_page") or ""):
         return "its video address isn't a plain YouTube watch page"
     if not re.fullmatch(r"[0-9a-f]{64}", meta.get("audio_sha256") or ""):
@@ -195,6 +251,10 @@ def take(zpath: Path, replace: bool = False) -> list[str]:
             continue
         if done(mid) and not replace:
             print(f"skip {mid}: already on Records")
+            continue
+        if (meta.get("kind") == "hearing" and not replace
+                and any(HOLD_WORDS.search(s["text"]) for s in tr["segments"] if s["text"] != HOLD_TEXT)):
+            print(f"skip {mid}: a passage near confidential words wasn't held for review")
             continue
         clean_meta = {k: meta[k] for k in META_KEYS if k in meta}
         clean_tr = {k: tr[k] for k in TR_KEYS if k in tr}

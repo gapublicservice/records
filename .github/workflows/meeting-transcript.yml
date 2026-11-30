@@ -1,7 +1,7 @@
 name: Meeting transcript
 
-# Unofficial transcripts of Commission administrative sessions and committee
-# meetings. YouTube turns away GitHub's runners, so the transcripts are made on
+# Unofficial transcripts of Commission administrative sessions, committee
+# meetings, public forums, special sessions and hearings. YouTube turns away GitHub's runners, so the transcripts are made on
 # Paul's own computer by tools/transcribe_meetings.py, which uploads one zip
 # per meeting to inbox/transcripts/. This job checks each zip with
 # "python -m harvester.meetings take" (meeting id, video title, plain YouTube
@@ -36,7 +36,13 @@ jobs:
           [ ${#zips[@]} -gt 0 ] || { echo "Inbox is empty."; exit 0; }
           for z in "${zips[@]}"; do
             echo "== $z"
-            python -m harvester.meetings take "$z"
+            # A *.release.zip puts back passages held from a hearing transcript, so it
+            # replaces the copy Records already has. Every other zip only adds.
+            if [[ "$z" == *.release.zip ]]; then
+              python -m harvester.meetings take --replace "$z"
+            else
+              python -m harvester.meetings take "$z"
+            fi
           done
           git config user.name "records-harvester"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

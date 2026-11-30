@@ -1045,6 +1045,10 @@ The Commission's file is the official agenda and the one to cite. Layout and num
 
 # Unofficial transcripts of administrative sessions and committee meetings
 # (harvester/meetings.py). Speech-to-text, labeled as such on every page.
+# Hearing transcripts are kept in data/meetings but not listed on the site until the Transcripts
+# page wording that covers them is approved (the page now says hearings aren't here).
+HEARING_TRANSCRIPTS_ON = False
+
 TRANSCRIPT_LAG = ("New administrative sessions and committee meetings are transcribed once a day, "
                   "usually the day after the Commission posts the video. The Commission's video is "
                   "the one to rely on.")
@@ -1265,7 +1269,7 @@ def build():
     agendas = load_agendas()
     cal_meta = _meta("calendar.json")
     agendas_checked = _meta("agendas.json").get("checked")
-    meets = meetings.all_meetings()
+    meets = [m for m in meetings.all_meetings() if HEARING_TRANSCRIPTS_ON or m["kind"] != "hearing"]
     meet_day = meeting_by_day(meets)
     last_nightly = NIGHTLY_AT
     on_agenda = agendas_by_docket(agendas, dockets)
