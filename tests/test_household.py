@@ -126,7 +126,7 @@ SURVEY = """<form id="filterForm" method="get" action="/utilities/electric/resid
 <table><tr><th>Provider</th><th>Charges</th><th>Cents/kWh</th></tr>
 <tr><td>Georgia Power</td><td>$182.93</td><td>$0.1829</td></tr>
 <tr><td>Some EMC</td><td>$140.00</td><td>$0.1400</td></tr>
-<tr><td>Average</td><td>$0.1481</td><td>$148.14</td></tr></table>"""
+<tr><td>Average: $148.14</td><td></td><td>$0.1481</td></tr></table>"""
 
 
 class PagesTest(unittest.TestCase):
@@ -158,9 +158,26 @@ class PagesTest(unittest.TestCase):
     def test_page_builds_with_no_data_and_marks_gaps(self):
         from harvester import site
         b = h.body(site)
-        self.assertIn("Bills and disconnections", b)
+        self.assertIn("What Georgia households pay", b)
+        self.assertIn("Georgia Power residential disconnections", b)
         self.assertIn("[to confirm]", b)
         self.assertIn("Docket 42516", b)
+
+
+class CombinedBillsTest(unittest.TestCase):
+    def test_survey_and_orders_are_marked_apart(self):
+        from harvester import site
+        survey = {"surveys": {"Summer 2026": {"survey": "Summer 2026", "georgia_power": 182.93, "average": None,
+                                              "url": "https://psc.ga.gov/x?s=Summer+2026"}}}
+        changes = [{"effective": "2026-06-01", "change_1000kwh": -4.02, "approx": True, "what": "Fuel and storm",
+                    "sources": [{"document_id": 227445, "docket": 56765}]}]
+        items = h.bill_items(site, survey, changes)
+        self.assertEqual([i["kind"] for i in items], ["order", "survey"])
+        html = h.section_bills(site, survey, changes)
+        self.assertIn(h.KIND_SURVEY, html)
+        self.assertIn(h.KIND_ORDER, html)
+        self.assertIn("−$4.02 (approx.)", html)
+        self.assertIn('data-href="https://psc.ga.gov/x?s=Summer+2026"', html)
 
 
 class BillChangesTest(unittest.TestCase):

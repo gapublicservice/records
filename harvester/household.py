@@ -39,7 +39,8 @@ e = html.escape
 OUT_DIR = DATA / "household"
 REFERENCE = ROOT / "data" / "reference"
 REPORT_DOCKET = 42516
-PAGE = "bills-and-disconnections.html"
+PAGE_BILLS = "bills.html"
+PAGE_DISC = "disconnections.html"
 
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
@@ -440,9 +441,10 @@ def parse_survey(page: bytes | str) -> dict | None:
         if not gp:
             continue
         avg = next((r for r in t if r and r[0].lower().startswith("average")), None)
-        # The average row's first dollar figure can be the cents-per-kWh column;
-        # a month's charge is never under $10, so take the first figure above that.
-        avg_v = next((v for v in (_money(c) for c in (avg or [])[1:]) if v is not None and v >= 10), None)
+        # The page prints the average in the Provider cell ("Average: $137.40")
+        # and the cents-per-kWh figure further along; a month's charge is never
+        # under $10, so take the first figure above that from any cell.
+        avg_v = next((v for v in (_money(c) for c in (avg or [])) if v is not None and v >= 10), None)
         return {"survey": name, "georgia_power": _money(" ".join(gp[1:2]) or " ".join(gp)),
                 "average": avg_v,
                 "providers": sum(1 for r in t if r and _money(" ".join(r[1:2])) is not None
@@ -560,12 +562,25 @@ def fetch() -> int:
         stage = "month page"
         try:
             mp = parse_html(f.get(murl))
-            pdf = next((urllib.parse.urljoin(murl, h) for h, _ in mp.links if h.lower().split("?")[0].endswith(".pdf")), None)
-            if not pdf:
+            files = []
+            for h, _ in mp.links:
+                u = urllib.parse.urljoin(murl, h.strip())
+                if u.lower().split("?")[0].endswith((".pdf", ".xlsx")) and u not in files:
+                    files.append(urllib.parse.quote(u, safe=":/?=&%#~+"))
+            if not files:
                 problems.append(f"{ym}: no table file on the page")
                 continue
             stage = "table file"
-            data = f.get(pdf, max_bytes=20_000_000)
+            data, pdf, tried = None, None, []
+            for u in files:
+                try:
+                    data, pdf = f.get(u, max_bytes=20_000_000), u
+                    break
+                except Exception as ex:
+                    tried.append(f"{u} ({type(ex).__name__} {getattr(ex, 'code', '')})".replace(" )", ")"))
+            if data is None:
+                problems.append(f"{ym}: table file: " + "; ".join(tried))
+                continue
             text, how = extract.text_for(pdf.split("/")[-1], data)
             got = parse_gas_pdf_text(text or "")
             months[ym] = {**got, "page": murl, "pdf": pdf, "read": now,
@@ -578,13 +593,60 @@ def fetch() -> int:
     return 0
 
 
-# --- The page ---------------------------------------------------------------
+# --- The pages ----------------------------------------------------------------
+# Two pages (Paul, Nov 30): bills.html and disconnections.html. Each chart point
+# is a button that shows its figure, what kind of figure it is and its source
+# when pointed at, focused or tapped. The tables underneath carry every figure,
+# so nothing depends on the script.
 
-STYLE = ('<style>.hh h2{margin-top:44px}.hh td.num,.hh th.num{text-align:right;font-variant-numeric:tabular-nums}'
-         '.hh .bars{display:flex;align-items:flex-end;gap:2px;height:140px;margin:16px 0 4px;max-width:820px}'
-         '.hh .bars span{flex:1;background:var(--amber);min-height:1px}.hh .axis{display:flex;justify-content:space-between;'
-         'max-width:820px;font:12px "IBM Plex Mono",monospace;color:var(--muted)}.hh .tc{color:var(--muted)}</style>')
+STYLE = (
+    '<style>.hh h2{margin-top:44px}.hh td.num,.hh th.num{text-align:right;font-variant-numeric:tabular-nums}'
+    '.hh .tc{color:var(--muted)}.hh .pair{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.08em;'
+    'text-transform:uppercase;margin:0 0 18px;display:flex;gap:14px;flex-wrap:wrap}'
+    '.hh .pair a[aria-current]{text-decoration-thickness:3px}'
+    '.hh-chart{position:relative;max-width:860px;margin:18px 0 6px}.hh-chart svg{display:block;width:100%;height:auto;overflow:visible}'
+    '.hh-chart .grid{stroke:var(--line);stroke-width:1}.hh-chart .ax{fill:var(--muted);font:11px "IBM Plex Mono",monospace}'
+    '.hh-chart .s-sum{stroke:var(--amber);stroke-width:2.5;fill:none}.hh-chart .s-win{stroke:var(--ink);stroke-width:1.5;'
+    'stroke-dasharray:4 3;fill:none}.hh-chart .p-sum{fill:var(--amber);stroke:var(--ink);stroke-width:1}'
+    '.hh-chart .p-win{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}.hh-chart .p-ord{fill:var(--ink)}'
+    '.hh-chart .ord-line{stroke:var(--ink);stroke-width:1;stroke-dasharray:2 3}.hh-chart .ord-t{fill:var(--ink);'
+    'font:600 11px "IBM Plex Mono",monospace}.hh-chart .bar{fill:var(--amber)}'
+    '.hh-chart .hv{cursor:pointer;outline:none}.hh-chart .hv:hover,.hh-chart .hv:focus-visible,.hh-chart .hv.on{stroke:var(--ink);stroke-width:2.5}'
+    '.hh-chart .bar.hv:hover,.hh-chart .bar.hv:focus-visible,.hh-chart .bar.on{fill:var(--ink);stroke:none}'
+    '.hh-pop{position:absolute;z-index:5;max-width:300px;background:var(--paper);border:1px solid var(--ink);'
+    'box-shadow:4px 4px 0 var(--amber);padding:10px 12px;font-size:14px;line-height:1.4}'
+    '.hh-pop b{display:block;font-size:15px}.hh-pop .v{font:600 20px/1.2 "Space Grotesk",system-ui,sans-serif;margin:4px 0}'
+    '.hh-pop .tag{margin:4px 0 6px}.hh-pop .src{display:block;margin-top:6px;font-size:13px}'
+    '.hh .key{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin:0 0 6px}'
+    '.hh .key i{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px}'
+    '.hh .key .k-sum{background:var(--amber);border:1px solid var(--ink);border-radius:50%}'
+    '.hh .key .k-win{background:var(--paper);border:1.5px solid var(--ink);border-radius:50%}'
+    '.hh .key .k-ord{background:var(--ink);transform:rotate(45deg) scale(.85)}.hh .key .k-bar{background:var(--amber)}'
+    '.hh .kind{font:500 11px/1 "IBM Plex Mono",monospace;padding:4px 6px;border:1px solid var(--ink);white-space:nowrap}'
+    '.hh .kind.ord{background:var(--ink);color:var(--paper)}.hh .tbl{overflow-x:auto}</style>')
 TO_CONFIRM = '<span class="tc">[to confirm]</span>'
+
+# One small script for both pages: show the pointed-at, focused or tapped
+# point's details beside it; a tap pins it; Escape or a tap elsewhere closes it.
+HOVER_JS = r"""(function(){var c=document.currentScript.previousElementSibling;if(!c||!c.classList.contains('hh-chart'))return;
+var pop=c.querySelector('.hh-pop'),cur=null,pin=false,t=null;
+function esc(x){return String(x).replace(/[&<>"]/g,function(k){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[k]})}
+function show(g,p){clearTimeout(t);if(cur)cur.classList.remove('on');cur=g;pin=!!p;g.classList.add('on');var d=g.dataset,h='<b>'+esc(d.t)+'</b>';
+ if(d.v)h+='<div class="v">'+esc(d.v)+'</div>';if(d.k)h+='<span class="kind'+(d.ko?' ord':'')+'">'+esc(d.k)+'</span>';
+ (d.l||'').split('|').forEach(function(x){if(x)h+='<div>'+esc(x)+'</div>'});
+ if(d.href)h+='<a class="src" target="_blank" rel="noopener" href="'+esc(d.href)+'">'+esc(d.s||'Source')+'</a>';
+ pop.innerHTML=h;pop.hidden=false;var r=g.getBoundingClientRect(),b=c.getBoundingClientRect(),w=pop.offsetWidth,x=r.left-b.left+r.width/2-w/2,y=r.top-b.top-pop.offsetHeight-10;
+ pop.style.left=Math.max(0,Math.min(x,b.width-w))+'px';pop.style.top=(y<0?r.bottom-b.top+10:y)+'px'}
+function hide(){if(cur)cur.classList.remove('on');cur=null;pin=false;pop.hidden=true}
+function later(){clearTimeout(t);if(!pin)t=setTimeout(hide,300)}
+c.addEventListener('mouseover',function(v){var g=v.target.closest('.hv');if(g&&g!==cur&&!pin)show(g,false)});
+c.addEventListener('mouseleave',later);pop.addEventListener('mouseenter',function(){clearTimeout(t)});
+c.addEventListener('focusin',function(v){var g=v.target.closest('.hv');if(g)show(g,pin)});
+c.addEventListener('click',function(v){var g=v.target.closest('.hv');if(!g)return;if(g===cur&&pin)hide();else show(g,true)});
+c.addEventListener('keydown',function(v){var g=v.target.closest('.hv');if(!g)return;if(v.key==='Enter'||v.key===' '){v.preventDefault();show(g,true)}
+ else if(v.key==='ArrowRight'||v.key==='ArrowLeft'){v.preventDefault();var a=[].slice.call(c.querySelectorAll('.hv')),i=a.indexOf(g)+(v.key==='ArrowRight'?1:-1);if(a[i])a[i].focus()}});
+document.addEventListener('click',function(v){if(cur&&!c.contains(v.target))hide()});
+document.addEventListener('keydown',function(v){if(v.key==='Escape'&&cur)hide()});})();"""
 
 
 def _load(name: str) -> dict:
@@ -610,26 +672,33 @@ def _doc(site, doc: int, label: str | None = None) -> str:
     return f'<a href="{site.PSC_DOC}{doc}">{e(label or f"Document {doc}")}</a>'
 
 
-def section_survey(site, data: dict) -> str:
-    rows = sorted((data.get("surveys") or {}).values(), key=lambda s: _survey_key(s["survey"]), reverse=True)
-    head = (f'<h2 id="bill">What a typical Georgia Power bill costs</h2>'
-            f'<p>The Commission\'s Residential Rate Survey prices a month of electricity at '
-            f'{SURVEY_KWH:,} kWh for each provider. Summer surveys use July rates and winter surveys use January rates.</p>')
-    if not rows:
-        return head + f'<p>The survey has not been read into the record yet. {TO_CONFIRM}</p>'
-    trs = "".join(f'<tr><td><a href="{e(s["url"])}">{e(s["survey"])}</a></td>'
-                  f'<td class="num">{"$%.2f" % s["georgia_power"] if s.get("georgia_power") is not None else TO_CONFIRM}</td>'
-                  f'<td class="num">{"$%.2f" % s["average"] if (s.get("average") or 0) >= 10 else ""}</td></tr>'
-                  for s in rows)
-    return head + (f'<table><thead><tr><th>Survey</th><th class="num">Georgia Power, {SURVEY_KWH:,} kWh</th>'
-                   f'<th class="num">Average, all providers surveyed</th></tr></thead><tbody>{trs}</tbody></table>'
-                   + site.copied_note(f"Copied from the Commission's Residential Rate Survey page ({SURVEY_URL}).",
-                                      data.get("read")))
+def _day(iso: str) -> str:
+    d = dt.date.fromisoformat(iso)
+    return f"{d:%b} {d.day}, {d.year}"
+
+
+def _attrs(title, value=None, kind=None, order=False, lines=(), href=None, src=None) -> str:
+    """data- attributes the hover script reads; all plain text, escaped here."""
+    a = {"t": title, "v": value, "k": kind, "ko": "1" if order else None,
+         "l": "|".join(x.replace("|", "/") for x in lines if x), "href": href, "s": src}
+    return " ".join(f'data-{k}="{e(str(v))}"' for k, v in a.items() if v)
+
+
+def _chart(svg: str, label: str) -> str:
+    return (f'<div class="hh-chart"><svg {svg[0]} role="group" aria-label="{e(label)}">{svg[1]}</svg>'
+            '<div class="hh-pop" role="status" aria-live="polite" hidden></div></div>'
+            f'<script>{HOVER_JS}</script>')
 
 
 def _survey_key(name: str) -> tuple:
     m = re.search(r"(summer|winter)\s+(20\d\d)", name or "", re.I)
     return (int(m.group(2)), 1 if m.group(1).lower() == "summer" else 0) if m else (0, 0)
+
+
+def _survey_date(name: str) -> dt.date:
+    """Summer surveys price July rates and winter surveys January rates."""
+    y, summer = _survey_key(name)
+    return dt.date(y, 7 if summer else 1, 1)
 
 
 def load_bill_changes() -> list[dict]:
@@ -639,77 +708,108 @@ def load_bill_changes() -> list[dict]:
         return []
 
 
-def section_changes(site, changes: list[dict]) -> str:
-    head = ('<h2 id="changes">Bill changes the Commission approved</h2>'
-            '<p>Each line is a change to the typical residential bill at 1,000 kWh as the Commission\'s own order states it, '
-            'with the order linked. The parts of the bill (base rates, fuel, storm recovery and other riders) rebuilt from '
-            f'the tariffs are not on this page yet. {TO_CONFIRM}</p>')
-    if not changes:
-        return head
-    trs = []
-    for c in sorted(changes, key=lambda c: c["effective"], reverse=True):
+KIND_SURVEY = "Rate survey: total bill"
+KIND_ORDER = "Commission order: change to the bill"
+
+
+def bill_items(site, survey: dict, changes: list[dict]) -> list[dict]:
+    """The survey totals and the order-stated changes as one dated list, each marked by kind."""
+    items = []
+    for s in (survey.get("surveys") or {}).values():
+        if s.get("georgia_power") is None:
+            continue
+        avg = s.get("average") if (s.get("average") or 0) >= 10 else None
+        items.append({"date": _survey_date(s["survey"]), "kind": "survey", "season": _survey_key(s["survey"])[1],
+                      "title": f'{s["survey"]} rate survey', "amount": s["georgia_power"],
+                      "figure": f'${s["georgia_power"]:.2f}', "what": f"Georgia Power, {SURVEY_KWH:,} kWh a month",
+                      "lines": [f"Georgia Power's charge for {SURVEY_KWH:,} kWh, "
+                                f'{"July" if _survey_key(s["survey"])[1] else "January"} rates',
+                                f"Average of providers surveyed: ${avg:.2f}" if avg else ""],
+                      "href": s["url"], "src": "The Commission's rate survey page",
+                      "sources_html": f'<a href="{e(s["url"])}">Rate survey page</a>'})
+    for c in changes:
         amt = c.get("change_1000kwh")
-        amt_s = ("+" if amt > 0 else "−") + f"${abs(amt):.2f}" if amt is not None else TO_CONFIRM
-        docs = ", ".join(_doc(site, s["document_id"], f'Order, Docket {s["docket"]}') for s in c["sources"])
-        trs.append(f'<tr><td>{e(_day(c["effective"]))}</td><td class="num">{amt_s}{" (approx.)" if c.get("approx") else ""}</td>'
-                   f'<td>{e(c["what"])}</td><td>{docs}</td></tr>')
-    return head + ('<table class="wide"><thead><tr><th>Bills from</th><th class="num">Change a month</th><th>What changed</th>'
-                   f'<th>Source</th></tr></thead><tbody>{"".join(trs)}</tbody></table>')
+        fig = (("+" if amt > 0 else "−") + f"${abs(amt):.2f}" + (" (approx.)" if c.get("approx") else "")) if amt is not None else None
+        first = c["sources"][0]
+        items.append({"date": dt.date.fromisoformat(c["effective"]), "kind": "order", "season": None,
+                      "title": f'Bills from {_day(c["effective"])}', "amount": amt, "figure": fig,
+                      "what": c["what"], "lines": [c["what"], "A month, at 1,000 kWh, as the order states it"],
+                      "href": f'{site.PSC_DOC}{first["document_id"]}', "src": f'Order, Docket {first["docket"]}',
+                      "sources_html": ", ".join(_doc(site, s["document_id"], f'Order, Docket {s["docket"]}')
+                                                for s in c["sources"])})
+    return sorted(items, key=lambda i: i["date"])
 
 
-def _day(iso: str) -> str:
-    d = dt.date.fromisoformat(iso)
-    return f"{d:%b} {d.day}, {d.year}"
+def bills_chart(items: list[dict]) -> str:
+    pts = [i for i in items if i["kind"] == "survey"]
+    if not pts:
+        return ""
+    W, H, L, R, T, B = 820, 330, 52, 18, 16, 64
+    d0 = dt.date(min(i["date"] for i in items).year, 1, 1)
+    d1 = dt.date(max(i["date"] for i in items).year + 1, 1, 1)
+    lo = 20 * int(min(p["amount"] for p in pts) // 20) - 20
+    hi = 20 * int(max(p["amount"] for p in pts) // 20 + 1) + 20
+    plot_b = H - B
+    def x(d): return L + (W - L - R) * (d - d0).days / (d1 - d0).days
+    def y(v): return T + (plot_b - T) * (hi - v) / (hi - lo)
+    g = []
+    for v in range(lo, hi + 1, 20):
+        g.append(f'<line class="grid" x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>'
+                 f'<text class="ax" x="{L - 8}" y="{y(v) + 4:.1f}" text-anchor="end">${v}</text>')
+    for yr in range(d0.year, d1.year):
+        xm = x(dt.date(yr, 7, 1))
+        g.append(f'<text class="ax" x="{xm:.1f}" y="{plot_b + 18}" text-anchor="middle">{yr}</text>'
+                 f'<line class="grid" x1="{x(dt.date(yr, 1, 1)):.1f}" x2="{x(dt.date(yr, 1, 1)):.1f}" y1="{plot_b}" y2="{plot_b + 6}"/>')
+    for season, cls in ((1, "s-sum"), (0, "s-win")):
+        ser = [p for p in pts if p["season"] == season]
+        if len(ser) > 1:
+            g.append(f'<polyline class="{cls}" points="' + " ".join(f'{x(p["date"]):.1f},{y(p["amount"]):.1f}' for p in ser) + '"/>')
+    marks = []
+    band = plot_b + 40
+    g.append(f'<text class="ax" x="{L - 8}" y="{band + 4}" text-anchor="end">orders</text>')
+    for i in items:
+        a = _attrs(i["title"], i["figure"], KIND_SURVEY if i["kind"] == "survey" else KIND_ORDER,
+                   i["kind"] == "order", i["lines"], i["href"], i["src"])
+        if i["kind"] == "survey":
+            marks.append(f'<circle class="hv {"p-sum" if i["season"] else "p-win"}" cx="{x(i["date"]):.1f}" '
+                         f'cy="{y(i["amount"]):.1f}" r="6" tabindex="0" role="button" '
+                         f'aria-label="{e(i["title"])}: {e(i["figure"])}" {a}/>')
+        else:
+            cx = x(i["date"])
+            g.append(f'<line class="ord-line" x1="{cx:.1f}" x2="{cx:.1f}" y1="{T}" y2="{band - 8}"/>')
+            if i["figure"]:
+                g.append(f'<text class="ord-t" x="{cx + 10:.1f}" y="{band + 4}">{e(i["figure"].split(" ")[0])}</text>')
+            marks.append(f'<rect class="hv p-ord" x="{cx - 6:.1f}" y="{band - 6}" width="12" height="12" '
+                         f'transform="rotate(45 {cx:.1f} {band})" tabindex="0" role="button" '
+                         f'aria-label="{e(i["title"])}: {e(i["figure"] or "")}" {a}/>')
+    svg = (f'viewBox="0 0 {W} {H}"', "".join(g) + "".join(marks))
+    return _chart(svg, f"Georgia Power's bill at {SURVEY_KWH:,} kWh in each Commission rate survey, "
+                       "with the bill changes stated in Commission orders. Choose a point for its source.")
 
 
-SHOW = (("disconnections", "Disconnections for nonpayment"),
-        ("reconnections", "Reconnections after disconnection"),
-        ("notices", "Disconnection notices"),
-        ("past_due", "Accounts 30+ days past due"))
-
-
-def section_disconnections(site, data: dict) -> str:
-    months = (data.get("months") or {}).get("residential") or {}
-    head = ('<h2 id="disconnections">Georgia Power residential disconnections</h2>'
-            f'<p>Georgia Power files a bad debt report with the Commission each month in '
-            f'<a href="{site.PSC_DOCKET}{REPORT_DOCKET}">Docket {REPORT_DOCKET}</a>. These are its residential figures, '
-            'month by month. The company\'s reports say figures can change between monthly filings; where a later report '
-            'gives a month a different figure, this page uses the later one.</p>')
-    if not months:
-        n = len(data.get("reports") or [])
-        return head + (f'<p>The reports have not been read into the record yet{f" ({n} found)" if n else ""}. {TO_CONFIRM}</p>')
-    keys = [m for m in sorted(months) if months[m]["values"].get("disconnections") is not None]
-    vals = [months[m]["values"]["disconnections"] for m in keys]
-    chart = ""
-    if vals and max(vals) > 0:
-        top = max(vals)
-        bars = "".join(f'<span style="height:{max(1, round(v / top * 100))}%" title="{_mon(m)}: {v:,}"></span>'
-                       for m, v in zip(keys, vals))
-        chart = (f'<div class="bars" role="img" aria-label="Residential disconnections for nonpayment by month, '
-                 f'{_mon(keys[0])} to {_mon(keys[-1])}">{bars}</div>'
-                 f'<div class="axis"><span>{_mon(keys[0])}</span><span>{_mon(keys[-1])}</span></div>')
-    trs = []
-    for m in sorted(months, reverse=True):
-        v, src = months[m]["values"], months[m]["source"]
-        cells = "".join(f'<td class="num">{_n(v.get(k)) if k in v else ""}</td>' for k, _ in SHOW)
-        label = f"Report filed {_day(src['filed_date'])}" if src.get("filed_date") else None
-        trs.append(f'<tr><td>{_mon(m)}</td>{cells}<td>{_doc(site, src["document_id"], label)}</td></tr>')
-    latest = next((r for r in reversed(data.get("reports") or []) if r.get("notes")), None)
-    notes = ""
-    if latest:
-        items = "".join(f"<li>{e(n.lstrip('* '))}</li>" for n in latest["notes"])
-        notes = (f'<p>Georgia Power\'s latest report ({_doc(site, latest["document_id"], "filed " + _day(latest["filed_date"]))}) '
-                 f'adds these notes to its tables:</p><ul>{items}</ul>')
-    restated = [c for c in data.get("restated") or [] if c["section"] == "residential"
-                and any(k in c["changed"] for k, _ in SHOW)]
-    nmon = len({c["month"] for c in restated})
-    rnote = (f'<p>{nmon} month{"s" if nmon != 1 else ""} had one of these figures changed by a later report.</p>'
-             if restated else "")
-    return head + chart + ('<table class="wide"><thead><tr><th>Month</th>'
-                           + "".join(f'<th class="num">{e(t)}</th>' for _, t in SHOW)
-                           + f'<th>Source</th></tr></thead><tbody>{"".join(trs)}</tbody></table>' + notes + rnote
-                           + site.copied_note("Figures copied from Georgia Power's monthly bad debt reports in Docket 42516.",
-                                              data.get("built")))
+def section_bills(site, survey: dict, changes: list[dict]) -> str:
+    items = bill_items(site, survey, changes)
+    head = ('<h2 id="bill">What a typical Georgia Power bill costs</h2>'
+            f'<p>Two kinds of figures, kept apart and marked. <b>Rate survey</b> figures are the Commission\'s own total for '
+            f'a {SURVEY_KWH:,} kWh month; summer surveys use July rates and winter surveys use January rates. '
+            '<b>Commission order</b> figures are changes to that bill as an order states them, from the date the order '
+            'says bills change. Point at, focus or tap a point to see its figure and source.</p>')
+    if not items:
+        return head + f'<p>The survey has not been read into the record yet. {TO_CONFIRM}</p>'
+    key = ('<p class="key"><span><i class="k-sum"></i>Rate survey, summer</span><span><i class="k-win"></i>Rate survey, winter</span>'
+           '<span><i class="k-ord"></i>Commission order: change to the bill</span></p>')
+    trs = "".join(
+        f'<tr><td>{e(i["title"].replace(" rate survey", "") if i["kind"] == "survey" else _day(i["date"].isoformat()))}</td>'
+        f'<td><span class="kind{" ord" if i["kind"] == "order" else ""}">{"Rate survey" if i["kind"] == "survey" else "Commission order"}</span></td>'
+        f'<td class="num">{e(i["figure"]) if i["figure"] else TO_CONFIRM}</td><td>{e(i["what"])}</td><td>{i["sources_html"]}</td></tr>'
+        for i in reversed(items))
+    table = ('<div class="tbl"><table class="wide"><thead><tr><th>When</th><th>Kind</th><th class="num">Figure</th>'
+             f'<th>What it is</th><th>Source</th></tr></thead><tbody>{trs}</tbody></table></div>')
+    parts = ('<p>The parts of the bill (base rates, fuel, storm recovery and the other riders) are not on this page yet: '
+             f'they have to be rebuilt from Georgia Power\'s tariff sheets, and those are not in the record yet. {TO_CONFIRM}</p>')
+    return (head + key + bills_chart(items) + table + parts
+            + site.copied_note(f"Survey figures copied from the Commission's Residential Rate Survey page ({SURVEY_URL}).",
+                               survey.get("read")))
 
 
 def section_gas(site, data: dict) -> str:
@@ -727,23 +827,116 @@ def section_gas(site, data: dict) -> str:
         f'<td class="num">{"$%.2f" % v["highest"]["bill"] if v.get("highest") else ""}</td>'
         f'<td class="num">{v["marketers"]}</td></tr>' for m, v in rows)
     therms = next((v["therms"] for _, v in rows if v.get("therms")), None)
-    return head + ('<table><thead><tr><th>Month</th><th class="num">AGL base charge</th><th class="num">Lowest typical bill</th>'
-                   f'<th class="num">Highest typical bill</th><th class="num">Marketers listed</th></tr></thead><tbody>{trs}</tbody></table>'
+    return head + ('<div class="tbl"><table><thead><tr><th>Month</th><th class="num">AGL base charge</th><th class="num">Lowest typical bill</th>'
+                   f'<th class="num">Highest typical bill</th><th class="num">Marketers listed</th></tr></thead><tbody>{trs}</tbody></table></div>'
                    + (f'<p>The index prices a typical customer at {therms} therms a month.</p>' if therms else "")
                    + site.copied_note(f"Copied from the Commission's Marketers Pricing Index ({GAS_INDEX_URL}).", data.get("read")))
 
 
+SHOW = (("disconnections", "Disconnections for nonpayment"),
+        ("reconnections", "Reconnections after disconnection"),
+        ("notices", "Disconnection notices"),
+        ("past_due", "Accounts 30+ days past due"))
+
+
+def disconnections_chart(site, months: dict, restated: set) -> str:
+    keys = [m for m in sorted(months) if months[m]["values"].get("disconnections") is not None]
+    vals = [months[m]["values"]["disconnections"] for m in keys]
+    if not vals or max(vals) <= 0:
+        return ""
+    W, H, L, R, T, B = 820, 300, 58, 8, 12, 36
+    step = 10_000
+    top = step * (max(vals) // step + 1)
+    bw = (W - L - R) / len(keys)
+    def y(v): return T + (H - B - T) * (1 - v / top)
+    g = []
+    for v in range(0, top + 1, step):
+        g.append(f'<line class="grid" x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>'
+                 f'<text class="ax" x="{L - 8}" y="{y(v) + 4:.1f}" text-anchor="end">{v // 1000}k</text>')
+    bars = []
+    for i, (m, v) in enumerate(zip(keys, vals)):
+        x = L + i * bw
+        if m.endswith("-01") or i == 0:
+            g.append(f'<text class="ax" x="{x:.1f}" y="{H - B + 18}">{m[:4]}</text>')
+        vv, src = months[m]["values"], months[m]["source"]
+        lines = [f"{t}: {_n(vv[k])}" for k, t in SHOW[1:] if k in vv]
+        if m in restated:
+            lines.append("A later report changed a figure for this month; this is the later one.")
+        a = _attrs(_mon(m), f"{v:,} disconnections", "Georgia Power monthly report", False, lines,
+                   f"{site.PSC_DOC}{src['document_id']}",
+                   f"Report filed {_day(src['filed_date'])}" if src.get("filed_date") else "Report")
+        h = max(1.0, (H - B) - y(v))
+        bars.append(f'<rect class="hv bar" x="{x + bw * .12:.1f}" y="{y(v):.1f}" width="{bw * .76:.1f}" height="{h:.1f}" '
+                    f'tabindex="0" role="button" aria-label="{_mon(m)}: {v:,} disconnections" {a}/>')
+    return _chart((f'viewBox="0 0 {W} {H}"', "".join(g) + "".join(bars)),
+                  f"Georgia Power residential disconnections for nonpayment each month, {_mon(keys[0])} to {_mon(keys[-1])}. "
+                  "Choose a month for its other figures and source.")
+
+
+def section_disconnections(site, data: dict) -> str:
+    months = (data.get("months") or {}).get("residential") or {}
+    head = ('<p>Georgia Power files a bad debt report with the Commission each month in '
+            f'<a href="{site.PSC_DOCKET}{REPORT_DOCKET}">Docket {REPORT_DOCKET}</a>. These are its residential figures, '
+            'month by month. The company\'s reports say figures can change between monthly filings; where a later report '
+            'gives a month a different figure, this page uses the later one.</p>')
+    if not months:
+        n = len(data.get("reports") or [])
+        return head + (f'<p>The reports have not been read into the record yet{f" ({n} found)" if n else ""}. {TO_CONFIRM}</p>')
+    restated = [c for c in data.get("restated") or [] if c["section"] == "residential"
+                and any(k in c["changed"] for k, _ in SHOW)]
+    rmonths = {c["month"] for c in restated}
+    trs = []
+    for m in sorted(months, reverse=True):
+        v, src = months[m]["values"], months[m]["source"]
+        cells = "".join(f'<td class="num">{_n(v.get(k)) if k in v else ""}</td>' for k, _ in SHOW)
+        label = f"Report filed {_day(src['filed_date'])}" if src.get("filed_date") else None
+        trs.append(f'<tr><td>{_mon(m)}</td>{cells}<td>{_doc(site, src["document_id"], label)}</td></tr>')
+    latest = next((r for r in reversed(data.get("reports") or []) if r.get("notes")), None)
+    notes = ""
+    if latest:
+        items = "".join(f"<li>{e(n.lstrip('* '))}</li>" for n in latest["notes"])
+        notes = (f'<p>Georgia Power\'s latest report ({_doc(site, latest["document_id"], "filed " + _day(latest["filed_date"]))}) '
+                 f'adds these notes to its tables:</p><ul>{items}</ul>')
+    rnote = (f'<p>{len(rmonths)} month{"s" if len(rmonths) != 1 else ""} had one of these figures changed by a later report.</p>'
+             if rmonths else "")
+    key = ('<p class="key"><span><i class="k-bar"></i>Residential disconnections for nonpayment, each month</span>'
+           '<span>Point at, focus or tap a month for its other figures and source.</span></p>')
+    return (head + key + disconnections_chart(site, months, rmonths)
+            + '<div class="tbl"><table class="wide"><thead><tr><th>Month</th>'
+            + "".join(f'<th class="num">{e(t)}</th>' for _, t in SHOW)
+            + f'<th>Source</th></tr></thead><tbody>{"".join(trs)}</tbody></table></div>' + notes + rnote
+            + site.copied_note("Figures copied from Georgia Power's monthly bad debt reports in Docket 42516.",
+                               data.get("built")))
+
+
+def _pair(on: str) -> str:
+    a = [(PAGE_BILLS, "Bills"), (PAGE_DISC, "Disconnections")]
+    return '<div class="pair kicker">' + "".join(
+        f'<a target="_self" href="{p}"{" aria-current=\"page\"" if p == on else ""}>{t}</a>' for p, t in a) + "</div>"
+
+
+def body_bills(site) -> str:
+    return ('<div class="hh">' + _pair(PAGE_BILLS)
+            + '<h1>What Georgia households pay for power and gas</h1>'
+            '<p class="lede">Georgia Power\'s typical residential bill in each Commission rate survey, the bill changes the '
+            'Commission\'s orders state, and what natural gas customers pay in the Atlanta Gas Light area. Every figure links '
+            'to the Commission page or filing it comes from.</p>'
+            + section_bills(site, _load("rate-survey.json"), load_bill_changes())
+            + section_gas(site, _load("gas-index.json")) + '</div>')
+
+
+def body_disconnections(site) -> str:
+    return ('<div class="hh">' + _pair(PAGE_DISC)
+            + '<h1>Georgia Power residential disconnections</h1>'
+            '<p class="lede">How many Georgia Power residential customers were disconnected for nonpayment each month since '
+            'April 2020, with reconnections, disconnection notices and accounts past due, from the company\'s own monthly '
+            'reports to the Commission.</p>'
+            + section_disconnections(site, _load("disconnections.json")) + '</div>')
+
+
 def body(site) -> str:
-    return ('<div class="hh"><div class="kicker">Bills and disconnections</div>'
-            '<h1>What households pay, and how many lose service</h1>'
-            '<p class="lede">Georgia Power\'s typical residential bill, the bill changes the Commission approved, '
-            'how many Georgia Power residential customers were disconnected for nonpayment each month, and what '
-            'natural gas customers pay in the Atlanta Gas Light area. Every figure links to the Commission filing or page it comes from.</p>'
-            + section_survey(site, _load("rate-survey.json"))
-            + section_changes(site, load_bill_changes())
-            + section_disconnections(site, _load("disconnections.json"))
-            + section_gas(site, _load("gas-index.json"))
-            + '</div>')
+    """Both pages' bodies, for tests."""
+    return body_bills(site) + body_disconnections(site)
 
 
 def is_live() -> bool:
@@ -753,16 +946,19 @@ def is_live() -> bool:
         return False
 
 
-def write_site() -> Path:
+def write_site() -> list[Path]:
     from . import site
     state = json.loads((DATA / "state.json").read_text()) if (DATA / "state.json").exists() else {}
     site.NIGHTLY_AT, site.STALE = site.copy_status(state)
     out = site.OUT if is_live() else ROOT / "_preview"
     out.mkdir(parents=True, exist_ok=True)
-    (out / PAGE).write_text(site.page("Bills and disconnections", body(site), "household", extra_head=STYLE))
-    print(f"household: page written to {(out / PAGE).relative_to(ROOT)}"
-          + ("" if is_live() else " (preview only: not live until data/reference/household.json says so)"))
-    return out / PAGE
+    done = []
+    for name, title, fn in ((PAGE_BILLS, "Bills", body_bills), (PAGE_DISC, "Disconnections", body_disconnections)):
+        (out / name).write_text(site.page(title, fn(site), "household", extra_head=STYLE))
+        done.append(out / name)
+        print(f"household: page written to {(out / name).relative_to(ROOT)}"
+              + ("" if is_live() else " (preview only: not live until data/reference/household.json says so)"))
+    return done
 
 
 def main(argv=None) -> int:
