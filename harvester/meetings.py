@@ -41,21 +41,32 @@ NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commissi
         "video. It will contain mistakes, and speakers are not identified. Check any "
         "quote against the video at its time mark.")
 
-# Titles as the channel posts them: "PSC Administrative Session 11-17-2026",
-# "PSC Committee Hearings - 11/24/2026".
+# Titles as the channel has posted them since 2018, in many spellings: "PSC Administrative
+# Session 11-17-2026", "PSC Administrative Session - 07.06.2021", "Administrative Session 4-2-2024",
+# "PSC Committee Hearings - 10/15/20", "PSC Committee Hearings & Special Admin Session - 12/12/2024",
+# "PSC Committee Meetings - 03/01/2018", "PSC Public Forum Savannah 9-15-2026". The kind comes from
+# how the title starts (or a regular session joined to a special committee); the date is the
+# first date in the title. Standalone special sessions, hearings and GUFPA hearings don't match.
 TITLES = [
-    ("session", re.compile(r"^PSC Administrative Session\s+(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
-    ("committee", re.compile(r"^PSC Committee Hearings?\s*-?\s*(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
-    ("forum", re.compile(r"^PSC Public Forum\b\D*?(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
+    ("session", re.compile(r"^(?:PSC\s+)?Administrative\s+Sess(?:ions?|oins)\b"
+                           r"|^PSC\s+Special\s+Energy\s+Committee\b.*&\s*(?:PSC\s+)?Administrative\s+Session\b", re.I)),
+    ("committee", re.compile(r"^(?:PSC\s+)?Committee\s+(?:Hearings?|Meetings?)\b", re.I)),
+    ("forum", re.compile(r"^(?:PSC\s+)?Public\s+Forums?\b", re.I)),
 ]
+DATE = re.compile(r"(?<![\d/.-])(\d{1,2})[-/.](\d{1,2})[-/.](\d{4}|\d{2})(?![\d/.-])")
 
 
 def meeting_of(title: str) -> tuple[str, str] | None:
     """(kind, ISO date) for a session or committee stream title, else None."""
+    t = (title or "").strip()
     for kind, rx in TITLES:
-        m = rx.match((title or "").strip())
-        if m:
+        if rx.search(t):
+            m = DATE.search(t)
+            if not m:
+                return None
             mo, d, y = map(int, m.groups())
+            if y < 100:
+                y += 2000
             try:
                 return kind, dt.date(y, mo, d).isoformat()
             except ValueError:

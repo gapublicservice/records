@@ -13,6 +13,22 @@ class MeetingTitles(unittest.TestCase):
         self.assertEqual(meetings.meeting_of("PSC Administrative Session 11-17-2026"), ("session", "2026-11-17"))
         self.assertEqual(meetings.meeting_of("PSC Committee Hearings - 11/24/2026"), ("committee", "2026-11-24"))
         self.assertEqual(meetings.meeting_of("PSC Public Forum Savannah 9-15-2026"), ("forum", "2026-09-15"))
+        for title, want in [
+                ("PSC Administrative Session - 07.06.2021", ("session", "2021-07-06")),
+                ("Administrative Session 4-2-2024", ("session", "2024-04-02")),
+                ("PSC Administrative Sessoins - 08/21/2018", ("session", "2018-08-21")),
+                ("PSC Administrative Session - 10/15/19: Administrative Session", ("session", "2019-10-15")),
+                ("PSC Administrative Session & Docket 29849: GPC 23rd VCM Report - 12.15.2020", ("session", "2020-12-15")),
+                ("PSC Special Energy Committee & Administrative Session 6-16-2026", ("session", "2026-06-16")),
+                ("PSC Committee Hearings - 10/15/20", ("committee", "2020-10-15")),
+                ("PSC Committee Hearings & Special Admin Session - 12/12/2024", ("committee", "2024-12-12")),
+                ("PSC Committee Hearings, Docket No. 44392, Special Administrative Session - 09/01/2022", ("committee", "2022-09-01")),
+                ("PSC Committee Meetings - 03/01/2018", ("committee", "2018-03-01"))]:
+            self.assertEqual(meetings.meeting_of(title), want, title)
+        for title in ["Special Administrative Session 2-29-24", "PSC Special Energy Committee - 12/17/19",
+                      "PSC Committee Hearings, Special Administrative Session Docket 42315/43115, Docket 42744 - Part 2",
+                      "Docket 41607 - Oral Argument & Special Administrative Session"]:
+            self.assertIsNone(meetings.meeting_of(title), title)
         self.assertIsNone(meetings.meeting_of("PSC GUFPA Hearing 10-21-2026"))
         self.assertIsNone(meetings.meeting_of("PSC Docket No. 57171 Hearings 09-01-2026"))
 
