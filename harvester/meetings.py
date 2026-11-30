@@ -6,7 +6,7 @@ text of what was said. Hearings have a court reporter's transcript in the
 docket, which is the record; these are a quicker, searchable stand-in. A hearing
 transcript comes with any passage near words like "trade secret" or "closed
 session" held back on Paul's computer, and "take" refuses one that wasn't.
-The site doesn't list hearing transcripts until site.HEARING_TRANSCRIPTS_ON.
+The site lists hearing transcripts too (site.HEARING_TRANSCRIPTS_ON), with held passages marked.
 
     python -m harvester.meetings find [--since 2026-07-01] [--limit 3]
     python -m harvester.meetings pull <youtube url> --date 2026-11-17 --kind session

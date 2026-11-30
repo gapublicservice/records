@@ -1045,9 +1045,9 @@ The Commission's file is the official agenda and the one to cite. Layout and num
 
 # Unofficial transcripts of administrative sessions and committee meetings
 # (harvester/meetings.py). Speech-to-text, labeled as such on every page.
-# Hearing transcripts are kept in data/meetings but not listed on the site until the Transcripts
-# page wording that covers them is approved (the page now says hearings aren't here).
-HEARING_TRANSCRIPTS_ON = False
+# Hearing transcripts are listed too (Paul approved the page wording Nov 30, 2026). Passages near
+# confidential words are held on the Mac and show as "[Passage held for review]".
+HEARING_TRANSCRIPTS_ON = True
 
 TRANSCRIPT_LAG = ("New administrative sessions and committee meetings are transcribed once a day, "
                   "usually the day after the Commission posts the video. The Commission's video is "
@@ -1127,7 +1127,7 @@ def transcripts_index(meets: list[dict]) -> str:
              f'<tbody>{rows}</tbody></table>' if meets else '<p class="muted">No transcripts yet.</p>')
     return f"""<div class="kicker"><a href="calendar.html">Commission calendar</a></div>
 <h1>Meeting transcripts</h1>
-<p class="lede">Unofficial, machine-made transcripts of the Commission's administrative sessions and committee meetings, starting with July 2026. Hearings are not here: the Commission files a court reporter's transcript of each hearing in its docket.</p>
+<p class="lede">Unofficial, machine-made transcripts of the Commission's administrative sessions, committee meetings, public forums and hearings, going back to 2020. In hearings, passages near words like 'trade secret' are held back until they've been reviewed.</p>
 <div class="note">{TRANSCRIPT_NOTE}</div>
 <p class="copied">{e(TRANSCRIPT_LAG)}</p>
 {table}"""
