@@ -19,6 +19,7 @@ import subprocess
 import tempfile
 import time
 import zipfile
+from collections import Counter
 from xml.etree import ElementTree
 
 from . import guard
@@ -235,7 +236,11 @@ def text_for(name: str, data: bytes) -> tuple[str | None, str]:
 
 
 def zip_text(data: bytes) -> tuple[str | None, str]:
-    parts, skipped, unread = [], 0, 0
+    """Each file inside, by the same rules. Files that could not be read are
+    listed at the end of the text with the reason, and counted by reason in how.
+    When any were held only for want of OCR time, how starts "not read yet" so
+    a later run reads the zip again."""
+    parts, skipped, unread = [], 0, []
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         for info in z.infolist():
             if info.is_dir():
@@ -244,26 +249,39 @@ def zip_text(data: bytes) -> tuple[str | None, str]:
                 skipped += 1
                 continue
             if info.file_size > 50_000_000:
+                unread.append((info.filename, "not read: file too large"))
                 continue
             member = z.read(info)
             if guard.metadata_reason(info.filename, member):
                 skipped += 1
                 continue
-            inner, _ = text_for(info.filename, member)
+            inner, inner_how = text_for(info.filename, member)
             if inner and guard.text_reason(inner)[0]:
                 skipped += 1
                 continue
             if inner:
                 parts.append(f"===== {info.filename} =====\n{inner}")
             else:
-                unread += 1
+                unread.append((info.filename, inner_how or "no text"))
     notes = [f"{len(parts)} read"]
     if unread:
-        notes.append(f"{unread} not read")
+        why = Counter(_short_reason(h) for _, h in unread)
+        notes.append(f"{len(unread)} not read: " + ", ".join(f"{n} {r}" for r, n in why.most_common()))
+        parts.append("===== files in this zip not read =====\n"
+                     + "\n".join(f"{name} ({h})" for name, h in unread))
     if skipped:
         notes.append(f"{skipped} trade-secret-marked files skipped")
-    how = "zip (" + ", ".join(notes) + ")"
+    how = "zip (" + "; ".join(notes) + ")"
+    if any(h.startswith("not read yet") for _, h in unread):
+        how = "not read yet: " + how
     return ("\n\n".join(parts) or None), how
+
+
+def _short_reason(how: str) -> str:
+    """A few words for one unread file: "scanned PDF, OCR time used up", ".xls"."""
+    h = re.sub(r"^(not read( yet)?|failed): ", "", how or "no text")
+    h = h.replace(", OCR time for this run used up", ", OCR time used up")
+    return h[:48]
 
 
 def clean(text: str) -> str:

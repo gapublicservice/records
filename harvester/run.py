@@ -39,7 +39,14 @@ TS_BRACKET_RE = re.compile(r"\[\s*(begin|start)\s+(trade\s+secret|ts)\b", re.I)
 
 # 42516 is the 2019 rate case, where Georgia Power files its monthly bad debt
 # report (disconnections and arrears); harvester/household.py reads it.
-PRIORITY_DOCKETS = {57171, 57243, 56765, 44280, 56002, 56003, 56298, 56310, 56368, 55378, 42516}
+# 32539 is Vogtle, where Georgia Power files its NCCR tariff updates (a part of
+# the residential bill); harvester/household.py will read the bill parts.
+PRIORITY_DOCKETS = {57171, 57243, 56765, 44280, 56002, 56003, 56298, 56310, 56368, 55378, 42516, 32539}
+
+# Filings whose zips hold tariff sheets. Zips read before unread files were
+# listed get read once more on these, so the bill parts can be built.
+TARIFF_RE = re.compile(r"tariff|compliance filing|rate adjustment rider", re.I)
+OLD_ZIP_HOW_RE = re.compile(r"^zip \(\d+ read, \d+ not read[,)]")
 
 
 def today() -> str:
@@ -293,12 +300,14 @@ _RETRY = ("not read: .doc (", "not read: .rtf (", "not read: scanned PDF (OCR to
           "download failed")
 
 
-def needs_text(att: dict) -> bool:
+def needs_text(att: dict, description: str = "") -> bool:
     """True when a public attachment has no stored text that a new read could give."""
     if att.get("trade_secret_marked") or att.get("withheld"):
         return False
     t = att.get("text") or ""
     if t.startswith("not read yet"):
+        return True
+    if OLD_ZIP_HOW_RE.match(t) and TARIFF_RE.search(description or ""):
         return True
     if att.get("text_file"):
         return False
@@ -326,7 +335,7 @@ def retext(args) -> int:
         rec = json.loads(path.read_text())
         if not dockets & set(rec.get("dockets", [])):
             continue
-        if not any(needs_text(a) for a in rec["attachments"]):
+        if not any(needs_text(a, rec.get("description", "")) for a in rec["attachments"]):
             continue
         reread(fetcher, rec)
         done += 1

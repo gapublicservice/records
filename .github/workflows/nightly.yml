@@ -62,7 +62,7 @@ jobs:
         if: always()
         env:
           OCR_BUDGET_SECONDS: "900"
-        run: python -m harvester.run retext 57171 57243 56765 44280 56002 56003 56298 56310 56368 55378
+        run: python -m harvester.run retext 57171 57243 56765 44280 56002 56003 56298 56310 56368 55378 32539
       - name: Tag units, committees, places and disagreements
         if: always()
         run: python -m harvester.tags

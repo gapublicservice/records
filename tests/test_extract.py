@@ -66,6 +66,32 @@ class OldWord(unittest.TestCase):
         self.assertIn("Recommended Final Order", text)
 
 
+class ZipUnread(unittest.TestCase):
+    def _zip(self, files):
+        import io
+        import zipfile
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            for name, data in files.items():
+                z.writestr(name, data)
+        return buf.getvalue()
+
+    def test_unread_files_listed_with_reason(self):
+        data = self._zip({"R-27.txt": "SCHEDULE: R-27", "riders.xls": b"\xd0\xcf\x11\xe0old"})
+        text, how = extract.zip_text(data)
+        self.assertEqual(how, "zip (1 read; 1 not read: 1 .xls)")
+        self.assertIn("SCHEDULE: R-27", text)
+        self.assertIn("riders.xls (not read: .xls)", text)
+
+    def test_ocr_time_used_up_reads_again(self):
+        data = self._zip({"sheet.pdf": b"%PDF-1.4"})
+        with mock.patch.object(extract, "text_for",
+                               return_value=(None, "not read yet: scanned PDF, OCR time for this run used up")):
+            text, how = extract.zip_text(data)
+        self.assertTrue(how.startswith("not read yet: zip (0 read; 1 not read: 1 scanned PDF, OCR time used up)"))
+        self.assertTrue(needs_text({"text": how, "text_file": "data/text/x.txt"}))
+
+
 class ReadAgain(unittest.TestCase):
     def test_needs_text(self):
         self.assertTrue(needs_text({"text": "not read yet"}))
@@ -78,6 +104,12 @@ class ReadAgain(unittest.TestCase):
         self.assertFalse(needs_text({"text": "not read: .doc, antiword and catdoc could not read it"}))
         self.assertFalse(needs_text({"text": "not read yet", "trade_secret_marked": True}))
         self.assertFalse(needs_text({"text": "not stored: x", "withheld": "x"}))
+        # Tariff zips read before unread files were listed get one more read.
+        old = {"text": "zip (6 read, 86 not read)", "text_file": "data/text/x.txt"}
+        self.assertTrue(needs_text(old, "2022 Rate Case Compliance Filing 10-1-2024"))
+        self.assertTrue(needs_text(old, "FCR-27 - Temporary Rate Adjustment Riders"))
+        self.assertFalse(needs_text(old, "STF-PIA-24 Data Request Responses"))
+        self.assertFalse(needs_text(dict(old, text="zip (6 read; 86 not read: 86 .xls)"), "Storm Damage Recovery Tariffs"))
 
 
 class Choose(unittest.TestCase):
