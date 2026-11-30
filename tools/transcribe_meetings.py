@@ -212,15 +212,21 @@ def yt_dlp(*args: str, capture: bool = False) -> str:
 
 def find(since: str, skip: set[str]) -> list[dict]:
     say("Looking at the Commission's YouTube channel.")
-    out = yt_dlp("--flat-playlist", "--dump-json", "--playlist-end", "120", CHANNEL, capture=True)
-    todo, seen = [], set()
+    # The channel's Live tab is newest first. 120 videos reach back about 18 months; going
+    # further back reads the whole list (a few thousand videos, a minute or two).
+    end = "120" if since >= (dt.date.today() - dt.timedelta(days=365)).isoformat() else "5000"
+    out = yt_dlp("--flat-playlist", "--dump-json", "--playlist-end", end, CHANNEL, capture=True)
+    todo, seen, odd = [], set(), []
     for line in out.splitlines():
         try:
             v = json.loads(line)
         except json.JSONDecodeError:
             continue
         got = meeting_of(v.get("title") or "")
-        if not got or v.get("live_status") in ("is_live", "is_upcoming"):
+        if not got:
+            odd.append(v.get("title") or "")
+            continue
+        if v.get("live_status") in ("is_live", "is_upcoming"):
             continue
         kind, date = got
         mid = f"{date}-{kind}"
@@ -229,6 +235,11 @@ def find(since: str, skip: set[str]) -> list[dict]:
         seen.add(mid)
         todo.append({"id": mid, "date": date, "kind": kind, "title": v.get("title"),
                      "url": f"https://www.youtube.com/watch?v={v['id']}"})
+    if odd and end != "120":
+        say(f"{len(odd)} video(s) on the channel don't look like a session or committee meeting by title "
+            "and were skipped. A few of them:")
+        for t in odd[:15]:
+            say("   " + t)
     # Newest first, so the latest meetings are ready to use soonest.
     todo.sort(key=lambda x: (x["date"], x["kind"]), reverse=True)
     return todo
