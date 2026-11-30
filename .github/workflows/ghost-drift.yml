@@ -1,0 +1,34 @@
+name: Ghost drift check
+
+# Read only. Compares each Public Service post on Ghost with the copy we last
+# saved (ghost_copies/), so a hand edit made in Ghost Admin is never overwritten
+# without notice (Paul, Nov 30, 2026: "3", both guards).
+# Nightly: checks every post and fails if any differs.
+# By hand (or before a save): give the slugs to check.
+on:
+  schedule:
+    - cron: "23 2 * * *"   # 9:23 PM Eastern (EST)
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Post slugs to check, space separated (blank checks all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare live posts with saved copies
+        env:
+          GHOST_ADMIN_KEY: ${{ secrets.GHOST_ADMIN_KEY }}
+          SLUGS: ${{ inputs.slugs }}
+        run: python -m alerts.drift $SLUGS
