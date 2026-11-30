@@ -12,6 +12,7 @@ class MeetingTitles(unittest.TestCase):
     def test_titles(self):
         self.assertEqual(meetings.meeting_of("PSC Administrative Session 11-17-2026"), ("session", "2026-11-17"))
         self.assertEqual(meetings.meeting_of("PSC Committee Hearings - 11/24/2026"), ("committee", "2026-11-24"))
+        self.assertEqual(meetings.meeting_of("PSC Public Forum Savannah 9-15-2026"), ("forum", "2026-09-15"))
         self.assertIsNone(meetings.meeting_of("PSC GUFPA Hearing 10-21-2026"))
         self.assertIsNone(meetings.meeting_of("PSC Docket No. 57171 Hearings 09-01-2026"))
 

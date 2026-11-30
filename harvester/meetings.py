@@ -46,6 +46,7 @@ NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commissi
 TITLES = [
     ("session", re.compile(r"^PSC Administrative Session\s+(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
     ("committee", re.compile(r"^PSC Committee Hearings?\s*-?\s*(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
+    ("forum", re.compile(r"^PSC Public Forum\b\D*?(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
 ]
 
 
@@ -125,7 +126,7 @@ def transcribe(vid: str, work: Path, model: str) -> dict:
     return rec
 
 
-ID = re.compile(r"^(\d{4}-\d{2}-\d{2})-(session|committee)$")
+ID = re.compile(r"^(\d{4}-\d{2}-\d{2})-(session|committee|forum)$")
 YT = re.compile(r"^https://www\.youtube\.com/watch\?v=[\w-]{6,20}$")
 META_KEYS = ("id", "date", "kind", "source_page", "title", "duration", "audio_file", "audio_sha256",
              "pulled", "made_with")
@@ -142,7 +143,7 @@ def _check(mid: str, meta: dict, tr: dict) -> str | None:
     if meta.get("date") != m.group(1) or meta.get("kind") != m.group(2):
         return "its date or kind doesn't match its name"
     if meeting_of(meta.get("title") or "") != (m.group(2), m.group(1)):
-        return "its video title isn't that session or committee meeting"
+        return "its video title isn't that session, committee meeting or public forum"
     if not YT.match(meta.get("source_page") or ""):
         return "its video address isn't a plain YouTube watch page"
     if not re.fullmatch(r"[0-9a-f]{64}", meta.get("audio_sha256") or ""):
@@ -214,7 +215,7 @@ def main(argv=None) -> int:
     f = sub.add_parser("find"); f.add_argument("--since", default="2026-07-01")
     f.add_argument("--limit", type=int, default=3)
     p = sub.add_parser("pull"); p.add_argument("url"); p.add_argument("--date", required=True)
-    p.add_argument("--kind", choices=["session", "committee"], required=True)
+    p.add_argument("--kind", choices=["session", "committee", "forum"], required=True)
     p.add_argument("--work", default="_audio")
     t = sub.add_parser("transcribe"); t.add_argument("--id", required=True)
     t.add_argument("--work", default="_audio"); t.add_argument("--model", default="small.en")

@@ -77,6 +77,7 @@ NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commissi
 TITLES = [
     ("session", re.compile(r"^PSC Administrative Session\s+(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
     ("committee", re.compile(r"^PSC Committee Hearings?\s*-?\s*(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
+    ("forum", re.compile(r"^PSC Public Forum\b\D*?(\d{1,2})[-/](\d{1,2})[-/](\d{4})\s*$", re.I)),
 ]
 
 
