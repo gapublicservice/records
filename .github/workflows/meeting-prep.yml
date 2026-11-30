@@ -1,0 +1,55 @@
+name: Meeting prep
+
+# The afternoon before a meeting: re-read the Commission calendar and agendas
+# (agendas often appear less than a day ahead), look for filings made since
+# the midday check, and read the Staff reports, recommendations and orders on
+# every docket an agenda in the next two days lists. A private day-before
+# summary is written from this record; the summary itself is not part of
+# Records. The 3 AM nightly harvest repeats these steps for a week ahead.
+on:
+  schedule:
+    - cron: "30 18 * * 1-5"   # 1:30 PM Eastern standard time, weekdays
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days ahead to prepare"
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils antiword catdoc unrtf tesseract-ocr
+      - run: pip install -q openpyxl
+      - run: python -m unittest discover -s tests -t .
+      - name: Read the Commission calendar
+        run: python -m harvester.calendar
+      - name: Read meeting agendas
+        if: always()
+        run: python -m harvester.agendas --back 2 --ahead 14
+      - name: Look for filings made since the midday check
+        if: always()
+        run: python -m harvester.run nightly --midday --max-minutes 15
+      - name: Read the filings the agendas list
+        if: always()
+        env:
+          OCR_BUDGET_SECONDS: "1200"
+        run: python -m harvester.meetingprep text --days "${{ inputs.days || '2' }}"
+      - name: Tag units, committees, places and disagreements
+        if: always()
+        run: python -m harvester.tags
+      - name: Save to the record
+        if: always()
+        run: scripts/save.sh "Meeting prep $(date -u +%F)${{ job.status != 'success' && ' (stopped partway)' || '' }}" nightly

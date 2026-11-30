@@ -288,9 +288,37 @@ def backfill(args) -> int:
     return 0
 
 
+# Earlier runs could not read these; the harvest can now (OCR, .doc, .rtf).
+_RETRY = ("not read: .doc (", "not read: .rtf (", "not read: scanned PDF (OCR tools",
+          "download failed")
+
+
+def needs_text(att: dict) -> bool:
+    """True when a public attachment has no stored text that a new read could give."""
+    if att.get("trade_secret_marked") or att.get("withheld"):
+        return False
+    t = att.get("text") or ""
+    if t.startswith("not read yet"):
+        return True
+    if att.get("text_file"):
+        return False
+    # "pdftotext" with no text file: a scanned PDF read before OCR existed.
+    return t in ("pdftotext", "not read: .doc", "not read: .rtf") or t.startswith(_RETRY)
+
+
+def reread(fetcher: Fetcher, rec: dict) -> dict:
+    """Read a stored filing's attachments again, with the same checks as a new filing."""
+    from .psc import Attachment
+    f = Filing(**{k: rec[k] for k in ("document_id", "url", "company", "description",
+                                      "filed_date", "received_date", "dockets")})
+    f.attachments = [Attachment(**{k: a[k] for k in ("attachment_id", "name", "url",
+                                                     "trade_secret_marked")})
+                     for a in rec["attachments"]]
+    return store(fetcher, f, with_text=True)
+
+
 def retext(args) -> int:
     """Fetch full text for stored filings on the given dockets that lack it."""
-    from .psc import Attachment
     fetcher = Fetcher(pause=args.pause)
     dockets = set(args.dockets)
     done = 0
@@ -298,14 +326,9 @@ def retext(args) -> int:
         rec = json.loads(path.read_text())
         if not dockets & set(rec.get("dockets", [])):
             continue
-        if not any(a.get("text") == "not read yet" for a in rec["attachments"]):
+        if not any(needs_text(a) for a in rec["attachments"]):
             continue
-        f = Filing(**{k: rec[k] for k in ("document_id", "url", "company", "description",
-                                          "filed_date", "received_date", "dockets")})
-        f.attachments = [Attachment(**{k: a[k] for k in ("attachment_id", "name", "url",
-                                                         "trade_secret_marked")})
-                         for a in rec["attachments"]]
-        store(fetcher, f, with_text=True)
+        reread(fetcher, rec)
         done += 1
     print(f"retext: {done} filings given full text")
     return 0

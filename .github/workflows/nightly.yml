@@ -20,13 +20,14 @@ concurrency:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils antiword
+      # tesseract-ocr reads scanned PDFs; antiword and catdoc read older Word files; unrtf reads rich text.
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils antiword catdoc unrtf tesseract-ocr
       - run: pip install -q openpyxl
       - run: python -m unittest discover -s tests -t .
       - name: Harvest new filings
@@ -50,6 +51,18 @@ jobs:
       - name: Rescan meeting agendas and the dockets they list
         if: always()
         run: python -m harvester.agendas
+      - name: Read the filings that upcoming meeting agendas list
+        # Staff reports, recommendations and orders on every docket an agenda in
+        # the next week lists, including scanned PDFs (OCR) and older Word files.
+        if: always()
+        run: python -m harvester.meetingprep text --days 7
+      - name: Read scanned PDFs and older Word files already on priority dockets
+        # Files stored before OCR and .doc reading existed. OCR time is capped
+        # per run, so a backlog is worked through over several nights.
+        if: always()
+        env:
+          OCR_BUDGET_SECONDS: "900"
+        run: python -m harvester.run retext 57171 57243 56765 44280 56002 56003 56298 56310 56368 55378
       - name: Tag units, committees, places and disagreements
         if: always()
         run: python -m harvester.tags
