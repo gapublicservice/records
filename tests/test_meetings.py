@@ -25,7 +25,13 @@ class MeetingTitles(unittest.TestCase):
                 ("PSC Committee Hearings, Docket No. 44392, Special Administrative Session - 09/01/2022", ("committee", "2022-09-01")),
                 ("PSC Committee Meetings - 03/01/2018", ("committee", "2018-03-01"))]:
             self.assertEqual(meetings.meeting_of(title), want, title)
-        for title in ["Special Administrative Session 2-29-24", "PSC Special Energy Committee - 12/17/19",
+        for title, want in [
+                ("Special Administrative Session 2-29-24", ("special", "2024-02-29")),
+                ("PSC Special Energy Committee - 12/17/19", ("special", "2019-12-17")),
+                ("PSC Special Committee Meeting In Docket No.42959 Liberty Utilities 2023 Annual GRAM- 01/24/2023", ("special", "2023-01-24")),
+                ("Special Administrative Session In Docket 43423 - 08.06.20", ("special", "2020-08-06"))]:
+            self.assertEqual(meetings.meeting_of(title), want, title)
+        for title in ["PSC Special Energy Committee & Special Administrative Session Dockets #56298 & #56310",
                       "PSC Committee Hearings, Special Administrative Session Docket 42315/43115, Docket 42744 - Part 2",
                       "Docket 41607 - Oral Argument & Special Administrative Session"]:
             self.assertIsNone(meetings.meeting_of(title), title)

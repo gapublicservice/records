@@ -610,7 +610,7 @@ PINNED = [
               "has moved to dismiss.")},
 ]
 KIND_LABEL = {"hearing": "Hearing", "docket": "Hearing", "session": "Administrative session",
-              "committee": "Committee meeting", "forum": "Public forum",
+              "committee": "Committee meeting", "forum": "Public forum", "special": "Special meeting",
               "working group": "Working group", "other": "Meeting"}
 
 

@@ -79,12 +79,15 @@ NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commissi
 # "PSC Committee Hearings - 10/15/20", "PSC Committee Hearings & Special Admin Session - 12/12/2024",
 # "PSC Committee Meetings - 03/01/2018", "PSC Public Forum Savannah 9-15-2026". The kind comes from
 # how the title starts (or a regular session joined to a special committee); the date is the
-# first date in the title. Standalone special sessions, hearings and GUFPA hearings don't match.
+# first date in the title. Special sessions and special committee meetings are their own kind,
+# "special"; docket hearings and GUFPA hearings don't match.
 TITLES = [
     ("session", re.compile(r"^(?:PSC\s+)?Administrative\s+Sess(?:ions?|oins)\b"
                            r"|^PSC\s+Special\s+Energy\s+Committee\b.*&\s*(?:PSC\s+)?Administrative\s+Session\b", re.I)),
     ("committee", re.compile(r"^(?:PSC\s+)?Committee\s+(?:Hearings?|Meetings?)\b", re.I)),
     ("forum", re.compile(r"^(?:PSC\s+)?Public\s+Forums?\b", re.I)),
+    ("special", re.compile(r"^(?:PSC\s+)?Special\s+(?:(?:Energy|Telecom)\s+)?"
+                           r"(?:Administrative\s+Session|Admin\s+Session|Session|Committee)\b", re.I)),
 ]
 DATE = re.compile(r"(?<![\d/.-])(\d{1,2})[-/.](\d{1,2})[-/.](\d{4}|\d{2})(?![\d/.-])")
 
