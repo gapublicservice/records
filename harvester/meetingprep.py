@@ -37,7 +37,9 @@ DOCKETS = DATA / "dockets"
 STAFF_FILERS = {"staff", "gpsc", "georgia public service commission", "public service commission"}
 RELEVANT_RE = re.compile(
     r"recommend|staff\s+(memo|report|analysis|comments|testimony|brief)|memorandum|"
-    r"\border\b|stipulat|proposed\s+order|summary\s+report|settlement", re.I)
+    r"\border\b|stipulat|proposed\s+order|summary\s+report|settlement|"
+    # the filing an agenda item is about: a company's petition, application or agreement
+    r"petition|application|agreement|tariff", re.I)
 STAFF_REC_RE = re.compile(r"recommend|memo|report|analysis|proposed\s+order|comments|summary", re.I)
 ORDER_RE = re.compile(r"\border\b", re.I)
 

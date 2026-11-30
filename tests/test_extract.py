@@ -100,6 +100,14 @@ class Choose(unittest.TestCase):
         self.assertEqual(meetingprep.kind_of(recs[2]), "staff")
         self.assertEqual(meetingprep.kind_of(recs[0]), "")
 
+    def test_the_petition_an_item_is_about(self):
+        recs = [self.rec(n, f"2026-11-{n:02d}", "Atlanta Gas Light Company", "Monthly True Up")
+                for n in range(20, 10, -1)]
+        recs.append(self.rec(3, "2026-09-21", "Atlanta Gas Light Company",
+                             "Atlanta Gas Light Company's Petition to Modify Tariff"))
+        got = [r["document_id"] for r in meetingprep.choose(recs, "2026-06-01")]
+        self.assertIn(3, got)
+
 
 if __name__ == "__main__":
     unittest.main()
