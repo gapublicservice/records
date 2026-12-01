@@ -1,0 +1,27 @@
+name: Probe Commission pages
+
+# Read-only. Describes Commission pages and files (links, forms, API addresses,
+# PDF page count and text) in the run log. Saves nothing to the repository.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated addresses (psc.ga.gov or services.psc.ga.gov only)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - env:
+          URLS: ${{ inputs.urls }}
+        run: python scripts/probe_pages.py $URLS
