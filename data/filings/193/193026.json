@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 74704,
+      "bytes": 689537,
+      "fetched": "2026-12-01T10:42:14+00:00",
       "name": "dkt_32539_nccr-12_revised.zip",
-      "text": "not read yet",
+      "sha256": "0191db7e20c564b2f5371434847adb813cdc452db9e55595cbfd9cd44be97d46",
+      "text": "zip (3 read)",
+      "text_file": "data/text/193/193026/74704.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/193026/74704"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 193026,
   "filed_date": "2023-01-30",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2023-01-30",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=193026"
 }

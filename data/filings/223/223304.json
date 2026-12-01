@@ -3,17 +3,17 @@
     {
       "attachment_id": 104532,
       "bytes": 8608737,
-      "fetched": "2026-11-20T01:03:51+00:00",
+      "fetched": "2026-12-01T10:56:06+00:00",
       "name": "2025 IRP-DSM Stipulation signed.pdf",
       "sha256": "5936cf882671479a4e463d2a5d80b514f60156ee2a03e9cdc072c501d5fa9705",
-      "text": "pdftotext",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223304/104532"
     },
     {
       "attachment_id": 104533,
       "bytes": 214147,
-      "fetched": "2026-11-20T01:03:51+00:00",
+      "fetched": "2026-12-01T10:56:07+00:00",
       "name": "2025 IRP_DSM Stipulation Cover Letter.docx",
       "sha256": "b22a3b4a72c577eb056d2480560fb121d102decd3ed6daf65f8db3918f1b8029",
       "text": "docx",
@@ -24,10 +24,11 @@
     {
       "attachment_id": 104534,
       "bytes": 95232,
-      "fetched": "2026-11-20T01:03:52+00:00",
+      "fetched": "2026-12-01T10:56:08+00:00",
       "name": "56002 & 56003 Ser.List.doc",
       "sha256": "e71d9a2a173563938d4b7b465253326096794de319f28919c0d58b89aa76d3ee",
-      "text": "not read: .doc",
+      "text": "doc (antiword)",
+      "text_file": "data/text/223/223304/104534.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223304/104534"
     }
@@ -40,7 +41,7 @@
   ],
   "document_id": 223304,
   "filed_date": "2025-07-09",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2025-07-09",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=223304"
 }

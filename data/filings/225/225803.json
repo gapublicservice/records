@@ -3,10 +3,11 @@
     {
       "attachment_id": 107087,
       "bytes": 52224,
-      "fetched": "2026-11-20T01:08:28+00:00",
+      "fetched": "2026-12-01T10:56:59+00:00",
       "name": "56765 - 2026 Fuel case.doc",
       "sha256": "105957f4abb8106364dccfc12e56aceb9831af6f1962544977216cb20972f267",
-      "text": "not read: .doc",
+      "text": "doc (antiword)",
+      "text_file": "data/text/225/225803/107087.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225803/107087"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 225803,
   "filed_date": "2026-03-12",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2026-03-12",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=225803"
 }

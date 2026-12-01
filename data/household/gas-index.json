@@ -1,101 +1,853 @@
 {
-  "months": {},
+  "months": {
+    "2019-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2019/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2019-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2020-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2020/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2021-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2021/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2022-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2022/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2023-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2023/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2024-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2024/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-09": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2025-12": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2025/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-01": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-02": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-03": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-04": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-05": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2027/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-06": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-07": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-08": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-10": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    },
+    "2026-11": {
+      "agl_base_charge": null,
+      "marketers": 0,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2026/",
+      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
+      "read": "2026-12-01T10:32:03+00:00",
+      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
+      "therms": null
+    }
+  },
   "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/",
-  "problems": [
-    "2026-11: table file: HTTPError 404",
-    "2026-10: table file: HTTPError 404",
-    "2026-08: table file: HTTPError 404",
-    "2026-07: table file: HTTPError 404",
-    "2026-06: table file: HTTPError 404",
-    "2026-05: table file: HTTPError 404",
-    "2026-04: table file: HTTPError 404",
-    "2026-03: table file: HTTPError 404",
-    "2026-02: table file: HTTPError 404",
-    "2026-01: table file: HTTPError 404",
-    "2025-12: table file: HTTPError 404",
-    "2025-11: table file: HTTPError 404",
-    "2025-10: table file: HTTPError 404",
-    "2025-09: table file: HTTPError 404",
-    "2025-08: table file: HTTPError 404",
-    "2025-07: table file: HTTPError 404",
-    "2025-06: table file: HTTPError 404",
-    "2025-05: table file: HTTPError 404",
-    "2025-04: table file: HTTPError 404",
-    "2025-03: table file: HTTPError 404",
-    "2025-02: table file: HTTPError 404",
-    "2025-01: table file: HTTPError 404",
-    "2024-12: table file: HTTPError 404",
-    "2024-11: table file: HTTPError 404",
-    "2024-10: table file: HTTPError 404",
-    "2024-09: table file: HTTPError 404",
-    "2024-08: table file: HTTPError 404",
-    "2024-07: table file: HTTPError 404",
-    "2024-06: table file: HTTPError 404",
-    "2024-05: table file: HTTPError 404",
-    "2024-04: table file: HTTPError 404",
-    "2024-03: table file: HTTPError 404",
-    "2024-02: table file: HTTPError 404",
-    "2024-01: table file: HTTPError 404",
-    "2023-12: table file: HTTPError 404",
-    "2023-11: table file: HTTPError 404",
-    "2023-10: table file: HTTPError 404",
-    "2023-09: table file: HTTPError 404",
-    "2023-08: table file: HTTPError 404",
-    "2023-07: table file: HTTPError 404",
-    "2023-06: table file: HTTPError 404",
-    "2023-05: table file: HTTPError 404",
-    "2023-04: table file: HTTPError 404",
-    "2023-03: table file: HTTPError 404",
-    "2023-02: table file: HTTPError 404",
-    "2023-01: table file: HTTPError 404",
-    "2022-12: table file: HTTPError 404",
-    "2022-11: table file: HTTPError 404",
-    "2022-10: table file: HTTPError 404",
-    "2022-09: table file: HTTPError 404",
-    "2022-08: table file: HTTPError 404",
-    "2022-07: table file: HTTPError 404",
-    "2022-06: table file: HTTPError 404",
-    "2022-05: table file: HTTPError 404",
-    "2022-04: table file: HTTPError 404",
-    "2022-03: table file: HTTPError 404",
-    "2022-02: table file: HTTPError 404",
-    "2022-01: table file: HTTPError 404",
-    "2021-12: table file: HTTPError 404",
-    "2021-11: table file: HTTPError 404",
-    "2021-10: table file: HTTPError 404",
-    "2021-09: table file: HTTPError 404",
-    "2021-08: table file: HTTPError 404",
-    "2021-07: table file: HTTPError 404",
-    "2021-06: table file: HTTPError 404",
-    "2021-05: table file: HTTPError 404",
-    "2021-04: table file: HTTPError 404",
-    "2021-03: table file: HTTPError 404",
-    "2021-02: table file: HTTPError 404",
-    "2021-01: table file: HTTPError 404",
-    "2020-12: table file: HTTPError 404",
-    "2020-11: table file: HTTPError 404",
-    "2020-10: table file: HTTPError 404",
-    "2020-09: table file: HTTPError 404",
-    "2020-08: table file: HTTPError 404",
-    "2020-07: table file: HTTPError 404",
-    "2020-06: table file: HTTPError 404",
-    "2020-05: table file: HTTPError 404",
-    "2020-04: table file: HTTPError 404",
-    "2020-03: table file: HTTPError 404",
-    "2020-02: table file: HTTPError 404",
-    "2020-01: table file: HTTPError 404",
-    "2019-12: table file: HTTPError 404",
-    "2019-11: table file: HTTPError 404",
-    "2019-10: table file: HTTPError 404",
-    "2019-09: table file: HTTPError 404",
-    "2019-08: table file: HTTPError 404",
-    "2019-07: table file: HTTPError 404",
-    "2019-06: table file: HTTPError 404",
-    "2019-05: table file: HTTPError 404",
-    "2019-04: table file: HTTPError 404",
-    "2019-03: table file: HTTPError 404",
-    "2019-02: table file: HTTPError 404",
-    "2019-01: table file: HTTPError 404"
-  ],
-  "read": "2026-11-30T09:23:38+00:00"
+  "problems": [],
+  "read": "2026-12-01T10:32:03+00:00"
 }

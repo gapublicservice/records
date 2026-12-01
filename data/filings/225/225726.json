@@ -3,7 +3,7 @@
     {
       "attachment_id": 107008,
       "bytes": 226762,
-      "fetched": "2026-11-20T01:08:21+00:00",
+      "fetched": "2026-12-01T10:56:57+00:00",
       "name": "First Amended PSO FCR-27.docx",
       "sha256": "5d21988a993bc8d67a6fb79956049dd8c3508a2415435141c3bf16c4f5d7a422",
       "text": "docx",
@@ -14,10 +14,10 @@
     {
       "attachment_id": 107009,
       "bytes": 502405,
-      "fetched": "2026-11-20T01:08:22+00:00",
+      "fetched": "2026-12-01T10:56:58+00:00",
       "name": "225726.pdf",
       "sha256": "06769a9cacb660553defedd06fc186ce08f21344ee02c98fc650ae30ad9897c9",
-      "text": "pdftotext",
+      "text": "not read yet: scanned PDF, OCR time for this run used up",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225726/107009"
     }
@@ -29,7 +29,7 @@
   ],
   "document_id": 225726,
   "filed_date": "2026-03-06",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2026-03-06",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=225726"
 }

@@ -3,20 +3,22 @@
     {
       "attachment_id": 101437,
       "bytes": 1034134,
-      "fetched": "2026-11-20T00:59:00+00:00",
+      "fetched": "2026-12-01T10:50:58+00:00",
       "name": "44160,055378- BESS Stipulation.pdf",
       "sha256": "0918d6785788cd8c9b150b8e8a852705ab9970e9bcd11c64d8e41d3e6477c41d",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/220/220271/101437.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220271/101437"
     },
     {
       "attachment_id": 101438,
       "bytes": 316283,
-      "fetched": "2026-11-20T00:59:01+00:00",
+      "fetched": "2026-12-01T10:51:00+00:00",
       "name": "44160, 55378- BESS Stip Cvr. Ltr..pdf",
       "sha256": "ffddc61d38e13eeac1c74d2c0285acd2d2f786de23ddf7144ed5ea109e05dacc",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/220/220271/101438.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220271/101438"
     }
@@ -29,7 +31,7 @@
   ],
   "document_id": 220271,
   "filed_date": "2024-10-23",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2024-10-23",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=220271"
 }

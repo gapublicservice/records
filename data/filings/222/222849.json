@@ -3,7 +3,7 @@
     {
       "attachment_id": 104068,
       "bytes": 214872,
-      "fetched": "2026-11-20T01:02:45+00:00",
+      "fetched": "2026-12-01T10:55:53+00:00",
       "name": "44280 Bond Roetger Testimony; cover letter.docx",
       "sha256": "46670b2c19210058b5d5984f2337598646d55a05b211e40862469c77e07fbe5b",
       "text": "docx",
@@ -14,17 +14,18 @@
     {
       "attachment_id": 104069,
       "bytes": 36352,
-      "fetched": "2026-11-20T01:02:46+00:00",
+      "fetched": "2026-12-01T10:55:54+00:00",
       "name": "TKB Ex 1.doc",
       "sha256": "b45293f55f3cb0519d8aca17447e16def39748f03a70bc22edf18c2d87d3f91b",
-      "text": "not read: .doc",
+      "text": "doc (antiword)",
+      "text_file": "data/text/222/222849/104069.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222849/104069"
     },
     {
       "attachment_id": 104070,
       "bytes": 22160,
-      "fetched": "2026-11-20T01:02:47+00:00",
+      "fetched": "2026-12-01T10:55:55+00:00",
       "name": "SDR EXHIBIT 2 CV.docx",
       "sha256": "b8ba30b5655330b2a777e73540a143d97f0ba07222b9bbcca5c5574a6921bbae",
       "text": "docx",
@@ -35,7 +36,7 @@
     {
       "attachment_id": 104071,
       "bytes": 245449,
-      "fetched": "2026-11-20T01:02:48+00:00",
+      "fetched": "2026-12-01T10:55:56+00:00",
       "name": "44280 Bond and Roetger Direct final PUBLIC DISCLOSURE.pdf",
       "sha256": "4d79f24b60c3fd5ab770b8fae1245b07de9d2b890b83f40372d8a3366a1842cb",
       "text": "pdftotext",
@@ -51,7 +52,7 @@
   ],
   "document_id": 222849,
   "filed_date": "2025-05-30",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2025-05-30",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=222849"
 }

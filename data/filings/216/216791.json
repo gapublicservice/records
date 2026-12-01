@@ -3,10 +3,11 @@
     {
       "attachment_id": 98016,
       "bytes": 1574785,
-      "fetched": "2026-11-20T00:54:48+00:00",
+      "fetched": "2026-12-01T10:44:10+00:00",
       "name": "new_scan.pdf",
       "sha256": "728affa4fe0d29a96683878a2440e81426edad5d1821b085a95bcf5ac97c529b",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 8 pages)",
+      "text_file": "data/text/216/216791/98016.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216791/98016"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 216791,
   "filed_date": "2023-12-18",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2023-12-18",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=216791"
 }

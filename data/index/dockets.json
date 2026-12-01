@@ -6970,9 +6970,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 3,
+    "filings": 4,
     "first_filed": "2024-11-26",
-    "last_filed": "2025-11-24",
+    "last_filed": "2026-11-30",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -7330,17 +7330,27 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Clayton": 1,
+      "Paulding": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
     "filings": 12,
     "first_filed": "2022-11-01",
     "last_filed": "2024-11-21",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Rate-setting law": 4
+    },
+    "laws_cited": {
+      "46-2-25": 4
+    },
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1,
+      "Northwest Georgia": 1
+    },
     "units": [
       "Electric"
     ]
@@ -16138,7 +16148,10 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Clarke": 1,
+      "DeKalb": 1
+    },
     "disagreeing_filers": [
       "Sierra Club, Georgia Interfaith Power & Light and Partnership for Southern Equity"
     ],
@@ -16163,7 +16176,10 @@
       "Integrated resource plan": "the docket's title says \"Integrated Resource Plan\""
     },
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1,
+      "Northeast Georgia": 1
+    },
     "units": [
       "Electric"
     ]
@@ -16544,8 +16560,8 @@
       "Clarke": 120,
       "Cobb": 3,
       "Columbia": 3,
-      "Cook": 2,
       "DeKalb": 49,
+      "Effingham": 3,
       "Fulton": 7,
       "Gwinnett": 10,
       "Heard": 6,
@@ -16560,9 +16576,9 @@
       "Staff"
     ],
     "disagreement_filings": 5,
-    "filings": 456,
+    "filings": 457,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-11-20",
+    "last_filed": "2026-11-30",
     "laws": {
       "Cogeneration and Distributed Generation Act": 6,
       "Commission powers": 9,
@@ -16596,12 +16612,12 @@
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 59,
+      "Atlanta": 60,
       "Central Savannah River Area": 11,
-      "Coastal": 5,
+      "Coastal": 6,
       "Georgia Mountains": 2,
       "Heart of Georgia Altamaha": 1,
-      "Middle Georgia": 1,
+      "Middle Georgia": 2,
       "Northeast Georgia": 121,
       "Northwest Georgia": 4,
       "River Valley": 16,
@@ -28359,10 +28375,10 @@
       "Bryan": 2,
       "Burke": 1,
       "Cherokee": 4,
-      "Clarke": 48,
+      "Clarke": 54,
       "Cobb": 2,
       "Coweta": 3,
-      "DeKalb": 49,
+      "DeKalb": 55,
       "Floyd": 4,
       "Forsyth": 1,
       "Greene": 2,
@@ -28380,7 +28396,7 @@
     "laws": {
       "Commission powers": 2,
       "Fuel cost recovery law": 2,
-      "IRP and RFP rules": 36,
+      "IRP and RFP rules": 37,
       "Integrated Resource Planning Act": 36,
       "Rate-setting law": 1,
       "Territorial Electric Service Act": 1
@@ -28408,26 +28424,26 @@
       "515-3-4-.01": 1,
       "515-3-4-.02": 2,
       "515-3-4-.03": 1,
-      "515-3-4-.04": 23,
+      "515-3-4-.04": 24,
       "515-3-4-.05": 3,
       "515-3-4-.06": 16,
       "515-3-4-.07": 8,
       "515-3-4-.09": 1,
       "515-3-4-.10": 8,
       "515-3-4-.11": 1,
-      "515-4-4-.04": 2
+      "515-4-4-.04": 3
     },
     "proceedings": {
       "Integrated resource plan": "the docket's title says \"Integrated Resource Plan\""
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 54,
+      "Atlanta": 60,
       "Central Savannah River Area": 1,
       "Coastal": 3,
       "Georgia Mountains": 1,
       "Middle Georgia": 3,
-      "Northeast Georgia": 50,
+      "Northeast Georgia": 56,
       "Northwest Georgia": 6,
       "River Valley": 2,
       "Southern Georgia": 3,
@@ -36711,15 +36727,15 @@
       "Brantley": 2,
       "Burke": 2,
       "Butts": 2,
-      "Chatham": 1,
-      "Clarke": 55,
+      "Clarke": 58,
       "Crisp": 2,
-      "DeKalb": 56,
+      "DeKalb": 59,
       "Douglas": 4,
       "Forsyth": 2,
-      "Gwinnett": 46,
+      "Gwinnett": 48,
       "Heard": 9,
       "Lamar": 2,
+      "Pike": 1,
       "Stewart": 1,
       "Talbot": 3,
       "Washington": 2
@@ -36734,7 +36750,7 @@
     "laws": {
       "Commission powers": 2,
       "IRP and RFP rules": 21,
-      "Integrated Resource Planning Act": 19
+      "Integrated Resource Planning Act": 21
     },
     "laws_cited": {
       "10-1-761": 1,
@@ -36742,7 +36758,7 @@
       "46-2-21": 2,
       "46-2-23": 2,
       "46-3A-1": 8,
-      "46-3A-2": 8,
+      "46-3A-2": 10,
       "46-3A-3": 2,
       "46-3A-4": 1,
       "46-3A-5": 6,
@@ -36763,18 +36779,18 @@
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 57,
+      "Atlanta": 60,
       "Central Savannah River Area": 5,
       "Coastal": 1,
       "Georgia Mountains": 3,
       "Heart of Georgia Altamaha": 1,
       "Middle Georgia": 1,
-      "Northeast Georgia": 57,
+      "Northeast Georgia": 60,
       "Northwest Georgia": 1,
       "River Valley": 6,
       "Southern Georgia": 2,
       "Southwest Georgia": 2,
-      "Three Rivers": 12
+      "Three Rivers": 13
     },
     "units": [
       "Electric",
@@ -36790,16 +36806,16 @@
       "Burke": 2,
       "Butts": 2,
       "Chatham": 2,
-      "Clarke": 53,
+      "Clarke": 56,
       "Cobb": 1,
       "Crisp": 2,
-      "DeKalb": 53,
+      "DeKalb": 56,
       "Douglas": 4,
-      "Fayette": 1,
       "Forsyth": 1,
-      "Gwinnett": 43,
-      "Habersham": 1,
+      "Gwinnett": 45,
       "Heard": 6,
+      "Pike": 1,
+      "Spalding": 1,
       "Stewart": 1,
       "Talbot": 2
     },
@@ -36813,14 +36829,14 @@
     "laws": {
       "Commission powers": 2,
       "IRP and RFP rules": 19,
-      "Integrated Resource Planning Act": 18
+      "Integrated Resource Planning Act": 20
     },
     "laws_cited": {
       "46-2-20": 2,
       "46-2-21": 2,
       "46-2-23": 2,
       "46-3A-1": 7,
-      "46-3A-2": 8,
+      "46-3A-2": 10,
       "46-3A-3": 2,
       "46-3A-4": 1,
       "46-3A-5": 6,
@@ -36841,16 +36857,16 @@
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 55,
+      "Atlanta": 58,
       "Central Savannah River Area": 4,
       "Coastal": 2,
       "Georgia Mountains": 2,
       "Middle Georgia": 1,
-      "Northeast Georgia": 54,
+      "Northeast Georgia": 57,
       "River Valley": 5,
       "Southern Georgia": 1,
       "Southwest Georgia": 2,
-      "Three Rivers": 9
+      "Three Rivers": 10
     },
     "units": [
       "Electric",
@@ -39097,18 +39113,18 @@
       "SCANA Energy Marketing, LLC",
       "SCANA Energy Marketing, LLC (Deregulated)"
     ],
-    "disagreement_filings": 11,
-    "filings": 38,
+    "disagreement_filings": 12,
+    "filings": 39,
     "first_filed": "2025-04-15",
-    "last_filed": "2026-11-25",
+    "last_filed": "2026-11-30",
     "laws": {
-      "Commission powers": 2,
+      "Commission powers": 3,
       "Facility protection rules": 1,
       "Gas rules": 1,
       "Penalties": 1
     },
     "laws_cited": {
-      "46-2-20": 1,
+      "46-2-20": 2,
       "46-2-21": 1,
       "46-2-23": 1,
       "46-2-30": 1,
@@ -39117,8 +39133,10 @@
       "46-2-91": 1,
       "46-4-1": 1,
       "46-4-154": 1,
-      "46-4-155": 1,
-      "46-4-158": 1,
+      "46-4-155": 2,
+      "46-4-158": 2,
+      "46-4-159": 1,
+      "46-4-160": 1,
       "46-4-31": 1,
       "515-7-1-.01": 1,
       "515-9-1-.01": 1,
@@ -40801,19 +40819,19 @@
     "counties": {
       "Bibb": 2,
       "Cherokee": 2,
-      "Decatur": 2,
-      "Dougherty": 10,
+      "Decatur": 3,
+      "Dougherty": 11,
       "Floyd": 2,
       "Fulton": 1,
       "Heard": 12,
       "Houston": 5,
       "Jackson": 5,
-      "Laurens": 15,
+      "Laurens": 16,
       "Lowndes": 2,
-      "Meriwether": 1,
-      "Monroe": 1,
-      "Twiggs": 2,
-      "Washington": 9
+      "Meriwether": 2,
+      "Twiggs": 3,
+      "Walton": 1,
+      "Washington": 10
     },
     "disagreeing_filers": [
       "Georgia Power Company",
@@ -40858,14 +40876,14 @@
     "regions": {},
     "regions_in_text": {
       "Atlanta": 3,
-      "Central Savannah River Area": 9,
-      "Heart of Georgia Altamaha": 15,
-      "Middle Georgia": 10,
-      "Northeast Georgia": 5,
+      "Central Savannah River Area": 10,
+      "Heart of Georgia Altamaha": 16,
+      "Middle Georgia": 11,
+      "Northeast Georgia": 6,
       "Northwest Georgia": 2,
       "Southern Georgia": 2,
-      "Southwest Georgia": 10,
-      "Three Rivers": 12
+      "Southwest Georgia": 11,
+      "Three Rivers": 13
     },
     "units": [
       "Electric"
@@ -41008,18 +41026,18 @@
       "Bartow": 1,
       "Bibb": 2,
       "Cherokee": 2,
-      "Decatur": 2,
-      "Dougherty": 10,
+      "Decatur": 3,
+      "Dougherty": 11,
       "Floyd": 2,
       "Fulton": 2,
       "Heard": 12,
       "Houston": 3,
       "Jackson": 3,
-      "Laurens": 13,
+      "Laurens": 14,
       "Lowndes": 2,
-      "Meriwether": 1,
-      "Twiggs": 3,
-      "Washington": 8
+      "Meriwether": 2,
+      "Twiggs": 4,
+      "Washington": 9
     },
     "disagreeing_filers": [
       "Georgia Power Company",
@@ -41063,14 +41081,14 @@
     "regions": {},
     "regions_in_text": {
       "Atlanta": 4,
-      "Central Savannah River Area": 8,
-      "Heart of Georgia Altamaha": 13,
-      "Middle Georgia": 9,
-      "Northeast Georgia": 3,
+      "Central Savannah River Area": 9,
+      "Heart of Georgia Altamaha": 14,
+      "Middle Georgia": 10,
+      "Northeast Georgia": 4,
       "Northwest Georgia": 3,
       "Southern Georgia": 2,
-      "Southwest Georgia": 10,
-      "Three Rivers": 12
+      "Southwest Georgia": 11,
+      "Three Rivers": 13
     },
     "units": [
       "Electric"

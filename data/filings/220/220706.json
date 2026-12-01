@@ -3,7 +3,7 @@
     {
       "attachment_id": 101883,
       "bytes": 2216030,
-      "fetched": "2026-11-20T00:59:15+00:00",
+      "fetched": "2026-12-01T10:51:16+00:00",
       "name": "55378 $ 44160 Order Adopting Stipulation and Granting Certification Final.docx",
       "sha256": "0141fc5a1e1e13f3a868a1e1e22c4bde89e2bfb40ca9881e18dccf927ec888da",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 101885,
       "bytes": 3451971,
-      "fetched": "2026-11-20T00:59:16+00:00",
+      "fetched": "2026-12-01T10:51:36+00:00",
       "name": "220706.pdf",
       "sha256": "413cdd5a802f3241aa4cb6e5b2fecc2b9cc936d6a52fabb344cd36fd2df0f69a",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "data/text/220/220706/101885.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220706/101885"
     }
@@ -30,7 +31,7 @@
   ],
   "document_id": 220706,
   "filed_date": "2024-12-12",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2024-12-12",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=220706"
 }

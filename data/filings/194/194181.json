@@ -3,10 +3,11 @@
     {
       "attachment_id": 75664,
       "bytes": 252825,
-      "fetched": "2026-11-20T09:16:37+00:00",
+      "fetched": "2026-12-01T10:42:27+00:00",
       "name": "Letter from Geo. H. Green Oil, Inc..pdf",
       "sha256": "27c7a3a352e974b8c11a3a1b56ea5141c93596a7a4168d51d69b87f148052c46",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/194/194181/75664.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/194181/75664"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 194181,
   "filed_date": "2023-04-25",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2023-04-25",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=194181"
 }

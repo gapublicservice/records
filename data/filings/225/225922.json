@@ -3,10 +3,11 @@
     {
       "attachment_id": 107208,
       "bytes": 47104,
-      "fetched": "2026-11-20T01:08:41+00:00",
+      "fetched": "2026-12-01T10:57:00+00:00",
       "name": "44280 Intervention 2026 Rate Case.doc",
       "sha256": "3816b263fe49d607b11226d2e8a1631cd47eff5128839ad8f9c2119900800f11",
-      "text": "not read: .doc",
+      "text": "doc (antiword)",
+      "text_file": "data/text/225/225922/107208.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225922/107208"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 225922,
   "filed_date": "2026-03-18",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2026-03-18",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=225922"
 }

@@ -3,7 +3,7 @@
     {
       "attachment_id": 101963,
       "bytes": 213461,
-      "fetched": "2026-11-20T00:59:19+00:00",
+      "fetched": "2026-12-01T10:51:45+00:00",
       "name": "44280.Rate Update 2025 Compliance Order.docx",
       "sha256": "7139838c1bc06ad8c37cd312b3efd99a5c580779489270a08e42a4417740e646",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 101982,
       "bytes": 1064041,
-      "fetched": "2026-11-20T00:59:20+00:00",
+      "fetched": "2026-12-01T10:51:52+00:00",
       "name": "220776.pdf",
       "sha256": "94658a623ba182a7b349ee5b9b3d9ca519059494fe182afd8f9ddfb0a9eee8ae",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 3 pages)",
+      "text_file": "data/text/220/220776/101982.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220776/101982"
     }
@@ -29,7 +30,7 @@
   ],
   "document_id": 220776,
   "filed_date": "2024-12-20",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2024-12-20",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=220776"
 }

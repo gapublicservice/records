@@ -3,10 +3,11 @@
     {
       "attachment_id": 103589,
       "bytes": 6673227,
-      "fetched": "2026-11-20T01:01:44+00:00",
+      "fetched": "2026-12-01T10:55:49+00:00",
       "name": "gces_direct_testimony_dockets_56002_and_56003_02may2025.pdf",
       "sha256": "fe317af5567bebab53a3925ddb5bac8459c22d6a6168063d9f0c09da22fa2e0b",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; first 12 of 24 pages)",
+      "text_file": "data/text/222/222485/103589.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222485/103589"
     }
@@ -19,7 +20,7 @@
   ],
   "document_id": 222485,
   "filed_date": "2025-05-02",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2025-05-02",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=222485"
 }

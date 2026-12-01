@@ -3,7 +3,7 @@
     {
       "attachment_id": 97671,
       "bytes": 245936,
-      "fetched": "2026-11-20T00:54:12+00:00",
+      "fetched": "2026-12-01T10:42:51+00:00",
       "name": "DN55378-2023 IRP Update PSO Final.docx",
       "sha256": "02d8540872377ebb2ed4dcbb5ec6187bea5d11b0fc6812b8619c6384c4bbc05c",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 97672,
       "bytes": 4169446,
-      "fetched": "2026-11-20T00:54:13+00:00",
+      "fetched": "2026-12-01T10:43:17+00:00",
       "name": "216450.pdf",
       "sha256": "4820102572ee9ce59a893d8ae70120f7f16b68921e5df6e1b3d12e7c975650fd",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 10 pages)",
+      "text_file": "data/text/216/216450/97672.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216450/97672"
     }
@@ -29,7 +30,7 @@
   ],
   "document_id": 216450,
   "filed_date": "2023-11-21",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2023-11-21",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=216450"
 }

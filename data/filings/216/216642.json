@@ -3,10 +3,11 @@
     {
       "attachment_id": 97853,
       "bytes": 1493446,
-      "fetched": "2026-11-20T00:54:34+00:00",
+      "fetched": "2026-12-01T10:43:50+00:00",
       "name": "srea_intervention_12_6_23.pdf",
       "sha256": "25ca935ba261cb5873685d9ac209e7277c54da8beff98f9774f72a458d90450d",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "data/text/216/216642/97853.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216642/97853"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 216642,
   "filed_date": "2023-12-06",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2023-12-06",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=216642"
 }

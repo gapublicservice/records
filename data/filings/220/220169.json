@@ -3,17 +3,18 @@
     {
       "attachment_id": 101316,
       "bytes": 215870,
-      "fetched": "2026-11-20T00:58:52+00:00",
+      "fetched": "2026-12-01T10:50:50+00:00",
       "name": "55378 BESS Certification - PIA Staff Direct Testimony - Filing Letter.pdf",
       "sha256": "a6074b27e549b4aa98f7c84f6e2b98d629a6137252a2b5af36fdace342a7907d",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/220/220169/101316.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220169/101316"
     },
     {
       "attachment_id": 101342,
       "bytes": 518861,
-      "fetched": "2026-11-20T00:58:53+00:00",
+      "fetched": "2026-12-01T10:50:50+00:00",
       "name": "55378 Iseley and Bower Direct Testimony and Exhibits(f) (Public Disclosure).pdf",
       "sha256": "e22c1e07884ffc92ee3d640cdeefe17bbf408cfc7ae0dfb37bec875011f894b8",
       "text": "pdftotext",
@@ -24,7 +25,7 @@
     {
       "attachment_id": 101343,
       "bytes": 99572,
-      "fetched": "2026-11-20T00:58:54+00:00",
+      "fetched": "2026-12-01T10:50:51+00:00",
       "name": "55378 PIA Staff - Iseley and Bower Testimony and exhibits(f).docx",
       "sha256": "815d06b6ff2ec26bef054bc21c255bb71af3f4f3274480914f12def48fb7d788",
       "text": "docx",
@@ -35,7 +36,7 @@
     {
       "attachment_id": 101344,
       "bytes": 54289,
-      "fetched": "2026-11-20T00:58:55+00:00",
+      "fetched": "2026-12-01T10:50:52+00:00",
       "name": "55378 PIA Staff - Smith and Palacios Direct Testimony(f) (Public Disclosure).docx",
       "sha256": "6ef13f10a9d28637754a6088b4822da63dc8fa205c970107424610e6c262f701",
       "text": "docx",
@@ -46,7 +47,7 @@
     {
       "attachment_id": 101345,
       "bytes": 542289,
-      "fetched": "2026-11-20T00:58:56+00:00",
+      "fetched": "2026-12-01T10:50:53+00:00",
       "name": "55378 Smith and Palacios Direct Testimony and Exhibits(f) (Public Disclosure).pdf",
       "sha256": "fe3694e84cd3cf601a250ea2b9cff24ae770b781a19123e92a2c499ee0f335c9",
       "text": "pdftotext",
@@ -62,7 +63,7 @@
   ],
   "document_id": 220169,
   "filed_date": "2024-10-11",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2024-10-11",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=220169"
 }

@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 73712,
+      "bytes": 696227,
+      "fetched": "2026-12-01T10:38:37+00:00",
       "name": "dkt_32539_nccr-12_tariff_update.zip",
-      "text": "not read yet",
+      "sha256": "70878562b3b96739677119ea4b08348402f8a23ed072c4b67f4be0340bf8079f",
+      "text": "zip (3 read)",
+      "text_file": "data/text/191/191967/73712.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/191967/73712"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 191967,
   "filed_date": "2022-11-01",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2022-11-01",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=191967"
 }

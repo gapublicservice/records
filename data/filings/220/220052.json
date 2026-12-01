@@ -3,10 +3,10 @@
     {
       "attachment_id": 101918,
       "bytes": 6563888,
-      "fetched": "2026-11-20T00:58:46+00:00",
+      "fetched": "2026-12-01T10:50:48+00:00",
       "name": "DKT 44280 Compliance Filing 10-1-2024.zip",
       "sha256": "92e223c55c89123b837419a30d6152dc56f3a2d7f8db92955703afa96c9ba822",
-      "text": "zip (6 read, 86 not read)",
+      "text": "zip (90 read; 2 not read: 2 .onetoc2)",
       "text_file": "data/text/220/220052/101918.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/220052/101918"
@@ -19,7 +19,7 @@
   ],
   "document_id": 220052,
   "filed_date": "2024-10-01",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2024-10-01",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=220052"
 }

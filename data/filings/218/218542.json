@@ -3,10 +3,11 @@
     {
       "attachment_id": 99615,
       "bytes": 36314,
-      "fetched": "2026-11-20T00:57:41+00:00",
+      "fetched": "2026-12-01T10:47:59+00:00",
       "name": "gap_notice_jesup_circlek_submission.pdf",
       "sha256": "2dead24205ed835d90f3cd253d0e034f98f6920670c2d0092d8da6dfac47748a",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/218/218542/99615.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/218542/99615"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 218542,
   "filed_date": "2024-05-02",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2024-05-02",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=218542"
 }

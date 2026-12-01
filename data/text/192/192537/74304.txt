@@ -1,3 +1,133 @@
+===== DKT 44280 Temp Rate Adjustment Riders/2022 Rate Case Temp Adj and Calc.xlsx =====
+----- sheet: Rate Changes -----
+Rate changes for 2023
+Rate  Proposed Base Rate Increase Percentage      Rider  Percentage
+BU  0.16      DSM-R.11p:  0.02
+APS-COM  0.04      DSM-C10p:  0.02
+APS-IND  0.04
+EAF-IND  0.04      ECCR-10p:  0.17
+EOL  0.04
+ET  N/A      NCCR-12P:  0.04
+FPA-COM  0.04
+FPA-IND  0.04      MFF 9p Inside:  0.03
+FSTOU-C  0.04      MFF 9p Outside:  0.01
+FSTOU-I  0.04      MFF Average:  0.02
+G-C  0.05
+G-I  0.05
+GS-C  0.04
+GS-I  0.04
+GS-R  0.04
+IOP-C  0.04
+IOP-I  0.04
+OGS-C  0.04
+OGS-I  0.04
+OL-Govt  0.04
+OLNG-BB  0.04
+OL-NGRE  0.04
+OPT  0.05
+PLL-C  0.04
+PLL-I  0.04
+PLL-R  0.04
+PLM-C  0.04
+PLM-I  0.04
+PLM-R  0.04
+PLS-C  0.04
+PLS-I  0.04
+PLS-R  0.04
+PLS-U  0.04
+Pre-Pay  0.05
+R  0.05
+RLG  0.04
+R-M  0.05
+RTDAPSC  0.04
+RTDAPSI  0.04
+RTDFPAC  0.04
+RTDFPAI  0.04
+RTDGOVI  0.05
+RTDGSDI  0.04
+RTDPLLC  0.04
+RTDPLLI  0.04
+RTDPLMC  0.04
+RTDPLMI  0.04
+RTDPLSI  0.04
+RTDPLSc  0.04
+RTDRN-C  0.04
+RTDRN-I  0.04
+RTDTEOC  0.04
+RTDTEOI  0.04
+RTGOVC  0.05
+RTGSDC  0.04
+RTHTEOI  0.05
+RTHFPAC  0.04
+RTHFPAI  0.04
+RTHGSDI  0.04
+RTHPLLC  0.04
+RTHPLLI  0.04
+RTHPLMC  0.04
+RTHPLMI  0.04
+RTHPLSI  0.03
+RTHRN-C  0.04
+RTHRN-I  0.04
+RTPDHLF  0.04
+RTPDSCH  0.05
+RTPDSLM  0.05
+RTPHET  0.03
+RTPHGC  0.05
+RTPHGI  0.05
+RTPHSLM  0.05
+SAS-COM  0.04
+SAS-IND  0.04
+SASND-C  0.04
+SASND-I  0.04
+SCH  0.05
+SLM  0.05
+TC - M  0.05
+TC - U  0.05
+TOUEO-C  0.04
+TOUEO-I  0.04
+TOUGSDC  0.04
+TOUGSDI  0.04
+TOU-HLF  0.04
+TOU-FDC  0.06
+TOU-FDI  0.06
+TOU-PEV  0.05
+TOU-RD  0.05
+TOU-REO  0.05
+TOURN-C  0.04
+TOURN-I  0.04
+TOUSC-C  0.04
+TOUSC-I  0.04
+UD  0.04
+TOU-EOL  0.04
+----- sheet: Calculation Order and Example -----
+2023 Order of Calculation and Example Bill
+Calculation Order        Example: Commercial Customer on PLM
+Bill Item  Calculation Method  Notes    Calculation  Equals
+Base Bill  Old Tariffs    ===>  PLM Tariff Effective Since 2022  1,000
+Temporary Base Rate increase  Percentage * Base Bill  1  ===>  1000*3.6392%  36.39
+Industrial Load Retention (ILR)  Price * Total kWh  2  ===>  (not applicable)  0
+Totaled to Make:  Total Base Bill    ===>    1,036.39
+Environmental Compliance Cost Recovery (ECCR)  Percentage * Total Base Bill    ===>  $1,036.39 * 17.1087%  177.31
+Nuclear Construction Cost Recovery (NCCR)  Percentage * Total Base Bill    ===>  $1,036.39 * 4.3673%  45.26
+Demand Side Management (DSM)  Percentage * Total Base Bill  3  ===>  $1,036.39 * 2.3096%  23.94
+Senior Citizen Discount  -24  4  ===>  (not applicable)  0
+Real Time Pricing (RTP) Incremental  RTP Calculations  5  ===>  (not applicable)  0
+Fuel Cost Recovery (FCR)  Current FCR Rates  6  ===>  10,000 kWh * $0.028813  282.41
+Senior Citizen Fuel Discount  -6  4  ===>  (not applicable)  0
+Totaled (including Total Base Bill) to Make:  Bill Before MFF    ===>    1,565.31
+Municipal Franchise Fees (MFF)  Percentage * Bill Before MFF  7  ===>  $1,565.31 * 3.0674  48.01
+Taxes  Applicable Tax Calculation  8  ===>  $1,613.32 * 7%  112.93
+Totaled Up to Make:  Total Bill    ===>    1,726.26
+Notes
+1. Temporary Rate Specific Adjustment
+2. If applicable - Large Industrial customers only
+3. If applicable - Residential and Commercial customers only
+4. If applicable - low income senior citizens on Domestic Rates only
+5. If applicable - RTP customers only
+6. Example using 10,000 kWh on Secondary FCR - Winter with IFR
+7. Example assuming customer is inside city limits
+8. Example using 7% tax rate
+
 ===== DKT 44280 Temp Rate Adjustment Riders/2022 Temp Adjustment Letter.docx =====
 Bin 10230, 241 Ralph McGill Boulevard, NEAtlanta, GA  30308-3374Bin 10230, 241 Ralph McGill Boulevard, NEAtlanta, GA  30308-3374 
 Bin 10230, 

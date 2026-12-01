@@ -3,10 +3,11 @@
     {
       "attachment_id": 97835,
       "bytes": 3930571,
-      "fetched": "2026-11-20T00:54:33+00:00",
+      "fetched": "2026-12-01T10:43:42+00:00",
       "name": "sierra_club_application_for_leave_to_intervene_as_filed.pdf",
       "sha256": "1da440a9ca42003692484db5658f5cf4437ed5c947f382df66b1bd406514ca24",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/216/216626/97835.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/216626/97835"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 216626,
   "filed_date": "2023-12-05",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2023-12-05",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=216626"
 }

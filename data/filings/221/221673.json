@@ -3,10 +3,11 @@
     {
       "attachment_id": 102781,
       "bytes": 2622988,
-      "fetched": "2026-11-20T01:00:12+00:00",
+      "fetched": "2026-12-01T10:53:58+00:00",
       "name": "application_for_leave_to_intervene_gces_03_04_2025.pdf",
       "sha256": "1d33e73b9ea2a667c05102e3a7adaf214677730a0de7f047febae53556fef19e",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/221/221673/102781.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/221673/102781"
     }
@@ -19,7 +20,7 @@
   ],
   "document_id": 221673,
   "filed_date": "2025-03-04",
-  "harvested": "2026-11-20",
+  "harvested": "2026-12-01",
   "received_date": "2025-03-04",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=221673"
 }

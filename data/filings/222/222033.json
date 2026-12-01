@@ -3,10 +3,11 @@
     {
       "attachment_id": 103188,
       "bytes": 35355,
-      "fetched": "2026-11-20T01:01:01+00:00",
+      "fetched": "2026-12-01T10:54:43+00:00",
       "name": "notification_of_abeyance_of_proposed_tariffs.pdf",
       "sha256": "cf0ade732bf2ddd1a3186986c70ad1fc785bbfb8bbb0ceffc7bd4433e2d8042e",
-      "text": "pdftotext",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/222/222033/103188.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/222033/103188"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 222033,
   "filed_date": "2025-03-27",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-01",
   "received_date": "2025-03-27",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=222033"
 }

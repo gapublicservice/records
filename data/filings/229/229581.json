@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110642,
+      "bytes": 2722997,
+      "fetched": "2026-12-01T10:31:26+00:00",
+      "name": "dkt_44280_-_large_load_notice_of_filing_-_11_30_26.zip",
+      "sha256": "d49d16864a382f6d2c284ad9f308e530e3d2ec8b7407bbc8b7602c121ca5d28e",
+      "text": "zip (10 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229581/110642.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229581/110642"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "Large Load Contract Filing - 11.30.26",
+  "dockets": [
+    44280
+  ],
+  "document_id": 229581,
+  "filed_date": "2026-11-30",
+  "harvested": "2026-12-01",
+  "received_date": "2026-11-30",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229581"
+}

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110641,
+      "bytes": 635299,
+      "fetched": "2026-12-01T10:31:24+00:00",
+      "name": "public_disclosure (56).zip",
+      "sha256": "d5ed995de2fa42b886b03b38533799be600af47ced7e9d7c598b5424d3a59a44",
+      "text": "zip (5 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229580/110641.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229580/110641"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Atlanta Gas Light Company’s Annual Cash-Out Report for 2026.",
+  "dockets": [
+    31647
+  ],
+  "document_id": 229580,
+  "filed_date": "2026-11-30",
+  "harvested": "2026-12-01",
+  "received_date": "2026-11-30",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229580"
+}
