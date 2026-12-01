@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110646,
+      "bytes": 211622,
+      "fetched": "2026-12-01T18:46:39+00:00",
+      "name": "stream_georgia_gas_spe_llc_dkt_no__14675_90th_set_drs_q3_2026-_public_disclosure.zip",
+      "sha256": "be4e9dd660f6ebbc1229c653e70e446a0e9a0fd676d159fe1e7612e1aa610823",
+      "text": "zip (1 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229586/110646.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229586/110646"
+    }
+  ],
+  "company": "Stream Georgia Gas SPE, LLC",
+  "description": "Response to Staff’s 90th Set of Data Requests",
+  "dockets": [
+    14675
+  ],
+  "document_id": 229586,
+  "filed_date": "2026-12-01",
+  "harvested": "2026-12-01",
+  "received_date": "2026-12-01",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229586"
+}
