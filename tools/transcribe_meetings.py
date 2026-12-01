@@ -268,12 +268,18 @@ def on_records() -> set[str]:
         return set()
 
 
-def yt_dlp(*args: str, capture: bool = False) -> str:
+class DownloadFailed(Exception):
+    """One meeting's download failed. The run skips that meeting and goes on."""
+
+
+def yt_dlp(*args: str, capture: bool = False, stop_on_fail: bool = True) -> str:
     exe = shutil.which("yt-dlp", path=str(env_bin())) or "yt-dlp"
     r = subprocess.run([exe, *args], capture_output=capture, text=True)
     if r.returncode != 0:
         if capture and r.stderr:
             say(r.stderr.strip()[-2000:])
+        if not stop_on_fail:
+            raise DownloadFailed("YouTube didn't answer as expected (above)")
         raise SystemExit("YouTube didn't answer as expected (above). Copy what this window says "
                          "and paste it in the chat, and I'll fix the script.")
     return r.stdout if capture else ""
@@ -428,8 +434,13 @@ def do_one(m: dict, model, model_name: str) -> None:
     with tempfile.TemporaryDirectory(prefix="psc-audio-") as tmp:
         work = Path(tmp)
         say(f"Downloading the sound of {m['title']}.")
+        # A slow YouTube answer shouldn't end a long backfill: wait longer, retry more, and if
+        # it still fails, the meeting is skipped (two in a row still stops the run).
         yt_dlp("--no-playlist", "-q", "--progress", "-f", "bestaudio[ext=m4a]/bestaudio",
-               "--write-info-json", "-o", str(work / f"{m['id']}.%(ext)s"), m["url"])
+               "--socket-timeout", "60", "--retries", "10", "--extractor-retries", "6",
+               "--retry-sleep", "extractor:15", "--retry-sleep", "http:10",
+               "--write-info-json", "-o", str(work / f"{m['id']}.%(ext)s"), m["url"],
+               stop_on_fail=False)
         audio = next(p for p in work.glob(f"{m['id']}.*") if not p.name.endswith(".json"))
         info = json.loads((work / f"{m['id']}.info.json").read_text())
         dur = info.get("duration") or 0
@@ -781,7 +792,7 @@ def main() -> int:
                 if fresh:
                     say("New on the channel since this run started: " + ", ".join(t["id"] for t in fresh))
                 todo = sorted(fresh + todo, key=lambda x: (x["date"], x["id"]), reverse=True)
-            except Exception as err:
+            except (Exception, SystemExit) as err:
                 say(f"Couldn't look at the channel again ({err}); going on with the list I have.")
     held = sorted(p.parent.name for p in OUT.glob("*/held.json"))
     if held:
