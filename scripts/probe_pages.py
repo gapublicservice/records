@@ -28,6 +28,14 @@ def strip(s):
 def describe_file(url, data):
     print(f"   file: {len(data):,} bytes, starts {data[:8]!r}")
     if not data.startswith(b"%PDF"):
+        # A script or other text file: the addresses it calls and what it says about comments.
+        txt = data.decode("utf-8", "replace")
+        seen = set()
+        for m in re.finditer(r"https?://[^\"'\s<>)]+|/api/[A-Za-z0-9_/.\-{}?=&]+", txt):
+            if m.group(0) not in seen:
+                seen.add(m.group(0)); print(f"   address {m.group(0)[:180]}")
+        for m in re.finditer(r"comment|opinion|transcript", txt, re.I):
+            print(f"   says: {txt[max(0, m.start()-100):m.end()+100]!r}")
         return
     with tempfile.NamedTemporaryFile(suffix=".pdf") as t:
         t.write(data); t.flush()
