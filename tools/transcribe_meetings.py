@@ -14,7 +14,8 @@ Run it from a terminal:
 
 The first run sets itself up in ~/.psc-transcripts (it downloads the
 speech-to-text model and the tools it needs, about 1 GB) and then works through
-every meeting since July 1, 2026 that Records doesn't have yet, newest first.
+every meeting since July 1, 2026 that Records doesn't have yet, newest first
+(meetings from the last two weeks, then the hearings in PRIORITY, then the rest).
 Each finished meeting gets its own zip on your Desktop right away. Later runs
 only do the new ones.
 
@@ -315,6 +316,28 @@ def stream_dates(ids: list[str]) -> dict:
     return known
 
 
+# Hearings Paul asked to have first (Dec 1, 2026), after anything from the last two weeks:
+# the 2022 rate case, the 2025 energy plan (IRP) and the May 13, 2026 storm hearing.
+PRIORITY = [
+    re.compile(r"^2022-\d\d-\d\d-hearing-(?:[a-z0-9]+-)*44280(?:-|$)"),
+    re.compile(r"^2025-\d\d-\d\d-hearing-(?:[a-z0-9]+-)*5600[23](?:-|$)"),
+    re.compile(r"^2026-05-13-hearing-(?:[a-z0-9]+-)*44280(?:-|$)"),
+]
+RECENT_DAYS = 14
+
+
+def is_priority(mid: str) -> bool:
+    return any(rx.search(mid) for rx in PRIORITY)
+
+
+def order(todo: list[dict]) -> list[dict]:
+    """Meetings from the last two weeks first, then the priority hearings, then the rest;
+    newest first within each."""
+    recent = (dt.date.today() - dt.timedelta(days=RECENT_DAYS)).isoformat()
+    by_date = sorted(todo, key=lambda x: (x["date"], x["id"]), reverse=True)
+    return sorted(by_date, key=lambda x: 0 if x["date"] >= recent else 1 if is_priority(x["id"]) else 2)
+
+
 def find(since: str, skip: set[str], end: str | None = None, quiet: bool = False) -> list[dict]:
     if not quiet:
         say("Looking at the Commission's YouTube channel.")
@@ -352,9 +375,9 @@ def find(since: str, skip: set[str], end: str | None = None, quiet: bool = False
             "and were skipped. A few of them:")
         for t in odd[:15]:
             say("   " + t)
-    # Newest first, so the latest meetings are ready to use soonest.
-    todo.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
-    return todo
+    # Newest first, so the latest meetings are ready to use soonest, with the priority
+    # hearings ahead of older meetings.
+    return order(todo)
 
 
 def sha256(p: Path) -> str:
@@ -791,7 +814,7 @@ def main() -> int:
                          if t["id"] not in {x["id"] for x in todo}]
                 if fresh:
                     say("New on the channel since this run started: " + ", ".join(t["id"] for t in fresh))
-                todo = sorted(fresh + todo, key=lambda x: (x["date"], x["id"]), reverse=True)
+                todo = order(fresh + todo)
             except (Exception, SystemExit) as err:
                 say(f"Couldn't look at the channel again ({err}); going on with the list I have.")
     held = sorted(p.parent.name for p in OUT.glob("*/held.json"))
