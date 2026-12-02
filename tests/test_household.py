@@ -222,3 +222,44 @@ class MenuTabsTest(unittest.TestCase):
         self.assertIn('href="disconnections.html" class="k-records">Disconnections</a>', html_)
         with mock.patch.object(site, "household_live", return_value=False):
             self.assertNotIn("disconnections.html", site.page("Search", "<p>x</p>", "search"))
+
+
+class BillPartsTest(unittest.TestCase):
+    """Bill parts rebuilt from the tariff sheets (data/reference/bill-parts.json)."""
+    def setUp(self):
+        self.ref = h.load_bill_parts()
+        self.sheet = self.ref["sets"][-1]
+
+    def _text(self, doc):
+        from pathlib import Path
+        d = Path(h.ROOT) / "data" / "text" / str(doc)[:3] / str(doc)
+        return "".join(p.read_text(errors="ignore") for p in sorted(d.glob("*.txt")))
+
+    def test_every_quote_is_in_the_filing(self):
+        for s in self.ref["sets"]:
+            srcs = [*s["from_source"], s["order_source"]]
+            for p in s["parts"]:
+                srcs += [{"document_id": p["document_id"], "quote": q} for q in p["quotes"]]
+            for src in srcs:
+                t = self._text(src["document_id"])
+                if not t:
+                    self.skipTest(f"stored text for {src['document_id']} not in this checkout")
+                self.assertIn(src["quote"], t, src["document_id"])
+
+    def test_summer_2026_matches_the_survey(self):
+        parts = h.bill_parts(self.sheet, "summer", self.ref["kwh"], self.ref["days"])
+        self.assertEqual(round(sum(p["amount"] for p in parts), 2), 182.93)
+        self.assertEqual([p["key"] for p in parts], ["base", "eccr", "dsm", "fuel", "mff"])
+
+    def test_blocks_and_outside_city(self):
+        w = h.bill_parts(self.sheet, "winter", 1000, 30, inside=False)
+        self.assertAlmostEqual(w[0]["amount"], 0.4603 * 30 + 1000 * 0.082116, places=6)
+        s = h.bill_parts(self.sheet, "summer", 1200, 30)
+        self.assertAlmostEqual(s[0]["amount"], 0.4603 * 30 + 650 * .087738 + 350 * .145738 + 200 * .150828, places=6)
+
+    def test_parts_stay_off_the_live_page_until_paul_says(self):
+        from unittest import mock
+        from harvester import site
+        with mock.patch.object(h, "parts_live", return_value=False):
+            self.assertNotIn('id="parts"', h.body_bills(site))
+        self.assertIn('id="parts"', h.body_bills(site, True))

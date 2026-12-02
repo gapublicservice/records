@@ -1,0 +1,131 @@
+{
+  "note": "The parts of a typical Georgia Power residential bill, rebuilt from Georgia Power's own tariff sheets on file with the Commission. Every rate carries the filing it comes from and the sheet's own words, which a test checks against the stored text. Shown on the Bills page only when data/reference/household.json says \"parts_live\": true (Paul's call).",
+  "kwh": 1000,
+  "days": 30.4167,
+  "days_note": "The Commission's rate survey does not say how many days it bills. 365/12 days, with the inside-city franchise fee, rebuilds the Summer 2026 survey figure to the cent, so this page uses both.",
+  "sets": [
+    {
+      "id": "2026-07",
+      "from": "2026-07-01",
+      "from_note": "The sheets are dated for bills of June 2026. Georgia Power's compliance letter says it will use them beginning July 1, 2026; its May 29 letter says June bills used temporary adjustment riders until the final rates were in place.",
+      "from_source": [
+        {
+          "docket": 44280,
+          "document_id": 227071,
+          "label": "June 30 letter",
+          "quote": "The Company proposes implementation of this compliance filing beginning July 1, 2026."
+        },
+        {
+          "docket": 56765,
+          "document_id": 226753,
+          "label": "May 29 letter",
+          "quote": "Beginning June 1, 2026, these riders will be used in the billing process to facilitate application of the approved base rate adjustment pending full implementation of final non-fuel tariff rates."
+        }
+      ],
+      "check_survey": "Summer 2026",
+      "parts": [
+        {
+          "key": "base",
+          "name": "Base rate (Schedule R-31)",
+          "what": "Georgia Power's basic charge for service and for each kWh used",
+          "docket": 44280,
+          "document_id": 227071,
+          "filed": "2026-06-30",
+          "basic_per_day": 0.4603,
+          "summer": [
+            [
+              650,
+              8.7738
+            ],
+            [
+              350,
+              14.5738
+            ],
+            [
+              null,
+              15.0828
+            ]
+          ],
+          "winter": [
+            [
+              null,
+              8.2116
+            ]
+          ],
+          "quotes": [
+            "SCHEDULE: “R-31”",
+            "$0.4603 per day",
+            "First 650 kWh……………………………………………………………………………..8.7738¢ per kWh",
+            "Next 350 kWh……………………………………………………………………………14.5738¢ per kWh",
+            "Over 1000 kWh……………………………………………………………………….....15.0828¢ per kWh",
+            "All kWh……………………………………………………………………………………...8.2116¢ per kWh"
+          ],
+          "season_quote": "SUMMER - For the Billing Months of June through September"
+        },
+        {
+          "key": "eccr",
+          "name": "Environmental compliance (ECCR-15)",
+          "what": "A percentage of the base bill",
+          "docket": 44280,
+          "document_id": 227071,
+          "filed": "2026-06-30",
+          "pct_of_base": 13.0205,
+          "quotes": [
+            "RECOVERY SCHEDULE: “ECCR-15”",
+            "13.0205% of their base bill calculations"
+          ]
+        },
+        {
+          "key": "dsm",
+          "name": "Energy efficiency programs (DSM-R-16)",
+          "what": "A percentage of the base bill",
+          "docket": 44280,
+          "document_id": 227071,
+          "filed": "2026-06-30",
+          "pct_of_base": 1.1969,
+          "quotes": [
+            "SCHEDULE: “DSM-R-16”",
+            "1.1969% of their base bill calculations"
+          ]
+        },
+        {
+          "key": "fuel",
+          "name": "Fuel (FCR-27)",
+          "what": "A charge for each kWh used",
+          "docket": 56765,
+          "document_id": 226753,
+          "filed": "2026-05-29",
+          "summer_cents": 3.8069,
+          "winter_cents": 3.8561,
+          "quotes": [
+            "SCHEDULE: “FCR-27”",
+            "Secondary Distribution customers\t3.8069¢ per kWh",
+            "Secondary Distribution customers\t3.8561¢ per kWh"
+          ]
+        },
+        {
+          "key": "mff",
+          "name": "Municipal franchise fee (MFF-11)",
+          "what": "A percentage of everything above, inside city limits",
+          "docket": 44280,
+          "document_id": 220052,
+          "filed": "2024-10-01",
+          "pct_inside": 3.0843,
+          "pct_outside": 1.1995,
+          "quotes": [
+            "SCHEDULE: “MFF-11”",
+            "Inside City Limits Municipal Franchise Fee……………………………….3.0843% times usage revenue",
+            "Outside City Limits Municipal Franchise Fee ……………….……………1.1995% times usage revenue"
+          ]
+        }
+      ],
+      "order_source": {
+        "docket": 56765,
+        "document_id": 226753,
+        "quote": "Totaled (including Total Base Bill) to Make:         Bill Before MFF",
+        "note": "Georgia Power's own worked example sets the order: base bill, then ECCR and DSM on the base bill, then fuel, then the franchise fee on the total. Sales tax is local and left out, as the survey leaves it out."
+      }
+    }
+  ],
+  "checked": "2026-12-02T03:40:00+00:00"
+}

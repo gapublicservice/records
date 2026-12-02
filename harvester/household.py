@@ -812,7 +812,7 @@ def bills_chart(items: list[dict]) -> str:
                        "with the bill changes stated in Commission orders. Choose a point for its source.")
 
 
-def section_bills(site, survey: dict, changes: list[dict]) -> str:
+def section_bills(site, survey: dict, changes: list[dict], with_parts: bool = False) -> str:
     items = bill_items(site, survey, changes)
     head = ('<h2 id="bill">What a typical Georgia Power bill costs</h2>'
             f'<p>Two kinds of figures, kept apart and marked. <b>Rate survey</b> figures are the Commission\'s own total for '
@@ -830,11 +830,156 @@ def section_bills(site, survey: dict, changes: list[dict]) -> str:
         for i in reversed(items))
     table = ('<div class="tbl"><table class="wide"><thead><tr><th>When</th><th>Kind</th><th class="num">Figure</th>'
              f'<th>What it is</th><th>Source</th></tr></thead><tbody>{trs}</tbody></table></div>')
-    parts = ('<p>The parts of the bill (base rates, fuel, storm recovery and the other riders) are not on this page yet: '
+    parts = "" if with_parts else ('<p>The parts of the bill (base rates, fuel, storm recovery and the other riders) are not on this page yet: '
              f'they have to be rebuilt from Georgia Power\'s tariff sheets, and those are not in the record yet. {TO_CONFIRM}</p>')
     return (head + key + bills_chart(items) + table + parts
             + site.copied_note(f"Survey figures copied from the Commission's Residential Rate Survey page ({SURVEY_URL}).",
                                survey.get("read")))
+
+
+# --- Parts of the bill, rebuilt from the tariff sheets --------------------------
+# Rates and the sheets' own words live in data/reference/bill-parts.json; a test
+# checks every quote against the stored filing text. Order of calculation is
+# Georgia Power's own worked example (Docket 56765, document 226753).
+
+PART_COLORS = {"base": "var(--ink)", "eccr": "var(--amber)", "dsm": "var(--muted)",
+               "fuel": "var(--graphite, #4E5A66)", "mff": "var(--line)"}
+
+
+def load_bill_parts() -> dict:
+    try:
+        return json.loads((REFERENCE / "bill-parts.json").read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def parts_live() -> bool:
+    try:
+        return bool(json.loads((REFERENCE / "household.json").read_text()).get("parts_live"))
+    except (OSError, ValueError):
+        return False
+
+
+def bill_parts(sheet: dict, season: str, kwh: float, days: float, inside: bool = True) -> list[dict]:
+    """Each part's dollars for one month, in the order Georgia Power calculates them."""
+    by = {p["key"]: p for p in sheet["parts"]}
+    b = by["base"]
+    energy, left = 0.0, kwh
+    for size, cents in b[season]:
+        use = left if size is None else min(left, size)
+        energy += use * cents / 100
+        left -= use
+        if left <= 0:
+            break
+    base = b["basic_per_day"] * days + energy
+    out = [{"key": "base", "amount": base}]
+    for k in ("eccr", "dsm"):
+        out.append({"key": k, "amount": base * by[k]["pct_of_base"] / 100})
+    out.append({"key": "fuel", "amount": kwh * by["fuel"][f"{season}_cents"] / 100})
+    before = sum(x["amount"] for x in out)
+    out.append({"key": "mff", "amount": before * by["mff"]["pct_inside" if inside else "pct_outside"] / 100})
+    for x in out:
+        x.update(part=by[x["key"]])
+    return out
+
+
+def _rate_text(part: dict, season: str) -> str:
+    k = part["key"]
+    if k == "base":
+        blocks = part[season]
+        if len(blocks) == 1:
+            kwh = f"{blocks[0][1]:.4f}¢ a kWh"
+        else:
+            done, bits = 0, []
+            for i, (n, c) in enumerate(blocks):
+                bits.append(f"{c:.4f}¢ a kWh for the first {n:,}" if i == 0 else
+                            f"{c:.4f}¢ for the next {n:,}" if n else f"{c:.4f}¢ over {done:,}")
+                done += n or 0
+            kwh = ", ".join(bits)
+        return f"${part['basic_per_day']:.4f} a day, {kwh}"
+    if "pct_of_base" in part:
+        return f"{part['pct_of_base']:.4f}% of the base rate"
+    if k == "fuel":
+        return f"{part[season + '_cents']:.4f}¢ a kWh"
+    return f"{part['pct_inside']:.4f}% inside city limits ({part['pct_outside']:.4f}% outside)"
+
+
+def parts_chart(site, rows: dict) -> str:
+    W, L, R, rowh = 820, 92, 18, 46
+    H = 30 + rowh * len(rows)
+    top = max(sum(x["amount"] for x in r) for r in rows.values())
+    hi = 20 * int(top // 20 + 1)
+    def x(v): return L + (W - L - R) * v / hi
+    g, marks = [], []
+    for v in range(0, hi + 1, 20):
+        g.append(f'<line class="grid" x1="{x(v):.1f}" x2="{x(v):.1f}" y1="0" y2="{H - 24}"/>'
+                 f'<text class="ax" x="{x(v):.1f}" y="{H - 8}" text-anchor="middle">${v}</text>')
+    for i, (label, parts) in enumerate(rows.items()):
+        y0 = 6 + i * rowh
+        g.append(f'<text class="ax" x="{L - 8}" y="{y0 + 20}" text-anchor="end">{e(label)}</text>')
+        run = 0.0
+        total = sum(p["amount"] for p in parts)
+        for p in parts:
+            pt = p["part"]
+            a = _attrs(f'{label}: {pt["name"]}', f'${p["amount"]:.2f}', "Rebuilt from a tariff sheet", False,
+                       [pt["what"], _rate_text(pt, "summer" if label.startswith("Summer") else "winter"),
+                        f'{p["amount"] / total * 100:.0f}% of this bill'],
+                       f'{site.PSC_DOC}{pt["document_id"]}', f'Tariff filing, Docket {pt["docket"]}')
+            marks.append(f'<rect class="hv" x="{x(run):.1f}" y="{y0}" width="{max(1.0, x(run + p["amount"]) - x(run)):.1f}" '
+                         f'height="30" style="fill:{PART_COLORS[p["key"]]}" tabindex="0" role="button" '
+                         f'aria-label="{e(label)}, {e(pt["name"])}: ${p["amount"]:.2f}" {a}/>')
+            run += p["amount"]
+        g.append(f'<text class="ord-t" x="{x(run) + 8:.1f}" y="{y0 + 20}">${run:.2f}</text>')
+    return _chart((f'viewBox="0 0 {W} {H}"', "".join(g) + "".join(marks)),
+                  "The parts of a 1,000 kWh Georgia Power bill, summer and winter, rebuilt from the tariff sheets. "
+                  "Choose a part for its rate and source.")
+
+
+def section_parts(site, ref: dict, survey: dict) -> str:
+    sets = ref.get("sets") or []
+    if not sets:
+        return ""
+    sh, kwh, days = sets[-1], ref["kwh"], ref["days"]
+    summer, winter = bill_parts(sh, "summer", kwh, days), bill_parts(sh, "winter", kwh, days)
+    tot_s, tot_w = sum(p["amount"] for p in summer), sum(p["amount"] for p in winter)
+    out_s = sum(p["amount"] for p in bill_parts(sh, "summer", kwh, days, inside=False))
+    out_w = sum(p["amount"] for p in bill_parts(sh, "winter", kwh, days, inside=False))
+    when = _day(sh["from"])
+    head = (f'<h2 id="parts">The parts of a {kwh:,} kWh bill</h2>'
+            f'<p>What makes up a {kwh:,} kWh Georgia Power residential bill on the rates in use from bills of {when}, '
+            'rebuilt from the tariff sheets Georgia Power filed with the Commission. Summer is June through September and '
+            'winter is October through May. These are our arithmetic on the filed rates, not a figure the Commission or '
+            'Georgia Power published. Sales tax, which depends on where you live, is left out, as the rate survey leaves it out.</p>')
+    key = '<p class="key">' + "".join(
+        f'<span><i style="background:{PART_COLORS[p["key"]]};border:1px solid var(--ink)"></i>{e(p["part"]["name"])}</span>'
+        for p in summer) + "</p>"
+    chart = parts_chart(site, {"Summer": summer, "Winter": winter})
+    trs = "".join(
+        f'<tr><td>{e(s["part"]["name"])}</td><td>{e(_rate_text(s["part"], "summer"))}'
+        + (f'<br><span class="tc">winter: {e(_rate_text(s["part"], "winter"))}</span>' if s["key"] in ("base", "fuel") else "")
+        + f'</td><td class="num">${s["amount"]:.2f}</td><td class="num">${w["amount"]:.2f}</td>'
+        f'<td>{_doc(site, s["part"]["document_id"], "Filed " + _day(s["part"]["filed"]) + ", Docket " + str(s["part"]["docket"]))}</td></tr>'
+        for s, w in zip(summer, winter))
+    trs += (f'<tr><td><b>Total, inside city limits</b></td><td></td><td class="num"><b>${tot_s:.2f}</b></td>'
+            f'<td class="num"><b>${tot_w:.2f}</b></td><td></td></tr>'
+            f'<tr><td>Total, outside city limits</td><td></td><td class="num">${out_s:.2f}</td><td class="num">${out_w:.2f}</td><td></td></tr>')
+    table = ('<div class="tbl"><table class="wide"><thead><tr><th>Part</th><th>Rate on the sheet</th>'
+             '<th class="num">Summer month</th><th class="num">Winter month</th><th>Tariff sheet</th></tr></thead>'
+             f'<tbody>{trs}</tbody></table></div>')
+    chk = ""
+    sv = (survey.get("surveys") or {}).get(sh.get("check_survey") or "")
+    if sv and sv.get("georgia_power") is not None:
+        same = abs(sv["georgia_power"] - tot_s) < 0.005
+        chk = (f'<p>Check: the Commission\'s {e(sv["survey"])} rate survey gives ${sv["georgia_power"]:.2f} for the same '
+               f'summer month; the rebuilt total is ${tot_s:.2f}'
+               + (", the same to the cent." if same else f". {TO_CONFIRM}") + "</p>")
+    how = (f'<p>How it is figured: the basic service charge for {days:g} days (a year\'s days over twelve), plus the kWh charges; '
+           'environmental compliance and energy efficiency charges as a percentage of that base; fuel for each kWh; then '
+           'the franchise fee on the total, in the order Georgia Power\'s own worked example uses '
+           f'({_doc(site, sh["order_source"]["document_id"], "Docket " + str(sh["order_source"]["docket"]))}). '
+           f'{e(sh["from_note"])} (' + ", ".join(_doc(site, x["document_id"], x["label"]) for x in sh["from_source"]) + ').</p>')
+    return (head + key + chart + table + chk + how
+            + site.copied_note("Rates copied from Georgia Power's tariff sheets on file with the Commission.", ref.get("checked")))
 
 
 def section_gas(site, data: dict) -> str:
@@ -940,13 +1085,16 @@ def _pair(on: str) -> str:
         f'<a target="_self" href="{p}"{" aria-current=\"page\"" if p == on else ""}>{t}</a>' for p, t in a) + "</div>"
 
 
-def body_bills(site) -> str:
+def body_bills(site, with_parts: bool | None = None) -> str:
+    if with_parts is None:
+        with_parts = parts_live()
     return ('<div class="hh">' + _pair(PAGE_BILLS)
             + '<h1>What Georgia households pay for power and gas</h1>'
             '<p class="lede">Georgia Power\'s typical residential bill in each Commission rate survey, the bill changes the '
             'Commission\'s orders state, and what natural gas customers pay in the Atlanta Gas Light area. Every figure links '
             'to the Commission page or filing it comes from.</p>'
-            + section_bills(site, _load("rate-survey.json"), load_bill_changes())
+            + section_bills(site, _load("rate-survey.json"), load_bill_changes(), with_parts)
+            + (section_parts(site, load_bill_parts(), _load("rate-survey.json")) if with_parts else "")
             + section_gas(site, _load("gas-index.json")) + '</div>')
 
 
@@ -982,6 +1130,11 @@ def write_site() -> list[Path]:
                                 (PAGE_DISC, "Disconnections", body_disconnections, "disconnections")):
         (out / name).write_text(site.page(title, fn(site), on, extra_head=STYLE))
         done.append(out / name)
+        if name == PAGE_BILLS and not parts_live():
+            prev = ROOT / "_preview"
+            prev.mkdir(parents=True, exist_ok=True)
+            (prev / name).write_text(site.page(title, body_bills(site, True), on, extra_head=STYLE))
+            print(f"household: bill parts preview written to {(prev / name).relative_to(ROOT)} (not live)")
         print(f"household: page written to {(out / name).relative_to(ROOT)}"
               + ("" if is_live() else " (preview only: not live until data/reference/household.json says so)"))
     return done
