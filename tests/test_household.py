@@ -164,6 +164,19 @@ class PagesTest(unittest.TestCase):
         self.assertIn("Docket 42516", b)
 
 
+class GasTableFilesTest(unittest.TestCase):
+    """Every month page also links the site's own forms. Nov 2026: all 94 months
+    had stored the Senior Energy Assistance application instead of the table."""
+    def test_site_forms_left_out_and_the_month_first(self):
+        murl = "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2026/"
+        form = "/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf"
+        links = [(form, "Apply"), ("/site/assets/files/9/other.pdf", "Other"),
+                 ("/site/assets/files/9/november_2026_marketers.pdf", "November 2026")]
+        got = h.gas_table_files(links, murl, "2026-11", {"https://psc.ga.gov" + form})
+        self.assertEqual(got, ["https://psc.ga.gov/site/assets/files/9/november_2026_marketers.pdf",
+                               "https://psc.ga.gov/site/assets/files/9/other.pdf"])
+
+
 class CombinedBillsTest(unittest.TestCase):
     def test_survey_and_orders_are_marked_apart(self):
         from harvester import site

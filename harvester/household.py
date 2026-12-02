@@ -25,6 +25,7 @@ to _preview/ and is not published.
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -478,6 +479,25 @@ def gas_month_links(page: bytes | str) -> list[tuple[str, str]]:
     return out
 
 
+def gas_table_files(links, murl: str, ym: str, site_files: set) -> list[str]:
+    """A month page's .pdf and .xlsx links, leaving out files the whole site links
+    to, with the ones that name the month or the index first."""
+    year, mon = ym.split("-")
+    name = MONTH_NAMES[int(mon) - 1].lower()
+    out = []
+    for h, text in links:
+        raw = urllib.parse.urljoin(murl, h.strip())
+        if not raw.lower().split("?")[0].endswith((".pdf", ".xlsx")) or raw in site_files:
+            continue
+        u = urllib.parse.quote(raw, safe=":/?=&%#~+")
+        if u not in out:
+            out.append(u)
+    def rank(u):
+        low = urllib.parse.unquote(u).lower()
+        return (0 if (name in low or name[:3] in low) and year in low else 1 if ("pric" in low or "index" in low) else 2)
+    return sorted(out, key=rank)
+
+
 def parse_gas_pdf_text(text: str) -> dict:
     """AGL's base charge and the spread of typical marketer bills from one month's table."""
     base = None
@@ -551,40 +571,45 @@ def fetch() -> int:
     path = OUT_DIR / "gas-index.json"
     old = json.loads(path.read_text()) if path.exists() else {"months": {}}
     months, problems = old.get("months", {}), []
+    site_files = set()
     try:
-        links = gas_month_links(f.get(GAS_INDEX_URL))
+        index_html = f.get(GAS_INDEX_URL)
+        links = gas_month_links(index_html)
+        # Files linked from the index page too (header, footer, sidebar) are the
+        # site's own forms, not a month's table.
+        site_files = {urllib.parse.urljoin(GAS_INDEX_URL, h.strip()) for h, _ in parse_html(index_html).links}
     except Exception as ex:
         links = []
         problems.append(f"index page: {type(ex).__name__}")
     for ym, murl in links:
-        if ym in months and months[ym].get("pdf"):
+        if months.get(ym, {}).get("marketers"):
             continue  # a month's table doesn't change once posted; read it once
         stage = "month page"
         try:
-            mp = parse_html(f.get(murl))
-            files = []
-            for h, _ in mp.links:
-                u = urllib.parse.urljoin(murl, h.strip())
-                if u.lower().split("?")[0].endswith((".pdf", ".xlsx")) and u not in files:
-                    files.append(urllib.parse.quote(u, safe=":/?=&%#~+"))
+            files = gas_table_files(parse_html(f.get(murl)).links, murl, ym, site_files)
             if not files:
                 problems.append(f"{ym}: no table file on the page")
                 continue
             stage = "table file"
-            data, pdf, tried = None, None, []
+            tried, kept = [], None
             for u in files:
                 try:
-                    data, pdf = f.get(u, max_bytes=20_000_000), u
-                    break
+                    data = f.get(u, max_bytes=20_000_000)
                 except Exception as ex:
                     tried.append(f"{u} ({type(ex).__name__} {getattr(ex, 'code', '')})".replace(" )", ")"))
-            if data is None:
+                    continue
+                text, how = extract.text_for(u.split("/")[-1].split("?")[0], data)
+                got = parse_gas_pdf_text(text or "")
+                if got["marketers"]:
+                    kept = {**got, "page": murl, "pdf": u, "read": now,
+                            "sha256": hashlib.sha256(data).hexdigest()}
+                    break
+                tried.append(f"{u} (no marketer bills found)")
+            if kept:
+                months[ym] = kept
+            else:
+                months.pop(ym, None)
                 problems.append(f"{ym}: table file: " + "; ".join(tried))
-                continue
-            text, how = extract.text_for(pdf.split("/")[-1], data)
-            got = parse_gas_pdf_text(text or "")
-            months[ym] = {**got, "page": murl, "pdf": pdf, "read": now,
-                          "sha256": __import__("hashlib").sha256(data).hexdigest()}
         except Exception as ex:
             problems.append(f"{ym}: {stage}: {type(ex).__name__} {getattr(ex, 'code', '')}".strip())
     save_json(path, {"read": now, "page": GAS_INDEX_URL, "months": dict(sorted(months.items())),
