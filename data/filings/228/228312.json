@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109529,
+      "bytes": 5978760,
+      "fetched": "2026-12-02T16:44:01+00:00",
       "name": "43510-41559 Order and Dissent.pdf",
-      "text": "not read yet",
+      "sha256": "a5db67154d9905d16bf5b39d953b4dbca4a897e31c965d7719f52683a019b356",
+      "text": "ocr (tesseract; 15 pages), after pdftotext found little text",
+      "text_file": "data/text/228/228312/109529.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228312/109529"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 228312,
   "filed_date": "2026-09-04",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-02",
   "received_date": "2026-09-04",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228312"
 }

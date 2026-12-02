@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 110103,
+      "bytes": 213132,
+      "fetched": "2026-12-02T16:45:42+00:00",
       "name": "56181 Order Approving Beaver Creek Solar Amendment.docx",
-      "text": "not read yet",
+      "sha256": "a7589e390b0b7ee0f8a9f7882309213f1e9f05db831b579dd51a6a00d6f6ac94",
+      "text": "docx",
+      "text_file": "data/text/229/229190/110103.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229190/110103"
     },
     {
       "attachment_id": 110104,
+      "bytes": 692634,
+      "fetched": "2026-12-02T16:45:47+00:00",
       "name": "229190.pdf",
-      "text": "not read yet",
+      "sha256": "110249781664f99c07b90bbd8d87b8c6d432589fd630c03c6fe9e7fcf0b2d703",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229190/110104.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229190/110104"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 229190,
   "filed_date": "2026-10-20",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-02",
   "received_date": "2026-10-20",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229190"
 }
