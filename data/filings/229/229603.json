@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110666,
+      "bytes": 104366,
+      "fetched": "2026-12-02T18:49:18+00:00",
+      "name": "docket_42315_annual_true_up_filing_12012026.zip",
+      "sha256": "bf33edcbdef2a2efd91513355502092ce9999a0b619f10fad5c7d3ac2bd9af51",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229603/110666.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229603/110666"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Annual True Up Filing",
+  "dockets": [
+    42315
+  ],
+  "document_id": 229603,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229603"
+}

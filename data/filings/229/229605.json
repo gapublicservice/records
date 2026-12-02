@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110668,
+      "bytes": 219322,
+      "fetched": "2026-12-02T18:49:22+00:00",
+      "name": "57171 Cover Letter; Staff's Proposed Order .docx",
+      "sha256": "bc48b91491fbaa24aa7efb79affaceae11177d4f92696cd456a1cb388b312116",
+      "text": "docx",
+      "text_file": "data/text/229/229605/110668.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229605/110668"
+    },
+    {
+      "attachment_id": 110669,
+      "bytes": 240389,
+      "fetched": "2026-12-02T18:49:23+00:00",
+      "name": "57171 PIA Staff's Proposed Order.docx",
+      "sha256": "90d5aa2aff3f62e7009c6a96614774b3ee57e6b12c1ad7b8825aa4b86b68e52b",
+      "text": "docx",
+      "text_file": "data/text/229/229605/110669.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229605/110669"
+    }
+  ],
+  "company": "Staff",
+  "description": "PIA Staff’s Proposed Order Adopting Stipulation",
+  "dockets": [
+    57171
+  ],
+  "document_id": 229605,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229605"
+}

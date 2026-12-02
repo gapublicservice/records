@@ -888,7 +888,9 @@
     "first_filed": "2022-09-21",
     "last_filed": "2026-11-20",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "46-4-161": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -1797,9 +1799,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 649,
+    "filings": 651,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-11-19",
+    "last_filed": "2026-12-02",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -1819,14 +1821,16 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 85,
+    "filings": 86,
     "first_filed": "2022-11-01",
-    "last_filed": "2026-11-18",
+    "last_filed": "2026-12-02",
     "laws": {
-      "Gas rules": 12
+      "Gas rules": 13
     },
     "laws_cited": {
-      "515-7-5-.06": 6,
+      "10-1-761": 1,
+      "46-4-161": 1,
+      "515-7-5-.06": 7,
       "515-7-5-.07": 6
     },
     "proceedings": {},
@@ -6947,17 +6951,25 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Washington": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 97,
+    "filings": 99,
     "first_filed": "2022-09-21",
-    "last_filed": "2026-11-13",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-02",
+    "laws": {
+      "Cogeneration and Distributed Generation Act": 1
+    },
+    "laws_cited": {
+      "46-3-50": 1
+    },
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Central Savannah River Area": 1
+    },
     "units": [
       "Electric"
     ]
@@ -7155,15 +7167,15 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 531,
+    "filings": 534,
     "first_filed": "2022-09-20",
-    "last_filed": "2026-12-01",
+    "last_filed": "2026-12-02",
     "laws": {
       "Telecommunications rules": 1
     },
     "laws_cited": {
       "46-5-165": 1,
-      "46-5-166": 1,
+      "46-5-166": 4,
       "46-5-167": 1,
       "515-12-1-.39": 1
     },
@@ -11696,9 +11708,9 @@
       "Bibb": 1,
       "Chatham": 6,
       "Clarke": 1,
-      "Dawson": 2,
+      "Dawson": 3,
       "Effingham": 1,
-      "Glynn": 4,
+      "Glynn": 5,
       "Hall": 4,
       "Jackson": 8,
       "Lowndes": 1,
@@ -11710,8 +11722,18 @@
     "filings": 68,
     "first_filed": "2022-09-22",
     "last_filed": "2026-11-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-23": 1,
+      "46-4-150": 1,
+      "46-4-161": 1,
+      "515-7-5-.07": 1
+    },
     "proceedings": {},
     "regions": {
       "Coastal": 10,
@@ -11722,7 +11744,7 @@
       "Southern Georgia": 1
     },
     "regions_in_text": {
-      "Coastal": 1,
+      "Coastal": 2,
       "Georgia Mountains": 1,
       "Northeast Georgia": 1,
       "Northwest Georgia": 1
@@ -12346,9 +12368,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 275,
+    "filings": 277,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-11-30",
+    "last_filed": "2026-12-02",
     "laws": {
       "Commission powers": 1
     },
@@ -14202,8 +14224,9 @@
       "Chatham": 5,
       "Cherokee": 5,
       "Coweta": 1,
-      "Dawson": 1,
+      "Dawson": 2,
       "Gilmer": 2,
+      "Glynn": 1,
       "Gordon": 1,
       "Jackson": 4,
       "Jeff Davis": 1,
@@ -14219,10 +14242,16 @@
     "first_filed": "2022-09-19",
     "last_filed": "2026-11-17",
     "laws": {
-      "Gas rules": 3
+      "Commission powers": 1,
+      "Gas rules": 4
     },
     "laws_cited": {
-      "515-7-5-.07": 3
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-23": 1,
+      "46-4-150": 1,
+      "46-4-161": 1,
+      "515-7-5-.07": 4
     },
     "proceedings": {},
     "regions": {
@@ -14235,7 +14264,9 @@
       "Southern Georgia": 1,
       "Three Rivers": 1
     },
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Coastal": 1
+    },
     "units": [
       "Natural Gas"
     ]
@@ -39224,19 +39255,33 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Emanuel": 1,
+      "Irwin": 1,
+      "Wilkinson": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
     "filings": 28,
     "first_filed": "2025-06-05",
     "last_filed": "2026-10-20",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "IRP and RFP rules": 1,
+      "Integrated Resource Planning Act": 1
+    },
+    "laws_cited": {
+      "46-3A-4": 1,
+      "515-3-4-.04": 1
+    },
     "proceedings": {
       "Certification": "the docket's title says \"CERTIFICATION\""
     },
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Heart of Georgia Altamaha": 1,
+      "Middle Georgia": 1,
+      "Southern Georgia": 1
+    },
     "units": [
       "Electric"
     ]
@@ -46236,9 +46281,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 97,
+    "filings": 98,
     "first_filed": "2026-01-21",
-    "last_filed": "2026-11-03",
+    "last_filed": "2026-12-02",
     "laws": {
       "Commission powers": 2,
       "Fuel cost recovery law": 10,
@@ -48656,8 +48701,15 @@
     "filings": 20,
     "first_filed": "2026-04-21",
     "last_filed": "2026-11-16",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-26.5": 1,
+      "515-7-2-.08": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -49212,19 +49264,36 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Appling": 1,
+      "Decatur": 1,
+      "Jefferson": 1,
+      "Sumter": 1,
+      "Warren": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
     "filings": 14,
     "first_filed": "2026-06-01",
     "last_filed": "2026-09-02",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "IRP and RFP rules": 1,
+      "Integrated Resource Planning Act": 1
+    },
+    "laws_cited": {
+      "46-3A-4": 1,
+      "515-3-4-.04": 1
+    },
     "proceedings": {
       "Certification": "the docket's title says \"CERTIFICATION\""
     },
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Central Savannah River Area": 1,
+      "Heart of Georgia Altamaha": 1,
+      "River Valley": 1,
+      "Southwest Georgia": 1
+    },
     "units": [
       "Electric"
     ]
@@ -49440,9 +49509,9 @@
       "Georgia Power Company"
     ],
     "disagreement_filings": 2,
-    "filings": 36,
+    "filings": 38,
     "first_filed": "2026-07-07",
-    "last_filed": "2026-12-01",
+    "last_filed": "2026-12-02",
     "laws": {
       "Fuel cost recovery law": 1
     },
@@ -50067,9 +50136,9 @@
       "VoltaGrid, LLC"
     ],
     "disagreement_filings": 14,
-    "filings": 46,
+    "filings": 47,
     "first_filed": "2026-07-13",
-    "last_filed": "2026-12-01",
+    "last_filed": "2026-12-02",
     "laws": {
       "Cogeneration and Distributed Generation Act": 12,
       "Commission powers": 9,

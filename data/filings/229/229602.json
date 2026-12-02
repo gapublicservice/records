@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110665,
+      "bytes": 55188,
+      "fetched": "2026-12-02T18:49:16+00:00",
+      "name": "stream_georgia_gas_spe_llcs_sqm_-_2026_public_disclosure (10).zip",
+      "sha256": "287f6ffef8a9d830ac0e84b052d2f97ede935609bbeb2c806e230d01bb3b147d",
+      "text": "zip (1 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229602/110665.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229602/110665"
+    }
+  ],
+  "company": "Stream Georgia Gas SPE, LLC",
+  "description": "SQM Monthly Report for Call Center Response and Billing Accuracy for November 2026.",
+  "dockets": [
+    15296
+  ],
+  "document_id": 229602,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229602"
+}

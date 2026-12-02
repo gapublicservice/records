@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110659,
+      "bytes": 908992,
+      "fetched": "2026-12-02T18:46:57+00:00",
+      "name": "dkt_56765_stf-pia-8_pd.zip",
+      "sha256": "790a1c95799ece566e8c11847eee0a13990fbc398114e808b3924dbe488dc183",
+      "text": "zip (3 read; 2 not read: 2 .xlsx (openpyxl not installed); 2 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229596/110659.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229596/110659"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 56765 STF-PIA-8 Data Request Responses",
+  "dockets": [
+    56765
+  ],
+  "document_id": 229596,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229596"
+}

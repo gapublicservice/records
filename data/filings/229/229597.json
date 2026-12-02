@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110660,
+      "bytes": 5095383,
+      "fetched": "2026-12-02T18:49:06+00:00",
+      "name": "public_disclosure_rate_filing.pdf",
+      "sha256": "5cf580da0ae47feb1f94b9217804c51ca62f5405201bc67e8fd5bf852da780a1",
+      "text": "ocr (tesseract; 77 pages)",
+      "text_file": "data/text/229/229597/110660.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229597/110660"
+    }
+  ],
+  "company": "Washington EMC",
+  "description": "Washington EMC new rate",
+  "dockets": [
+    31536
+  ],
+  "document_id": 229597,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229597"
+}

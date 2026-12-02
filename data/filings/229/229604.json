@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110667,
+      "bytes": 263180,
+      "fetched": "2026-12-02T18:49:20+00:00",
+      "name": "docket_42315_affiliate_transaction_report_12022026.zip",
+      "sha256": "4b2e5b644e23df7d6bf01cf27ebf11e798d55bd7a5a4a097e199e8ff0f941732",
+      "text": "zip (1 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229604/110667.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229604/110667"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Affiliate Transaction Filing",
+  "dockets": [
+    42315
+  ],
+  "document_id": 229604,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229604"
+}
