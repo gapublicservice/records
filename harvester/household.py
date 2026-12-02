@@ -494,6 +494,8 @@ def gas_table_files(links, murl: str, ym: str, site_files: set) -> list[str]:
             out.append(u)
     def rank(u):
         low = urllib.parse.unquote(u).lower()
+        if "senior" in low or re.search(r"[_/-]sr[_.-]", low):
+            return 3  # the senior pricing sheet, not the marketers index
         return (0 if (name in low or name[:3] in low) and year in low else 1 if ("pric" in low or "index" in low) else 2)
     return sorted(out, key=rank)
 
@@ -601,7 +603,7 @@ def fetch() -> int:
                 text, how = extract.text_for(u.split("/")[-1].split("?")[0], data)
                 got = parse_gas_pdf_text(text or "")
                 if got["marketers"]:
-                    kept = {**got, "page": murl, "pdf": u, "read": now,
+                    kept = {**got, "page": murl, "pdf": u, "read": now, "text_head": (text or "")[:3000],
                             "sha256": hashlib.sha256(data).hexdigest()}
                     break
                 tried.append(f"{u} (no marketer bills found)")
@@ -853,6 +855,13 @@ def load_bill_parts() -> dict:
         return {}
 
 
+def gas_rows_checked() -> bool:
+    try:
+        return bool(json.loads((REFERENCE / "household.json").read_text()).get("gas_rows_checked"))
+    except (OSError, ValueError):
+        return False
+
+
 def parts_live() -> bool:
     try:
         return bool(json.loads((REFERENCE / "household.json").read_text()).get("parts_live"))
@@ -988,6 +997,11 @@ def section_gas(site, data: dict) -> str:
             '<p>Each month the Commission\'s Marketers Pricing Index lists what a typical customer in the Atlanta Gas Light '
             'area would pay each gas marketer, and the Atlanta Gas Light base charge.</p>')
     rows = [(m, v) for m, v in sorted(months.items(), reverse=True) if v.get("marketers")]
+    if not gas_rows_checked():
+        # Dec 2, 2026: the first full read took the senior pricing sheets and the
+        # parser misread them (base charge in the hundreds, "bills" under $5).
+        # Rows stay off the page until a read is checked against the tables.
+        rows = []
     if not rows:
         return head + f'<p>The pricing index has not been read into the record yet. {TO_CONFIRM}</p>'
     trs = "".join(

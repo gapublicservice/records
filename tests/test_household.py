@@ -156,8 +156,10 @@ class PagesTest(unittest.TestCase):
         self.assertEqual(g["highest"]["bill"], 95.25)
 
     def test_page_builds_with_no_data_and_marks_gaps(self):
+        from unittest import mock
         from harvester import site
-        b = h.body(site)
+        with mock.patch.object(h, "_load", return_value={}):
+            b = h.body(site)
         self.assertIn("What Georgia households pay", b)
         self.assertIn("Georgia Power residential disconnections", b)
         self.assertIn("[to confirm]", b)
@@ -263,3 +265,22 @@ class BillPartsTest(unittest.TestCase):
         with mock.patch.object(h, "parts_live", return_value=False):
             self.assertNotIn('id="parts"', h.body_bills(site))
         self.assertIn('id="parts"', h.body_bills(site, True))
+
+
+class GasRowsHeldTest(unittest.TestCase):
+    def test_rows_stay_off_until_checked(self):
+        from unittest import mock
+        from harvester import site
+        data = {"months": {"2026-11": {"page": "https://psc.ga.gov/x/", "agl_base_charge": 580.53, "marketers": 7,
+                                       "lowest": {"bill": 3.99}, "highest": {"bill": 4.95}}}}
+        with mock.patch.object(h, "gas_rows_checked", return_value=False):
+            self.assertNotIn("580.53", h.section_gas(site, data))
+        with mock.patch.object(h, "gas_rows_checked", return_value=True):
+            self.assertIn("580.53", h.section_gas(site, data))
+
+    def test_senior_sheet_goes_last(self):
+        murl = "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2026/"
+        links = [("/site/assets/files/9796/november_2026_senior_pricing.pdf", "Senior"),
+                 ("/site/assets/files/9796/november_2026_pricing.pdf", "Pricing")]
+        self.assertEqual(h.gas_table_files(links, murl, "2026-11", set())[0],
+                         "https://psc.ga.gov/site/assets/files/9796/november_2026_pricing.pdf")
