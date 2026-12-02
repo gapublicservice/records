@@ -3,10 +3,11 @@
     {
       "attachment_id": 106925,
       "bytes": 920739,
-      "fetched": "2026-12-01T10:56:54+00:00",
+      "fetched": "2026-12-02T10:38:25+00:00",
       "name": "56765_-_marta_application_to_intervene_march_4_2026.pdf",
       "sha256": "f8bdea1008deb810a87c987578be0c342356128b21f128fc3ca45a6108d2510a",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/225/225684/106925.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225684/106925"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 225684,
   "filed_date": "2026-03-04",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-03-04",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=225684"
 }

@@ -3,10 +3,11 @@
     {
       "attachment_id": 105749,
       "bytes": 4817644,
-      "fetched": "2026-12-01T10:56:27+00:00",
+      "fetched": "2026-12-02T10:33:58+00:00",
       "name": "sierra_club_and_sace_motion_for_extension_of_filing_deadlines_and_for_continuance_as_filed.pdf",
       "sha256": "e01e28a7844d74935fd8fd4a46e7a53464c96fdc834e461af80cc309bd863541",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/224/224473/105749.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224473/105749"
     }
@@ -19,7 +20,7 @@
   ],
   "document_id": 224473,
   "filed_date": "2025-11-12",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2025-11-12",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=224473"
 }

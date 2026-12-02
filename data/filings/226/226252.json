@@ -3,10 +3,11 @@
     {
       "attachment_id": 107567,
       "bytes": 3505360,
-      "fetched": "2026-12-01T10:57:01+00:00",
+      "fetched": "2026-12-02T10:39:08+00:00",
       "name": "44280_-_daniel_hecht_direct_testimony_april_17_2026.pdf",
       "sha256": "9dfc1ab486f2f560e8f785bf8f6c0f21fc27faf6b011f1acf8d06993dfc2cca2",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 16 pages)",
+      "text_file": "data/text/226/226252/107567.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226252/107567"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 226252,
   "filed_date": "2026-04-17",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-04-17",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226252"
 }

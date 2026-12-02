@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110651,
+      "bytes": 462043,
+      "fetched": "2026-12-02T10:23:33+00:00",
+      "name": "semi_annual_lifeline_report_wht_2026.pdf",
+      "sha256": "de15acb2038cf1e5155101a1fc9732501b9e9b0d3ed6733b56c95b09e28eaed2",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229588/110651.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229588/110651"
+    }
+  ],
+  "company": "Waverly Hall Telephone, LLC",
+  "description": "Semi-Annual Lifeline Subscriber Report.",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229588,
+  "filed_date": "2026-12-01",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-01",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229588"
+}

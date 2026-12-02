@@ -3,10 +3,11 @@
     {
       "attachment_id": 105755,
       "bytes": 383625,
-      "fetched": "2026-12-01T10:56:27+00:00",
+      "fetched": "2026-12-02T10:34:02+00:00",
       "name": "certificate_of_service_metz_testimony_on_behalf_of_sierra_club_and_sace_pv_and_tsv_as_filed (1).pdf",
       "sha256": "ac87ded37360e62da3c9609fb5026cae144140296629e88a4c5e6b00207f64a5",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/224/224480/105755.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224480/105755"
     }
@@ -19,7 +20,7 @@
   ],
   "document_id": 224480,
   "filed_date": "2025-11-12",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2025-11-12",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=224480"
 }

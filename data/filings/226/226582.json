@@ -3,10 +3,11 @@
     {
       "attachment_id": 107846,
       "bytes": 1167659,
-      "fetched": "2026-12-01T10:57:08+00:00",
+      "fetched": "2026-12-02T10:39:43+00:00",
       "name": "marta_brief_may_14_2026.pdf",
       "sha256": "714ad0608e0b211a0952e691948392ce498348490ae94e9226c95fac64f36fee",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/226/226582/107846.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226582/107846"
     }
@@ -18,7 +19,7 @@
   ],
   "document_id": 226582,
   "filed_date": "2026-05-14",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-05-14",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226582"
 }

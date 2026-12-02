@@ -3,7 +3,7 @@
     {
       "attachment_id": 106462,
       "bytes": 234186,
-      "fetched": "2026-12-01T10:56:43+00:00",
+      "fetched": "2026-12-02T10:37:19+00:00",
       "name": "Staff Proposed PSO 44280 Storm Cost Recovery.docx",
       "sha256": "60e1f89fc96878194eb1a08ff25af6c32a2d92634658960cbc74deb94e8e5069",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 106463,
       "bytes": 2419559,
-      "fetched": "2026-12-01T10:56:44+00:00",
+      "fetched": "2026-12-02T10:37:35+00:00",
       "name": "225178.pdf",
       "sha256": "a70cc1ad1bbd6ca33161d541d5ff68d1919e3017156c008675423ea9e18971af",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/225/225178/106463.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/225178/106463"
     }
@@ -29,7 +30,7 @@
   ],
   "document_id": 225178,
   "filed_date": "2026-01-21",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-01-21",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=225178"
 }

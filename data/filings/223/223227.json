@@ -3,10 +3,11 @@
     {
       "attachment_id": 104462,
       "bytes": 4435535,
-      "fetched": "2026-12-01T10:56:05+00:00",
+      "fetched": "2026-12-02T10:30:19+00:00",
       "name": "56002_56003_-_rsm_final_brief_july_3_2025.pdf",
       "sha256": "a69987051b15d2506c9fdff4d60866a8808e97df2f3980293a4e030f77129005",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 19 pages)",
+      "text_file": "data/text/223/223227/104462.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223227/104462"
     }
@@ -19,7 +20,7 @@
   ],
   "document_id": 223227,
   "filed_date": "2025-07-03",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2025-07-03",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=223227"
 }

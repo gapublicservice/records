@@ -3,7 +3,7 @@
     {
       "attachment_id": 108426,
       "bytes": 240425,
-      "fetched": "2026-12-01T10:57:18+00:00",
+      "fetched": "2026-12-02T10:41:04+00:00",
       "name": "PSO RTP Proceeding.docx",
       "sha256": "a8b397a87e39877e6e94e34517535a5c6320d321fb63ee099dd7f57dff96bd8e",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 108427,
       "bytes": 2684797,
-      "fetched": "2026-12-01T10:57:19+00:00",
+      "fetched": "2026-12-02T10:41:21+00:00",
       "name": "227135.pdf",
       "sha256": "b1df84b84387f167193cd82dd037558ad3c85cd14f889a1b8bced1e9142873ea",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/227/227135/108427.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227135/108427"
     }
@@ -29,7 +30,7 @@
   ],
   "document_id": 227135,
   "filed_date": "2026-07-07",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-07-07",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227135"
 }

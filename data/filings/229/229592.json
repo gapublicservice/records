@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110655,
+      "bytes": 307704,
+      "fetched": "2026-12-02T10:23:41+00:00",
+      "name": "public_service_-_docket_32235_hb_168_local_rate_compliance_12-1-26.zip",
+      "sha256": "23ff2450034706d01fcb2524240b1af0b4ca6199adbe1970012ba4e05e1d4526",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229592/110655.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229592/110655"
+    }
+  ],
+  "company": "Public Service Telephone Company",
+  "description": "Public Service Telephone Company Benchmark Rate Adjustment",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229592,
+  "filed_date": "2026-12-01",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-01",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229592"
+}

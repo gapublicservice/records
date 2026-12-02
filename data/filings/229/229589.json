@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110652,
+      "bytes": 601945,
+      "fetched": "2026-12-02T10:23:35+00:00",
+      "name": "57171_rtp_fuel_credit_methodology_stipulation_with_rsm.zip",
+      "sha256": "ff88733517f0c57392d33a27d511402c3b1753404fd00448cb9add88f7532a1b",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229589/110652.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229589/110652"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "Updated Stipulation Adding Resource Supply Management",
+  "dockets": [
+    57171
+  ],
+  "document_id": 229589,
+  "filed_date": "2026-12-01",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-01",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229589"
+}

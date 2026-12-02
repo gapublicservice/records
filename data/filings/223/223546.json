@@ -3,7 +3,7 @@
     {
       "attachment_id": 104801,
       "bytes": 232754,
-      "fetched": "2026-12-01T10:56:11+00:00",
+      "fetched": "2026-12-02T10:31:38+00:00",
       "name": "DN56298 DN56310 PSO.docx",
       "sha256": "a5ff75fe648a9f42532265d87b3e9f3afea30530f6421355451e85ee830f38b0",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 104802,
       "bytes": 4107005,
-      "fetched": "2026-12-01T10:56:12+00:00",
+      "fetched": "2026-12-02T10:32:03+00:00",
       "name": "223546.pdf",
       "sha256": "56ad217cee78d9cdf83c663becbc60bdffccd8907a8328d67817bc9a89d6bb87",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 10 pages)",
+      "text_file": "data/text/223/223546/104802.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223546/104802"
     }
@@ -30,7 +31,7 @@
   ],
   "document_id": 223546,
   "filed_date": "2025-08-05",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2025-08-05",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=223546"
 }

@@ -1,853 +1,1605 @@
 {
   "months": {
     "2019-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.16,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4302/january_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "73ef713cb369ea3b884c680bb20ec3e1d11a1804a9be4885972541f736d326b5",
+      "therms": 141
     },
     "2019-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.29,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4315/february_2019_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "18830ccbd03241509704e956bf8f58cf6ff8a84ec6e67c96f7e7df73e958dd45",
+      "therms": 108
     },
     "2019-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.29,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4325/march_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "1b961a93d3206a39ac742504fbf1f8e35fc6d93b1a50ac3690c80c0b700488e0",
+      "therms": 108
     },
     "2019-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.07,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4339/april_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "4fca38285a090dff2b3daf813cca5e726c760d938652f2b41bd7a983d90f5053",
+      "therms": 42
     },
     "2019-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.2,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4352/may_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "b3d015c4edd26a3d6569041d0c4438b006afbf5d8bcef85049bfcb5441dc409a",
+      "therms": 20
     },
     "2019-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.34,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4365/june_2019_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "6ba95198053e3cdee6c6d209f8dad3d6418b4d0b3160b6e5d5778bbb1904cdfb",
+      "therms": 16
     },
     "2019-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.34,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4378/july_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "1a42b3ab0c672f09cfe9dda1e669c41bf99426f840d99bdc5360f88e0b2db36f",
+      "therms": 16
     },
     "2019-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.34,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4398/august_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "011643d6a67441fc1e2551afb868cea94f1f56e297327cc88e4b2dfc4138b39e",
+      "therms": 16
     },
     "2019-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.34,
+      "highest": {
+        "bill": 5.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4604/september_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "82899569f50cf931cd05969aee467c8edb3c4243d5bd8ffba98d842c4b12b2f0",
+      "therms": 17
     },
     "2019-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.34,
+      "highest": {
+        "bill": 3.99,
+        "marketer": "Customer Service Charge:"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4643/october_2019_senior_pricing_revised.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "fff6f884f72d816018f2836d9a62e01305946d4c27f4c1b983340c21be445bb8",
+      "therms": 38
     },
     "2019-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 348.34,
+      "highest": {
+        "bill": 14.95,
+        "marketer": "Infinite Google Home Fixed Rate Plan - 24, 36, and 60 month plans"
+      },
+      "lowest": {
+        "bill": 0.48,
+        "marketer": "Infinite Energy 6 month plans"
+      },
+      "marketers": 25,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2019/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4668/november_2019_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8f8d0a91980633d323322575245fb52723f888691166710a3f6c5abfad8ff3e2",
+      "therms": 85
     },
     "2019-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 353.12,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/4718/december_2019_senior_pricing_revised.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "f967ae55246502df3111b003399d02adc6960d0bd43c9d673b08bb7e60f5654b",
+      "therms": 134
     },
     "2020-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 353.12,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5125/january_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8f2b81f46080a787b2d47b524ae96dfa2aac118d19a5def8d5cb62f2f81efc6a",
+      "therms": 141
     },
     "2020-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 365.75,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5181/february_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "fb68cf5139a428d086d69558c1af5d4f7c9deb8069575bf175e923443441d86b",
+      "therms": 108
     },
     "2020-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 365.75,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5283/march_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "c5dd1a40529b4d0bcd6454c41a66b8f12747201663f844d96d3dcbd9a0108732",
+      "therms": 108
     },
     "2020-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 365.37,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5335/april_2020_senior_pricing_revised-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "fa4f994abd0d21242ca2384a1083222999cdbbee8eeb3cf209147b989641a3c0",
+      "therms": 42
     },
     "2020-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 365.37,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5389/may_2020_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "44ae223ea03ee40bc3060368a601c3d170781816a2d431d2f336fcb25f692533",
+      "therms": 20
     },
     "2020-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5423/june_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "92df72ead680fd293b0c0b1c66227ebdbe51c24ba87d1dd21ad9668d83a130f0",
+      "therms": 16
     },
     "2020-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5438/july_2020_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "a04b59e7538fc24064997e1af71c002666d1c3015e3bfb84dbc2ae6431f2c782",
+      "therms": 16
     },
     "2020-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5493/august_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "0d61a3f9246d89030a34ac45261a8e3ef8e5bf28345c016bd80648105554b98b",
+      "therms": 16
     },
     "2020-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5537/september_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8505ba37f63f2ff398d0c69a9fb7cc034ea8acc2db7417a8145b14b0ffeb5efc",
+      "therms": 17
     },
     "2020-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5582/october_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "fdc99845cfd61ac811f62ddba32efe6df08fdf7c4e73f01d19a41967bd984e52",
+      "therms": 38
     },
     "2020-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5600/november_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "a3712107faea54b8aebee0ba6c7845761477f2970c04d822bc98adb06f4c8bac",
+      "therms": 38
     },
     "2020-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2020/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5667/december_2020_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "a294a8bf4d6bbbf76844df2841bd1ea84f4a8a5236cb969b7c48e85b60ab47cd",
+      "therms": 134
     },
     "2021-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5736/january_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "d7006e6f88f33bdf51e046ebebd18e31468d7e8384f6b969592e99f42adeaec5",
+      "therms": 134
     },
     "2021-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5863/february_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "2b5b55f5c050951bee001e9f59b4d4ac9f61ee246c078efc78d8c7f0c3024808",
+      "therms": 108
     },
     "2021-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 367.77,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5925/senior_march_2021_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "72a2e647eca39c5be1e70f51a47d8a29c0bd5f4b435f59a02e1238468b4a38b7",
+      "therms": 108
     },
     "2021-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/5957/april_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "fd2670761a644e755e50c7b317feb83b5148a7090eb2dd2206a28f72fa324fff",
+      "therms": 42
     },
     "2021-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6008/may_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "62371388720ce9a732da8300b5f6be04c3382058dec9e4fd413659edfc539656",
+      "therms": 42
     },
     "2021-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6050/june_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "291b338fad8b35e7745b81973fff5e3fd425be076d2ae0e971446ca3e93c02bd",
+      "therms": 42
     },
     "2021-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6139/july_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8c12ad82aa0ff383176342575360f7c0ec593adbe8508f5f57bb532e333ae7dd",
+      "therms": 16
     },
     "2021-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6222/august_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "9929fea7c5b69833a5f0ca27b5af565b178678b516b46a51f40f0465980ba9e1",
+      "therms": 16
     },
     "2021-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6263/september_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "54a5fbf3f89df342180197a55319f00259906cb6d88bed28f37c2adafe78eb84",
+      "therms": 16
     },
     "2021-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6327/october_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "d571706faddef23770a770a722abee41e525f3c817a360f62d7547bca7159c47",
+      "therms": 38
     },
     "2021-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6360/november_2021_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "9c0dd26a894481e0869499b4ea5327fe0b5941f844212f6828eb239047cf9199",
+      "therms": 38
     },
     "2021-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2021/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6377/december_2021_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "7a2cb05db57271863dc81e630afbefca08af718c649a5d98b511476d564adc03",
+      "therms": 134
     },
     "2022-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6532/january_senior_2022.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "60a8ea2cee200531e1ba466a4a59731fb896a746c5de70ad8531a11f9b255f2e",
+      "therms": 141
     },
     "2022-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6617/february_2022_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "7c4c1e88a5dee85dd38be257959ced946eafdea4dfbb2236a0e02606a85273ae",
+      "therms": 108
     },
     "2022-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 406.68,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6663/senior_march_2022_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "eee978498373f7c1741d1e7fb6660297562c0f3f8ebe97b311cd119298941b32",
+      "therms": 84
     },
     "2022-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.54,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 8,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6703/april_2022_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "de6fcdc4fcf6ddbd4d45302e7349db76d7b00cba8badc5c34aa71dce680b3865",
+      "therms": 42
     },
     "2022-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.54,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6752/sr_may_2022_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "87a0dc9662cd757db3a75244fd8983be6bccb369baf53d8bb3feb901a3a750aa",
+      "therms": 20
     },
     "2022-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.54,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6778/june_2022_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "4c19dad83ed3e771054ee0747d684ae516cc64ee76013829c30ffb30ec986e53",
+      "therms": 16
     },
     "2022-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.54,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6861/july_2022_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "362ec0023c4e180aa9f0aa989f7a7af432a6ad301da3adc1a4f1007b2f30c9d2",
+      "therms": 16
     },
     "2022-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.54,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6964/august_2022_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "2116e032b175605c43e94f4f124dae235377e8619faff17accc02491c44f20bf",
+      "therms": 16
     },
     "2022-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.54,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/6995/september_2022_senior.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "6334acad1f94bed3f124d94234095a58596d7a04c4628dd7cc6aca051a1b822e",
+      "therms": 17
     },
     "2022-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7038/october_2022_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "7357746ca63e211b49a1b2657462f78d8ddbc7c73aac3e2786c00cb091bee23c",
+      "therms": 38
     },
     "2022-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7054/senior_november_2022_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "331faa013d0e6c111c442209a27b95c7162232746447e8bf857a9b4adab8293b",
+      "therms": 85
     },
     "2022-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2022/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7097/december_2022_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "cfc05b7314ac9938f351fded21271b509ca2be75fe4c533006f7277488e4ee7a",
+      "therms": 134
     },
     "2023-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7186/january_2023_sr_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "b3fc474b71486915531e51a691319b41b13b972f0ccc953c5fe43caf6743de8d",
+      "therms": 134
     },
     "2023-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7296/february_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8bf7a80c2a0ccead75b4f2342248d9b703abd6fb680553b2a8c4adac86d77efc",
+      "therms": 108
     },
     "2023-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 434.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 9,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7354/march_2023_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "7f84278fc98b3af95dc25b33f686d0dd6f7c352e7b5cfbf250c5de1881f79e1a",
+      "therms": 84
     },
     "2023-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.56,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7373/april_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "01e51e743834fc2e57642ef39a6b7b516cd9d30bfe062dbd1aab621ee6922586",
+      "therms": 42
     },
     "2023-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.56,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7405/may_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "f477a4f957c77a91b8b54501aa20e30bfe709485c07dc66274372d61aa321f51",
+      "therms": 20
     },
     "2023-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.56,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7435/sr_june_2023_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "b4be3b6ef916d7969fa3a1919487fc2b3f5b37995767b3e91a511749571a9b9b",
+      "therms": 16
     },
     "2023-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.56,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7542/july_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "90add7907c53c92939591104dd031ccc607707941d4c2dcd63ae20fafeba514f",
+      "therms": 16
     },
     "2023-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.56,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7623/august_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "b74015c57a3ac57ce025f373bd887084b60e2ed86312f78be18850fdecca84c8",
+      "therms": 16
     },
     "2023-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.58,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7684/september_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "1f7f88853866fd7f8045ada2706189f96ebc8edba7f8d6309ff0e32265eeb70a",
+      "therms": 17
     },
     "2023-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.58,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7716/october_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "15c06564516178b4c07c152edabb7f80c8f7b918074521ca4c5ab41e39e13bfd",
+      "therms": 38
     },
     "2023-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.58,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7783/november_2023_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "2c097af12b4692b400aee35c6a4fecffc8513c1173f4280ee0655ff41ae82ff9",
+      "therms": 85
     },
     "2023-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2023/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7831/december_2023_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "3b0caaad002485a0f7c3b383bcfcc23984ed0bbf053ce23dda81c78457ad69d3",
+      "therms": 93
     },
     "2024-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/7857/senior_january_2024_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "c1392ee1a499655be1ad50aa8f3d54a5e9c61d4c7b6e6865fda15f408927a5e7",
+      "therms": 125
     },
     "2024-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 460.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8000/february_2024_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "4d112e5529d8c103890055a4ed6342bbf20aa6fb4b49a6fa92c7f03944cb6848",
+      "therms": 116
     },
     "2024-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 463.69,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8033/march_2024_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "cdabd2449260b8c10732beb78fa23cc03eee87e795b7e182c41abc9aa0e35192",
+      "therms": 85
     },
     "2024-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 463.69,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8067/sr_april_2024_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "04ed848ee084842fe848f77f7e0123354fe6bdaca3efcdda7b6e2ce78d6f2eb5",
+      "therms": 47
     },
     "2024-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 463.69,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8118/may_2024_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "05e97870dad1f8330e885853482326916525c9bc0a7e8ebf18acb0dd5dc6e4d9",
+      "therms": 23
     },
     "2024-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 463.69,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8151/sr_june_2024_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "0d4fc25e7876e4bec359fc6cc75aed4669dfbe123d7ca96731f91709b8f41701",
+      "therms": 23
     },
     "2024-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 477.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8250/july_2024_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "2f728e33b83c12ca1392fd863316ca11c547a30d3efc8b5eb51ebd0b133183ef",
+      "therms": 23
     },
     "2024-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 477.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8329/august_2024_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "aed4f1720363f74ca034bf23fb48de301154e22568b46ae67a34211c609e8501",
+      "therms": 23
     },
     "2024-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 477.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8358/senior_september_2024_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "ea488feaf0d11cedc6962b6e053e733dd2231e0b724dcb480429086735d1965b",
+      "therms": 23
     },
     "2024-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 477.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8379/october_2024_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "21e26e5db24b5fcf2eae5c46ce17ecf00f6468cf8f4cb8003d4f395a60d8ff33",
+      "therms": 18
     },
     "2024-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 477.63,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8444/sr_november_2024_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "5a4ca392c6b65c06b5452aea7e3e9ad7992918970ff8644477d9b5279be2e33f",
+      "therms": 52
     },
     "2024-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 479.67,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2024/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8473/december_2024_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "eaf1458097a819002e9c404b53e18978356158b5e87ae0a08faae6d482765ac8",
+      "therms": 93
     },
     "2025-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 479.67,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8515/january_2025_senior_pricing_1_15.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "0dc54769b147b1925908b4fc1ceab9405632c6351fd2fcc53516f0a6f601416a",
+      "therms": 125
     },
     "2025-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 479.67,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8688/february_2025_senior_pricing_2_17_2025-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "bb11be74dc663cc5655d73c8d6e8982d3ccb1e5383b6ef5a4f048a52f1a203dc",
+      "therms": 116
     },
     "2025-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 479.67,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8708/sr_march_2025_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "2bf74390b9f0263001580a41842b1d451443d27c9e76a6c5e47bf0fc1f5ad804",
+      "therms": 85
     },
     "2025-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.72,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8751/april_2025_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "d48b76c272230595e9740427e9b62c752ca8067d187790b0383742c0d040c845",
+      "therms": 47
     },
     "2025-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.72,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8772/may_2025_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "aabe111a2a4c1c82670c900aa6b959cc7b97b771940dd5f945d2c00b46790a15",
+      "therms": 23
     },
     "2025-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.72,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8815/sr_june_2025_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "91b470a4171e9e70f05199ea5f70741b276f179e7f9adfcfe597fe2b987b3d49",
+      "therms": 23
     },
     "2025-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.72,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8898/july_2025_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "030f05cb913b7dac6ff3ace4adf799a31d9263d7011e99ee077af74f3cac5f2d",
+      "therms": 23
     },
     "2025-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.72,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/8994/august_2025_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "cef7a069bdda5e3698696821f82b132881cc595079226d1fc621868d8fbd9cf6",
+      "therms": 23
     },
     "2025-09": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.72,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9046/september_2025_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "3a3f5fef34b0123b1c013efa88cea3ac9fc54cabecea8d70869e7b48abe4296e",
+      "therms": 23
     },
     "2025-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.59,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9060/october_2025_sr_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "faee9944353bf5181a00c948afce08a3fc6db3fc98c6335d9de9b33167550782",
+      "therms": 18
     },
     "2025-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.59,
+      "highest": {
+        "bill": 8.99,
+        "marketer": "Georgia Natural Gas Fixed Rate Plan 18 month"
+      },
+      "lowest": {
+        "bill": 0.2,
+        "marketer": "Total Monthly Bill for Typical Customer"
+      },
+      "marketers": 72,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9105/november_2025_senior_pricing.xlsx",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "5d23a64e1c2bdd342f8e85f8401d98e7d4c99554900a9a3b2eba4b04e549f4e3",
+      "therms": 52
     },
     "2025-12": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 536.59,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2025/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9159/december_2025_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "2074ca86ac1872c6adae6d22c437904a259697c252e604a4784b47103dc78f9f",
+      "therms": 93
     },
     "2026-01": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 582.14,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9224/january_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "4a48e139dcd678e6776439a1f807f67be8d6148e1ce5b7963dbae5e7a59c9f7e",
+      "therms": 125
     },
     "2026-02": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 582.18,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9356/february_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "ad3e3f01f3a7d65ee497eb9ef53b51cce67f371e349f1b4b4636666096845ace",
+      "therms": 116
     },
     "2026-03": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 582.18,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9387/march_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "07a7f526a0ac3ce4152e35cd6fa9d4b8adf82684d1c48f8c372db040504c36da",
+      "therms": 85
     },
     "2026-04": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 582.18,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9421/senior_april_2026_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "994e4f9d5883a91b1021168a8e6226369a66367df813682b99c8e5307b0b2677",
+      "therms": 47
     },
     "2026-05": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 582.18,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2027/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9459/may_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "07faf1240e42248434100ec58e2d7f6ac95795d8a7cc16e335ffaceffc683b4c",
+      "therms": 23
     },
     "2026-06": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 582.18,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9490/june_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "baf3bc180d5d8e1613de1b5084ebaa737265965809df4c694730815f26c3a3e6",
+      "therms": 23
     },
     "2026-07": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 580.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9569/july_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8a427849f2f79918dc19f433fc554351119bf0bd9e4bad0ab7cb82948d3c7395",
+      "therms": 23
     },
     "2026-08": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 580.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 0.5,
+        "marketer": "True Rewards Program: Customer gets a"
+      },
+      "marketers": 10,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9686/august_2026_senior_pricing-1.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "f049ebbe4daa4caf430845e07495796ae2439d46d663a7a998cccdc7e4ea4a5c",
+      "therms": 23
     },
     "2026-10": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 580.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 3.99,
+        "marketer": "Customer Service Charge:"
+      },
+      "marketers": 7,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9761/october_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "7cfc510b13f2416aeab8edce75beeeaca7489e67dfad06d44cb5bbfa54e551c9",
+      "therms": 18
     },
     "2026-11": {
-      "agl_base_charge": null,
-      "marketers": 0,
+      "agl_base_charge": 580.53,
+      "highest": {
+        "bill": 4.95,
+        "marketer": "Gas South"
+      },
+      "lowest": {
+        "bill": 3.99,
+        "marketer": "Customer Service Charge:"
+      },
+      "marketers": 7,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2026/",
-      "pdf": "https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf",
-      "read": "2026-12-01T10:32:03+00:00",
-      "sha256": "2818a9091fbd2ef9bb1d79a6f7caf1b311cc3abf50dff2400c5a8f29854b17ea",
-      "therms": null
+      "pdf": "https://psc.ga.gov/site/assets/files/9796/november_2026_senior_pricing.pdf",
+      "read": "2026-12-02T10:24:09+00:00",
+      "sha256": "8cce4ba23fc027f723c9a1083b5eaf26594d20481e6ebd7651610c1d4f284eef",
+      "therms": 52
     }
   },
   "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/",
   "problems": [],
-  "read": "2026-12-01T10:32:03+00:00"
+  "read": "2026-12-02T10:24:09+00:00"
 }

@@ -3,7 +3,7 @@
     {
       "attachment_id": 108706,
       "bytes": 2526010,
-      "fetched": "2026-12-01T10:57:25+00:00",
+      "fetched": "2026-12-02T10:41:37+00:00",
       "name": "DN 56765 FCR-27 Order Adopting Stipulation.docx",
       "sha256": "1c25ced326710a507b76f1c6ebae945d2d7112c1a4ec0a1214f73f8965157159",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 108707,
       "bytes": 5565903,
-      "fetched": "2026-12-01T10:57:26+00:00",
+      "fetched": "2026-12-02T10:42:15+00:00",
       "name": "227445.pdf",
       "sha256": "fa50664abb075a784a400200f790c99a113a8387b0973aa2fd3ededa4ed8a460",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 19 pages)",
+      "text_file": "data/text/227/227445/108707.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227445/108707"
     }
@@ -29,7 +30,7 @@
   ],
   "document_id": 227445,
   "filed_date": "2026-08-04",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-08-04",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227445"
 }

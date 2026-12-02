@@ -3,7 +3,7 @@
     {
       "attachment_id": 107605,
       "bytes": 214242,
-      "fetched": "2026-12-01T10:57:02+00:00",
+      "fetched": "2026-12-02T10:39:08+00:00",
       "name": "44160 56002 Order Approving Renewable Integration Cost Update.docx",
       "sha256": "c3d32a7203234a61e83aaf3a4eeddb348a6efb4a20424a3d7e1f1828d4354dd5",
       "text": "docx",
@@ -14,10 +14,11 @@
     {
       "attachment_id": 107606,
       "bytes": 894612,
-      "fetched": "2026-12-01T10:57:03+00:00",
+      "fetched": "2026-12-02T10:39:15+00:00",
       "name": "226331.pdf",
       "sha256": "1faa91bdad34025cdea05096dc244228dc00f772d8af14e70d2db8b45fb78c3f",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 3 pages)",
+      "text_file": "data/text/226/226331/107606.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226331/107606"
     }
@@ -30,7 +31,7 @@
   ],
   "document_id": 226331,
   "filed_date": "2026-04-22",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2026-04-22",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226331"
 }

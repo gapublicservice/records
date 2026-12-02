@@ -3,10 +3,11 @@
     {
       "attachment_id": 106085,
       "bytes": 13321321,
-      "fetched": "2026-12-01T10:56:32+00:00",
+      "fetched": "2026-12-02T10:35:51+00:00",
       "name": "post_hearing_brief_of_sace_and_sierra_club_as_filed.pdf",
       "sha256": "5add4030f508f3d41d590d93fcceeda07147630a95ea9fd2db8bb94e5df14382",
-      "text": "not read yet: scanned PDF, OCR time for this run used up",
+      "text": "ocr (tesseract; 21 pages)",
+      "text_file": "data/text/224/224873/106085.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/224873/106085"
     }
@@ -19,7 +20,7 @@
   ],
   "document_id": 224873,
   "filed_date": "2025-12-16",
-  "harvested": "2026-12-01",
+  "harvested": "2026-12-02",
   "received_date": "2025-12-16",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=224873"
 }
