@@ -13,6 +13,10 @@ on:
         description: "Instead of a range: space-separated dockets to fill in text for (start/end ignored)"
         required: false
         default: ""
+      refile_ids:
+        description: "Instead of a range: space-separated filing numbers to read again in full, scanned pages by OCR (start/end ignored)"
+        required: false
+        default: ""
       fingerprint:
         description: "Instead of a range: fingerprint files read before fingerprints existed (start/end ignored)"
         type: boolean
@@ -38,12 +42,23 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      # tesseract-ocr reads scanned PDFs; antiword and catdoc read older Word files; unrtf reads rich text.
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils antiword catdoc unrtf tesseract-ocr
+      - run: pip install -q openpyxl
       - run: python -m unittest discover -s tests -t .
       - name: Backfill
+        env:
+          REFILE_IDS: ${{ inputs.refile_ids }}
         run: |
           if [ "${{ inputs.fingerprint }}" = "true" ]; then
             python -m harvester.run fingerprint
+            exit 0
+          fi
+          if [ -n "$REFILE_IDS" ]; then
+            for id in $REFILE_IDS; do
+              case "$id" in *[!0-9]*) echo "skipped $id: not a filing number"; continue;; esac
+              python -m harvester.run one "$id" --store > /dev/null && echo "$id read again"
+            done
             exit 0
           fi
           if [ -n "${{ inputs.retext_dockets }}" ]; then
