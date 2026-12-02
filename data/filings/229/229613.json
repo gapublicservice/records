@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110681,
+      "bytes": 59392,
+      "fetched": "2026-12-02T20:34:14+00:00",
+      "name": "56025 ExteNet LVS LLC 12-01-2026.doc",
+      "sha256": "a9983e5b4e84cefc3d1d9771868812536dd20e5c17afaa49ab36ce9616dfc87e",
+      "text": "doc (antiword)",
+      "text_file": "data/text/229/229613/110681.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229613/110681"
+    },
+    {
+      "attachment_id": 110682,
+      "bytes": 459016,
+      "fetched": "2026-12-02T20:34:16+00:00",
+      "name": "229613.pdf",
+      "sha256": "cae532627f48ff7f0ea46149dd6f6b9d169cc63e0a4622ec33ff2a2e6184b6dd",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/229/229613/110682.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229613/110682"
+    }
+  ],
+  "company": "GPSC",
+  "description": "Letter Order",
+  "dockets": [
+    56025
+  ],
+  "document_id": 229613,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229613"
+}

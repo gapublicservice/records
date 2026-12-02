@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110685,
+      "bytes": 59392,
+      "fetched": "2026-12-02T20:34:28+00:00",
+      "name": "42519 Extenet Telecom Solutions Inc 12-01-2026.doc",
+      "sha256": "2cbbe28bab1441b1850c55863ca7ce46fbd1057e1554ab4a9277b028b0d802bb",
+      "text": "doc (antiword)",
+      "text_file": "data/text/229/229615/110685.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229615/110685"
+    },
+    {
+      "attachment_id": 110686,
+      "bytes": 463145,
+      "fetched": "2026-12-02T20:34:30+00:00",
+      "name": "229615.pdf",
+      "sha256": "f7fef9c7106e626da68da36d754a02b9aec9199593661cfcabd03a87ba9fc11e",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/229/229615/110686.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229615/110686"
+    }
+  ],
+  "company": "GPSC",
+  "description": "Letter Order",
+  "dockets": [
+    42519
+  ],
+  "document_id": 229615,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229615"
+}

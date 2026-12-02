@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110689,
+      "bytes": 70656,
+      "fetched": "2026-12-02T20:34:36+00:00",
+      "name": "57450 Rover Holdings US LLC 12-01-2026.doc",
+      "sha256": "79a9a353267dd80196330dbcd3c47a497681ff4668b54d70dac28d50cfa83459",
+      "text": "doc (antiword)",
+      "text_file": "data/text/229/229617/110689.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229617/110689"
+    },
+    {
+      "attachment_id": 110690,
+      "bytes": 2358033,
+      "fetched": "2026-12-02T20:34:44+00:00",
+      "name": "229617.pdf",
+      "sha256": "216952d63e8c6771175a129c7454010d39d1b54dc051aafebe7a44f2e73cdaa6",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "data/text/229/229617/110690.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229617/110690"
+    }
+  ],
+  "company": "GPSC",
+  "description": "CERTIFICATE OF AUTHORITY TOLL LINES",
+  "dockets": [
+    57450
+  ],
+  "document_id": 229617,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229617"
+}

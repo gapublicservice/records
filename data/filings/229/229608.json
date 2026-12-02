@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110672,
+      "bytes": 214285,
+      "fetched": "2026-12-02T20:33:49+00:00",
+      "name": "order 32235_XXXXXX_hurlbertcpa.docx",
+      "sha256": "e488b2f0db692593c5161283eb0817bf564a702fdc835e1051a8fa85faae7702",
+      "text": "docx",
+      "text_file": "data/text/229/229608/110672.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229608/110672"
+    },
+    {
+      "attachment_id": 110673,
+      "bytes": 1123826,
+      "fetched": "2026-12-02T20:33:53+00:00",
+      "name": "229608.pdf",
+      "sha256": "3a69b50bf529d0c1f81fb726f3525cba46a3d5c19270aeaddc044fda1d6ae8ed",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229608/110673.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229608/110673"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER ENGAGING HURLBERT CPA, LLC TO PERFORM AGREED-UPON PROCEDURES AND AFFILIATE TRANSACTIONS AUDITS FOR THE 32nd UAF YEAR",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229608,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229608"
+}

@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110676,
+      "bytes": 215266,
+      "fetched": "2026-12-02T20:33:59+00:00",
+      "name": "57456 Georgias Credit Union 12-01-2026.docx",
+      "sha256": "97ef343e34f6eb3c401763e654929398e994fb3dcc8d87f46d4dc5d6d20e0187",
+      "text": "docx",
+      "text_file": "data/text/229/229610/110676.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229610/110676"
+    },
+    {
+      "attachment_id": 110677,
+      "bytes": 2649917,
+      "fetched": "2026-12-02T20:34:07+00:00",
+      "name": "229610.pdf",
+      "sha256": "b39c747c9cd51044c4d37dc7e48dca1a8b6531e1a8476a31e30a6c44ad0c4123",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/229/229610/110677.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229610/110677"
+    }
+  ],
+  "company": "GPSC",
+  "description": "Georgia's Own Credit Union License 8050",
+  "dockets": [
+    57456
+  ],
+  "document_id": 229610,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229610"
+}

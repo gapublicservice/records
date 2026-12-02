@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110683,
+      "bytes": 225989,
+      "fetched": "2026-12-02T20:34:17+00:00",
+      "name": "57449 Rover Holdings US LLC 12-01-2026.docx",
+      "sha256": "4c3ca7563b13b9bd0f43796eb6c73e7641c4b454ef793b0c04e6321e8b308b24",
+      "text": "docx",
+      "text_file": "data/text/229/229614/110683.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229614/110683"
+    },
+    {
+      "attachment_id": 110684,
+      "bytes": 3236887,
+      "fetched": "2026-12-02T20:34:26+00:00",
+      "name": "229614.pdf",
+      "sha256": "fcecaa4515d8b05fcbe70fd685c9c6c96fe8b5ffc22baa258f66f1a078e7e82f",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/229/229614/110684.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229614/110684"
+    }
+  ],
+  "company": "GPSC",
+  "description": "INTERIM CERTIFICATE OF AUTHORITY TO PROVIDE COMPETITIVE LOCAL EXCHANGE TELECOMMUNICATIONS SERVICES",
+  "dockets": [
+    57449
+  ],
+  "document_id": 229614,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229614"
+}

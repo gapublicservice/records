@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110674,
+      "bytes": 214948,
+      "fetched": "2026-12-02T20:33:54+00:00",
+      "name": "order 32235_XXXXXX_contributorselection.docx",
+      "sha256": "4eda8088db0cb97b4313a3dce13ea5f327e0461074ff6f2b89a286f128ffed36",
+      "text": "docx",
+      "text_file": "data/text/229/229609/110674.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229609/110674"
+    },
+    {
+      "attachment_id": 110675,
+      "bytes": 991938,
+      "fetched": "2026-12-02T20:33:58+00:00",
+      "name": "229609.pdf",
+      "sha256": "ab3c8ac566c45fbba993ae8546b530fa35f5d8f605751fe15a5403ab428fa1bf",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229609/110675.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229609/110675"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER SELECTING CONTRIBUTORS TO UNDERGO AGREED-UPON PROCEDURES",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229609,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229609"
+}

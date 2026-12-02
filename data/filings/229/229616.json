@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110687,
+      "bytes": 214150,
+      "fetched": "2026-12-02T20:34:31+00:00",
+      "name": "ICA order 57418.docx",
+      "sha256": "6c60babb70f0727839ae61e6b8b1ede5b8f232440a4db264cfd11afa2d9424a1",
+      "text": "docx",
+      "text_file": "data/text/229/229616/110687.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229616/110687"
+    },
+    {
+      "attachment_id": 110688,
+      "bytes": 1175923,
+      "fetched": "2026-12-02T20:34:35+00:00",
+      "name": "229616.pdf",
+      "sha256": "e4c9bc1980d51f9f696c16574b260c619e264cd3d3a0b5555029caea4bade7db",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229616/110688.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229616/110688"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER APPROVING NEGOTIATED INTERCONNECTION AGREEMENT",
+  "dockets": [
+    57418
+  ],
+  "document_id": 229616,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-02",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229616"
+}
