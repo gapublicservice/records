@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110692,
+      "bytes": 292688,
+      "fetched": "2026-12-03T10:35:35+00:00",
+      "name": "gpcs_rtp_post_hearing_brief.zip",
+      "sha256": "000eab92f291f1ac0e4b3e3760f3a8b19e60c466b2cedb2794254812301b3973",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229623/110692.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229623/110692"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "Georgia Power Company's Post-Hearing Brief",
+  "dockets": [
+    57171
+  ],
+  "document_id": 229623,
+  "filed_date": "2026-12-02",
+  "harvested": "2026-12-03",
+  "received_date": "2026-12-02",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229623"
+}
