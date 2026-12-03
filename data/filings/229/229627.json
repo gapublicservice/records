@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110697,
+      "bytes": 225463,
+      "fetched": "2026-12-03T18:47:37+00:00",
+      "name": "DN 55356 Order Approving 26th USF Disbursement for Regulated Provider.docx",
+      "sha256": "fb49af184b3d5de0381de62e46f9a495223a755557057994c3bb04f5be926e7f",
+      "text": "docx",
+      "text_file": "data/text/229/229627/110697.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229627/110697"
+    },
+    {
+      "attachment_id": 110698,
+      "bytes": 1139610,
+      "fetched": "2026-12-03T18:47:43+00:00",
+      "name": "229627.pdf",
+      "sha256": "0e97778aaa74ee85b1b0ddecc47c6276d04f03f45cc1e23fa577bca0f0ea9aed",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229627/110698.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229627/110698"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER APPROVING SCANA ENERGY’S 26th REQUEST FOR DISBURSEMENT FOR OCTOBER 2026 PAYMENTS TO THE REGULATED PROVIDER FROM THE UNIVERSAL SERVICE FUND FOR GROUP-1 CUSTOMERS",
+  "dockets": [
+    55356
+  ],
+  "document_id": 229627,
+  "filed_date": "2026-12-03",
+  "harvested": "2026-12-03",
+  "received_date": "2026-12-03",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229627"
+}
