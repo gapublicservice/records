@@ -617,7 +617,7 @@ SEARCH_JS = r"""
  // Search inside filings: a Pagefind index over the text the record holds (harvester/fulltext.py).
  let TX=null, PF=null, seq=0, tres=null, tpos=0, tshown=0;
  const byId=new Map(F.map(f=>[String(f[0]),f]));
- const clean=x=>esc(String(x||'').replace(/<mark>/g,'\u0001').replace(/<\/mark>/g,'\u0002')).replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>');
+ const clean=x=>esc(String(x||'').replace(/<mark>/g,'\u0001').replace(/<\/mark>/g,'\u0002').replace(/&lt;/g,'<').replace(/&gt;/g,'>')).replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>');
  async function runText(my){
   $('#rows').innerHTML=''; $('#more').style.display='none'; $('#count').textContent='Searching inside filings…';
   try{
