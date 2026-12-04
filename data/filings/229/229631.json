@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110702,
+      "bytes": 8762938,
+      "fetched": "2026-12-04T08:58:55+00:00",
+      "name": "2026_ccsp_modifications.zip",
+      "sha256": "feaacbc64c6a649432fcde072f22f8c9c5a0a4ffd2afd723d48a7e88598285e0",
+      "text": "zip (12 read)",
+      "text_file": "data/text/229/229631/110702.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229631/110702"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "Georgia Power Company’s Updated CCSP Final Draft Documents",
+  "dockets": [
+    43107
+  ],
+  "document_id": 229631,
+  "filed_date": "2026-12-03",
+  "harvested": "2026-12-04",
+  "received_date": "2026-12-03",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229631"
+}

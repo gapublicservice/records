@@ -1799,9 +1799,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 651,
+    "filings": 652,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-12-02",
+    "last_filed": "2026-12-03",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -13490,11 +13490,22 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 21,
+    "filings": 22,
     "first_filed": "2022-11-07",
-    "last_filed": "2026-11-16",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-03",
+    "laws": {
+      "Integrated Resource Planning Act": 1,
+      "Territorial Electric Service Act": 1
+    },
+    "laws_cited": {
+      "10-7-24": 1,
+      "46-3-1": 1,
+      "46-3-60": 1,
+      "46-3-61": 1,
+      "46-3-62": 1,
+      "46-3-63": 1,
+      "46-3A-4": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -51394,6 +51405,34 @@
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
+    "units": [
+      "Electric"
+    ]
+  },
+  "57461": {
+    "committees": [
+      "Energy"
+    ],
+    "contested": false,
+    "counties": {
+      "Cherokee": 1
+    },
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-03",
+    "last_filed": "2026-12-03",
+    "laws": {
+      "Territorial Electric Service Act": 1
+    },
+    "laws_cited": {
+      "46-3-8": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
     "units": [
       "Electric"
     ]
