@@ -273,3 +273,5 @@ header.site nav a.on:hover{box-shadow:inset 0 -3px 0 var(--sc,var(--amber))}
 .k-legislature{--sc:#9C7A0C;--sd:#D9B23A;--st:#111111;--si:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 2 64 60'%3E%3Cpath d='M18,28 A14,14 0 0 1 46,28 Z'/%3E%3Crect x='16' y='29' width='32' height='2.5'/%3E%3Crect x='19.0' y='33' width='3.5' height='13'/%3E%3Crect x='26.5' y='33' width='3.5' height='13'/%3E%3Crect x='34.0' y='33' width='3.5' height='13'/%3E%3Crect x='41.5' y='33' width='3.5' height='13'/%3E%3Cline x1='4' y1='46' x2='60' y2='46' stroke='black' stroke-width='3.8'/%3E%3C/svg%3E")}
 .k-about{--sc:#7A7466;--sd:#B8B2A3;--st:#FFFFFF;--si:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 2 64 60'%3E%3Ccircle cx='32' cy='31' r='14' fill='none' stroke='black' stroke-width='4.7'/%3E%3Ccircle cx='32' cy='31' r='5'/%3E%3Cline x1='4' y1='46' x2='60' y2='46' stroke='black' stroke-width='3.8'/%3E%3C/svg%3E")}
 /* end section suns and colors */
+.ex{font-size:14px;color:var(--muted,#555);margin:4px 0 2px;max-width:70ch}
+.ex mark{background:var(--tint);color:inherit;font-weight:600;padding:0 1px}

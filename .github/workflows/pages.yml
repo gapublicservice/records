@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["harvester/site.py", "harvester/hearings.py", "harvester/official.py", "harvester/wire.py", "data/reference/wire-statements.json", "harvester/infrastructure.py", "harvester/regionmap.py", "data/reference/ga_counties_map.json", "harvester/positions.py", "harvester/explainers.py", "data/reference/explainers.json", "harvester/household.py", "data/reference/household.json", "data/reference/bill-changes.json", "data/reference/bill-parts.json", "data/reference/positions/**", "data/reference/agendas/**", "harvester/corrections.py", "data/reference/corrections.json", "data/reference/corrections-policy.md", "data/reference/*_projects.json", "legis/**", "site/**", "alerts/nav.py", "data/reference/ghost-nav.json", "data/meetings/**", ".github/workflows/pages.yml"]
+    paths: ["harvester/site.py", "harvester/fulltext.py", "harvester/hearings.py", "harvester/official.py", "harvester/wire.py", "data/reference/wire-statements.json", "harvester/infrastructure.py", "harvester/regionmap.py", "data/reference/ga_counties_map.json", "harvester/positions.py", "harvester/explainers.py", "data/reference/explainers.json", "harvester/household.py", "data/reference/household.json", "data/reference/bill-changes.json", "data/reference/bill-parts.json", "data/reference/positions/**", "data/reference/agendas/**", "harvester/corrections.py", "data/reference/corrections.json", "data/reference/corrections-policy.md", "data/reference/*_projects.json", "legis/**", "site/**", "alerts/nav.py", "data/reference/ghost-nav.json", "data/meetings/**", ".github/workflows/pages.yml"]
   workflow_run:
     workflows: ["Nightly harvest", "Midday check", "Georgia generator list from EIA", "Backfill", "Docket titles", "Commission agendas", "Legislature harvest", "Meeting transcript"]
     types: [completed]
@@ -40,6 +40,21 @@ jobs:
           GHOST_ADMIN_KEY: ${{ secrets.GHOST_ADMIN_KEY }}
         run: python -m alerts.nav
       - run: python -m harvester.site
+      - name: Last search index
+        # The word index for search inside filings is rebuilt only when the
+        # stored text changes; otherwise the last one is reused.
+        uses: actions/cache@v4
+        with:
+          path: .pagefind-cache
+          key: pagefind-${{ hashFiles('data/text/**', 'harvester/fulltext.py') }}
+          restore-keys: pagefind-
+      - name: Search inside filings
+        # If this step fails, the site still publishes; the page then shows
+        # title search only.
+        continue-on-error: true
+        run: |
+          pip install -q "pagefind[extended]==1.6.0"
+          python -m harvester.fulltext
       - name: Bills and disconnections
         # Written into the site only once data/reference/household.json says
         # "live": true; until then it goes to _preview/, which isn't published.

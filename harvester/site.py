@@ -533,6 +533,24 @@ def file_compact(files: dict | None) -> list:
     return [STATE_CODE[files["state"]], files.get("public") or [], files.get("confidential", 0)]
 
 
+# Search inside filings (Paul, Dec 4, 2026: "Start with 1, then 2"). The word
+# index is built by harvester/fulltext.py over the text the record stores,
+# which is nearly all on PRIORITY_DOCKETS. The note says so; the page shows the
+# box and the note only once _site/data/fulltext.json exists.
+def text_note(by_docket) -> str:
+    from .run import PRIORITY_DOCKETS
+    items = []
+    for d in sorted(PRIORITY_DOCKETS, reverse=True):
+        title = _short(docket_title(by_docket.get(str(d), []), str(d)), 140)
+        items.append(f'<li><a class="mono" href="docket/{d}/">{d}</a> {html.escape(title)}</li>')
+    return ('<div class="note" id="textnote" hidden><p><b>Searching inside filings</b> covers the text of '
+            '<span id="textcount">the</span> filings Records has read in full, most of them on the 12 dockets listed below. '
+            'On every other docket, search matches only the title, filer and docket number. Put words in quotes to find an exact phrase.</p>'
+            '<p>The text was read from each file by machine, and scanned pages can carry errors, '
+            'so check the filing itself before quoting it. Files marked as trade secret are never read.</p>'
+            f'<details><summary>The 12 dockets</summary><ul>{"".join(items)}</ul></details></div>')
+
+
 SEARCH_JS = r"""
 (async function(){
  const $=s=>document.querySelector(s);
@@ -556,32 +574,72 @@ SEARCH_JS = r"""
  }
  if($('#hasfile'))$('#hasfile').addEventListener('change',()=>run());
  let shown=0, hits=[];
- function row(f){
+ function row(f,ex){
   const dk=f[3].map(d=>'<a class="mono" href="docket/'+d+'/">'+d+'</a>').join(' ')||'<span class="muted">none</span>';
   let tags=f[5].map(i=>'<span class="tag">'+esc(U[i])+'</span>').join('')+f[7].map(c=>'<span class="tag">'+esc(c)+' County</span>').join('');
   if(f[8]) tags+='<span class="tag dis">disagreement</span>';
   tags+=(f[10]||[]).map(i=>'<a class="tag law" href="laws.html#'+L[i].toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'" title="Set automatically from a citation in the filing">§ '+esc(L[i])+'</a>').join('');
-  return '<tr><td class="mono">'+esc(f[1])+'</td><td>'+dk+'</td><td>'+esc(f[2]||'No filer named')+'</td><td><a href="https://psc.ga.gov/search/facts-document/?documentId='+f[0]+'">'+esc(f[4]||'(no description)')+'</a><br>'+file(f)+tags+'</td></tr>';
+  return '<tr><td class="mono">'+esc(f[1])+'</td><td>'+dk+'</td><td>'+esc(f[2]||'No filer named')+'</td><td><a href="https://psc.ga.gov/search/facts-document/?documentId='+f[0]+'">'+esc(f[4]||'(no description)')+'</a>'+(ex?'<div class="ex">'+ex+'</div>':'')+'<br>'+file(f)+tags+'</td></tr>';
  }
+ function keep(f){
+  const lw=$('#law')?$('#law').value:'';
+  const u=$('#unit').value, g=$('#region').value, y=$('#year').value, dis=$('#dis').checked, hf=$('#hasfile')&&$('#hasfile').checked;
+  if(u!==''&&!f[5].includes(+u))return false;
+  if(g!==''&&!f[6].includes(+g))return false;
+  if(lw!==''&&!(f[10]||[]).includes(+lw))return false;
+  if(y&&!f[1].startsWith(y))return false;
+  if(dis&&!f[8])return false;
+  if(hf&&!(f[9]&&f[9][0]===0))return false;
+  return true;
+ }
+ function others(){return ['#unit','#region','#law'].some(s=>$(s)&&$(s).value!=='')||$('#dis').checked||($('#hasfile')&&$('#hasfile').checked)}
  function run(){
   const q=$('#q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const lw=$('#law')?$('#law').value:'';
   const u=$('#unit').value, g=$('#region').value, y=$('#year').value, dis=$('#dis').checked, hf=$('#hasfile')&&$('#hasfile').checked;
+  const it=TX&&$('#intext').checked;
+  seq++; tres=null;
+  if(it&&q.length){runText(seq);setUrl(u,g,y,dis,hf,lw,it);return}
   hits=F.filter(f=>{
-   if(u!==''&&!f[5].includes(+u))return false;
-   if(g!==''&&!f[6].includes(+g))return false;
-   if(lw!==''&&!(f[10]||[]).includes(+lw))return false;
-   if(y&&!f[1].startsWith(y))return false;
-   if(dis&&!f[8])return false;
-   if(hf&&!(f[9]&&f[9][0]===0))return false;
+   if(!keep(f))return false;
    if(!q.length)return true;
    const hay=(f[2]+' '+f[4]+' '+f[3].join(' ')+' '+f[7].join(' ')+' '+f[0]).toLowerCase();
    return q.every(w=>hay.includes(w));
   });
   shown=0; $('#rows').innerHTML=''; more();
   $('#count').textContent=hits.length.toLocaleString()+' filing'+(hits.length===1?'':'s');
-  const p=new URLSearchParams(); if($('#q').value)p.set('q',$('#q').value); if(u)p.set('unit',U[u]); if(g)p.set('region',G[g]); if(y)p.set('year',y); if(dis)p.set('dis','1'); if(hf)p.set('file','1'); if(lw!=='')p.set('law',L[lw]);
+  setUrl(u,g,y,dis,hf,lw,it);
+ }
+ function setUrl(u,g,y,dis,hf,lw,it){
+  const p=new URLSearchParams(); if($('#q').value)p.set('q',$('#q').value); if(u)p.set('unit',U[u]); if(g)p.set('region',G[g]); if(y)p.set('year',y); if(dis)p.set('dis','1'); if(hf)p.set('file','1'); if(lw!=='')p.set('law',L[lw]); if(it)p.set('text','1');
   history.replaceState(null,'',p.toString()?'?'+p:location.pathname);
+ }
+ // Search inside filings: a Pagefind index over the text the record holds (harvester/fulltext.py).
+ let TX=null, PF=null, seq=0, tres=null, tpos=0, tshown=0;
+ const byId=new Map(F.map(f=>[String(f[0]),f]));
+ const clean=x=>esc(String(x||'').replace(/<mark>/g,'\u0001').replace(/<\/mark>/g,'\u0002')).replace(/\u0001/g,'<mark>').replace(/\u0002/g,'</mark>');
+ async function runText(my){
+  $('#rows').innerHTML=''; $('#more').style.display='none'; $('#count').textContent='Searching inside filings…';
+  try{
+   if(!PF){PF=await import('./pagefind/pagefind.js'); await PF.options({excerptLength:28}); PF.init();}
+   const y=$('#year').value, o=y?{filters:{year:y}}:{};
+   const r=await PF.search($('#q').value.trim(),o); if(my!==seq)return;
+   tres=r.results; tpos=0; tshown=0;
+   $('#count').textContent=tres.length.toLocaleString()+' filing'+(tres.length===1?' has':'s have')+' these words in their text'+(others()?'; showing those that also fit your filters':'');
+   await moreText(my);
+  }catch(e){ if(my===seq)$('#count').textContent='Search inside filings could not load. Try again, or turn it off to search titles.'; }
+ }
+ async function moreText(my){
+  let added=0;
+  while(added<25&&tpos<tres.length){
+   const batch=tres.slice(tpos,tpos+25); tpos+=batch.length;
+   const ds=await Promise.all(batch.map(x=>x.data())); if(my!==seq)return;
+   const html=[];
+   for(const d of ds){const f=byId.get(d.meta.id); if(!f||!keep(f))continue; html.push(row(f,clean(d.excerpt))); added++;}
+   $('#rows').insertAdjacentHTML('beforeend',html.join('')); tshown+=html.length;
+  }
+  $('#more').style.display=tpos<tres.length?'':'none';
+  if(!tshown&&tpos>=tres.length)$('#rows').innerHTML='<tr><td colspan="4" class="muted">No filing with these words fits your filters.</td></tr>';
  }
  function more(){const next=hits.slice(shown,shown+100);$('#rows').insertAdjacentHTML('beforeend',next.map(row).join(''));shown+=next.length;$('#more').style.display=shown<hits.length?'':'none'}
  const P=new URLSearchParams(location.search);
@@ -589,7 +647,10 @@ SEARCH_JS = r"""
  if(P.get('year'))$('#year').value=P.get('year'); if(P.get('dis'))$('#dis').checked=true; if(P.get('file')&&$('#hasfile'))$('#hasfile').checked=true; if(P.get('law')&&$('#law'))$('#law').value=L.indexOf(P.get('law'));
  let t; $('#q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,150)});
  ['#unit','#region','#year','#dis','#law'].forEach(s=>{if($(s))$(s).addEventListener('change',run)});
- $('#more').addEventListener('click',more); run();
+ $('#more').addEventListener('click',()=>{if(tres)moreText(seq);else more()});
+ try{const c=await (await fetch('data/fulltext.json')).json(); if(c&&c.filings){TX=c; $('#textcount').textContent=c.filings.toLocaleString(); $('#textlab').hidden=false; $('#textnote').hidden=false;
+  $('#intext').addEventListener('change',run); if(P.get('text'))$('#intext').checked=true;}}catch(e){}
+ run();
 })();
 """
 
@@ -1285,11 +1346,13 @@ def build():
 {copied_note("Filings are copies.", last_nightly)}
 <div class="search"><input id="q" type="search" placeholder="Search filer, title, docket or county" aria-label="Search">
 <select id="unit" aria-label="Staff unit"></select><select id="region" aria-label="Region"></select><select id="law" aria-label="Law cited"></select><select id="year" aria-label="Year"></select></div>
-<div class="row2"><label><input type="checkbox" id="dis"> Only filings that object, oppose or ask for rehearing</label><label><input type="checkbox" id="hasfile"> Only filings with a file to download</label><span id="count" class="mono"></span></div>
+<div class="row2"><label id="textlab" hidden><input type="checkbox" id="intext"> Search inside the text of filings</label><label><input type="checkbox" id="dis"> Only filings that object, oppose or ask for rehearing</label><label><input type="checkbox" id="hasfile"> Only filings with a file to download</label><span id="count" class="mono"></span></div>
+{{TEXT_NOTE}}
 <table class="wide"><thead><tr><th>Filed</th><th>Docket</th><th>Filer</th><th>Filing</th></tr></thead><tbody id="rows"></tbody></table>
 <button id="more" class="more">Show 100 more</button>
 <noscript><p>Search needs JavaScript. Browse by <a href="dockets.html">docket</a> instead.</p></noscript>
 <script>{SEARCH_JS}</script>"""
+    body = body.replace("{TEXT_NOTE}", text_note(by_docket))
     (OUT / "index.html").write_text(page("Search", body, "search"))
 
     # Calendar feed, calendar page and agenda pages
