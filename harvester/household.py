@@ -500,27 +500,45 @@ def gas_table_files(links, murl: str, ym: str, site_files: set) -> list[str]:
     return sorted(out, key=rank)
 
 
+GAS_PARSER = 2  # Dec 4, 2026: rows read from the real table layout; bump to re-read every month
+
+
 def parse_gas_pdf_text(text: str) -> dict:
-    """AGL's base charge and the spread of typical marketer bills from one month's table."""
-    base = None
-    m = re.search(r"base charge[^$]{0,200}?\$\s?([\d,]+\.\d{2})", text, re.I | re.S)
-    if m:
-        base = float(m.group(1).replace(",", ""))
+    """AGL's base charge and the spread of typical marketer bills from one month's table.
+
+    A table row reads: name, total monthly bill for the typical customer, the
+    "apples-to-apples" price per therm, the marketer's filed rate, its customer
+    service charge, notes and an effective date. A row counts only when its
+    total divided by the typical therms comes back to its own price per therm,
+    so notes, footers and the senior-discount line can't pass for a bill.
+    """
+    t = (text or "").replace("\r", "")
     therms = None
-    m = re.search(r"(\d{2,3})\s*therms", text, re.I)
+    m = re.search(r"(\d{1,3})\s*therms", t, re.I)
     if m:
         therms = int(m.group(1))
+    base = None
+    for line in t.split("\n"):
+        if re.search(r"base charge", line, re.I) and not re.search(r"senior|discount", line, re.I):
+            v = re.search(r"\$\s*([\d,]+\.\d{2})", line)
+            if v and float(v.group(1).replace(",", "")) < 200:
+                base = float(v.group(1).replace(",", ""))
+                break
     bills = []
-    for line in text.replace("\r", "").split("\n"):
-        vals = re.findall(r"\$\s?([\d,]+\.\d{2})", line)
-        name = re.split(r"\s{2,}|\$", line.strip())[0].strip()
-        if vals and name and not re.search(r"base charge|note|footnote|average|^\*", name, re.I) \
-                and len(name) > 2 and not name[0].isdigit():
-            bills.append((name, float(vals[0].replace(",", ""))))
-    out = {"agl_base_charge": base, "therms": therms, "marketers": len(bills)}
+    for line in t.split("\n"):
+        name = line.split("$")[0].strip()
+        vals = [float(x.replace(",", "")) for x in re.findall(r"\$\s*([\d,]+\.\d{2,4})", line)]
+        if len(vals) < 3 or len(name) < 3 or name[0].isdigit():
+            continue
+        total, per_therm = vals[0], vals[1]
+        if therms and abs(total / therms - per_therm) > 0.02:
+            continue
+        bills.append((name, total))
+    out = {"agl_base_charge": base, "therms": therms, "marketers": len(bills), "parser": GAS_PARSER}
     if bills:
         lo, hi = min(bills, key=lambda b: b[1]), max(bills, key=lambda b: b[1])
-        out.update({"lowest": {"marketer": lo[0], "bill": lo[1]}, "highest": {"marketer": hi[0], "bill": hi[1]}})
+        out.update({"lowest": {"marketer": lo[0], "bill": lo[1]}, "highest": {"marketer": hi[0], "bill": hi[1]},
+                    "rows": [{"name": n, "bill": v} for n, v in bills]})
     return out
 
 
@@ -584,8 +602,8 @@ def fetch() -> int:
         links = []
         problems.append(f"index page: {type(ex).__name__}")
     for ym, murl in links:
-        if months.get(ym, {}).get("marketers"):
-            continue  # a month's table doesn't change once posted; read it once
+        if months.get(ym, {}).get("marketers") and months[ym].get("parser") == GAS_PARSER:
+            continue  # a month's table doesn't change once posted; read it once per parser
         stage = "month page"
         try:
             files = gas_table_files(parse_html(f.get(murl)).links, murl, ym, site_files)
@@ -603,7 +621,12 @@ def fetch() -> int:
                 text, how = extract.text_for(u.split("/")[-1].split("?")[0], data)
                 got = parse_gas_pdf_text(text or "")
                 if got["marketers"]:
-                    kept = {**got, "page": murl, "pdf": u, "read": now, "text_head": (text or "")[:3000],
+                    # The full table text is kept beside the index so the read can be
+                    # checked by hand against the table (Dec 4, 2026).
+                    tdir = OUT_DIR / "gas-text"
+                    tdir.mkdir(parents=True, exist_ok=True)
+                    (tdir / f"{ym}.txt").write_text(text or "")
+                    kept = {**got, "page": murl, "pdf": u, "read": now, "text_file": f"data/household/gas-text/{ym}.txt",
                             "sha256": hashlib.sha256(data).hexdigest()}
                     break
                 tried.append(f"{u} (no marketer bills found)")
