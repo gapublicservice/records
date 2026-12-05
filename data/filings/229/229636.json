@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110707,
+      "bytes": 6876329,
+      "fetched": "2026-12-05T08:44:09+00:00",
+      "name": "dkt_44280_stf-asr-16_pd.zip",
+      "sha256": "bdc407a17319f21a2fe132d3bcde7fa4e5b421f5475b368e4eb3eb47f8b6461a",
+      "text": "zip (15 read; 1 not read: 1 .mp4; 5 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229636/110707.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229636/110707"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 44280 STF-ASR-16 Data Request Responses",
+  "dockets": [
+    44280
+  ],
+  "document_id": 229636,
+  "filed_date": "2026-12-04",
+  "harvested": "2026-12-05",
+  "received_date": "2026-12-04",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229636"
+}
