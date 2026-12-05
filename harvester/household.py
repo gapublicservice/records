@@ -500,45 +500,81 @@ def gas_table_files(links, murl: str, ym: str, site_files: set) -> list[str]:
     return sorted(out, key=rank)
 
 
-GAS_PARSER = 2  # Dec 4, 2026: rows read from the real table layout; bump to re-read every month
+GAS_PARSER = 3  # Dec 5, 2026: sections, plan owners, base charge month; bump to re-read every month
+
+_MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
+                                       "september", "october", "november", "december"], 1)}
 
 
 def parse_gas_pdf_text(text: str) -> dict:
-    """AGL's base charge and the spread of typical marketer bills from one month's table.
+    """Typical-customer bills by plan, and AGL's base charge, from one month's pricing chart.
 
-    A table row reads: name, total monthly bill for the typical customer, the
-    "apples-to-apples" price per therm, the marketer's filed rate, its customer
-    service charge, notes and an effective date. A row counts only when its
-    total divided by the typical therms comes back to its own price per therm,
-    so notes, footers and the senior-discount line can't pass for a bill.
+    The chart (one PDF a month) has three sections: "Standard Plans", "Other
+    Plans" (introductory and reward plans) and "Existing Customer Plans" (closed
+    to new customers, listed under each marketer's name). A row reads: plan,
+    total monthly bill for the typical customer, the "apples-to-apples" price
+    per therm, the filed rate, the customer service charge, notes and an
+    effective date. A row counts only when its total divided by the typical
+    therms comes back to its own price per therm, so notes and footers can't
+    pass for a bill. Footnote 3 gives the base charge and names the month it
+    is for, which is not always the chart's month; both are kept.
     """
     t = (text or "").replace("\r", "")
-    therms = None
-    m = re.search(r"(\d{1,3})\s*therms", t, re.I)
-    if m:
-        therms = int(m.group(1))
-    base = None
-    for line in t.split("\n"):
-        if re.search(r"base charge", line, re.I) and not re.search(r"senior|discount", line, re.I):
-            v = re.search(r"\$\s*([\d,]+\.\d{2})", line)
-            if v and float(v.group(1).replace(",", "")) < 200:
-                base = float(v.group(1).replace(",", ""))
-                break
-    bills = []
-    for line in t.split("\n"):
-        name = line.split("$")[0].strip()
-        vals = [float(x.replace(",", "")) for x in re.findall(r"\$\s*([\d,]+\.\d{2,4})", line)]
-        if len(vals) < 3 or len(name) < 3 or name[0].isdigit():
-            continue
-        total, per_therm = vals[0], vals[1]
-        if therms and abs(total / therms - per_therm) > 0.02:
-            continue
-        bills.append((name, total))
-    out = {"agl_base_charge": base, "therms": therms, "marketers": len(bills), "parser": GAS_PARSER}
-    if bills:
-        lo, hi = min(bills, key=lambda b: b[1]), max(bills, key=lambda b: b[1])
-        out.update({"lowest": {"marketer": lo[0], "bill": lo[1]}, "highest": {"marketer": hi[0], "bill": hi[1]},
-                    "rows": [{"name": n, "bill": v} for n, v in bills]})
+    lines = t.split("\n")
+    # Typical therms: footnote 5's formula ("x 52 therms"); else whichever stated
+    # figure makes the most rows check out.
+    cands = [int(x) for x in re.findall(r"x\s*(\d{1,3})\s*therms", t, re.I)]
+    cands += [int(x) for x in re.findall(r"(\d{1,3})\s*therms", t, re.I) if int(x) not in cands]
+
+    def rows_for(therms):
+        out, section, owner = [], "standard", ""
+        for line in lines:
+            st = line.strip()
+            low = st.lower()
+            if low.startswith("standard plans"):
+                section, owner = "standard", ""
+                continue
+            if low.startswith("other plans"):
+                section, owner = "other", ""
+                continue
+            if low.startswith("existing customer plans"):
+                section, owner = "existing", ""
+                continue
+            name = line.split("$")[0].strip()
+            vals = [float(x.replace(",", "")) for x in re.findall(r"\$\s*([\d,]+\.\d{2,4})", line)]
+            if section == "existing" and st and "$" not in st and len(st) < 60 and not re.search(r"\d", st) \
+                    and line.startswith("   ") and not low.startswith("represents"):
+                owner = st  # marketer heading over its closed plans
+                continue
+            if len(vals) < 2 or len(name) < 3 or name[0].isdigit():
+                continue
+            total, per_therm = vals[0], vals[1]
+            if not therms or abs(total / therms - per_therm) > 0.02:
+                continue
+            plan = f"{owner}: {name}" if section == "existing" and owner else name
+            out.append({"name": plan, "bill": total, "section": section,
+                        "regulated_provider": name.lower().startswith("regulated provider")})
+        return out
+
+    therms, rows = None, []
+    for c in cands:
+        r = rows_for(c)
+        if len(r) > len(rows):
+            therms, rows = c, r
+    base = base_month = None
+    m = re.search(r"The\s+([A-Z][a-z]+)\s+(\d{4})\s+base charge is\s+\$?\s*([\d,]+\.\d{2})", t)
+    if m and m.group(1).lower() in _MONTHS:
+        base = float(m.group(3).replace(",", ""))
+        base_month = f"{m.group(2)}-{_MONTHS[m.group(1).lower()]:02d}"
+    out = {"agl_base_charge": base, "base_charge_month": base_month, "therms": therms,
+           "marketers": len(rows), "parser": GAS_PARSER}
+    if rows:
+        out["rows"] = rows
+        std = [r for r in rows if r["section"] == "standard" and not r["regulated_provider"]]
+        if std:
+            lo, hi = min(std, key=lambda r: r["bill"]), max(std, key=lambda r: r["bill"])
+            out.update({"lowest": {"marketer": lo["name"], "bill": lo["bill"]},
+                        "highest": {"marketer": hi["name"], "bill": hi["bill"]}})
     return out
 
 
@@ -630,6 +666,10 @@ def fetch() -> int:
                             "sha256": hashlib.sha256(data).hexdigest()}
                     break
                 tried.append(f"{u} (no marketer bills found)")
+                if "variable" in u.lower():
+                    tdir = OUT_DIR / "gas-text"
+                    tdir.mkdir(parents=True, exist_ok=True)
+                    (tdir / f"{ym}.unread.txt").write_text(text or "")
             if kept:
                 months[ym] = kept
             else:
@@ -1014,6 +1054,17 @@ def section_parts(site, ref: dict, survey: dict) -> str:
             + site.copied_note("Rates copied from Georgia Power's tariff sheets on file with the Commission.", ref.get("checked")))
 
 
+def _base_cell(ym: str, v: dict) -> str:
+    """AGL base charge; when the chart gives the figure for another month, say which."""
+    if v.get("agl_base_charge") is None:
+        return TO_CONFIRM
+    cell = "$%.2f" % v["agl_base_charge"]
+    bm = v.get("base_charge_month")
+    if bm and bm != ym:
+        cell += f' <span class="tc">({_mon(bm)} figure, as the chart states)</span>'
+    return cell
+
+
 def section_gas(site, data: dict) -> str:
     months = data.get("months") or {}
     head = ('<h2 id="gas">Natural gas bills in the Atlanta Gas Light area</h2>'
@@ -1029,14 +1080,16 @@ def section_gas(site, data: dict) -> str:
         return head + f'<p>The pricing index has not been read into the record yet. {TO_CONFIRM}</p>'
     trs = "".join(
         f'<tr><td><a href="{e(v["page"])}">{_mon(m)}</a></td>'
-        f'<td class="num">{"$%.2f" % v["agl_base_charge"] if v.get("agl_base_charge") is not None else TO_CONFIRM}</td>'
+        f'<td class="num">{_base_cell(m, v)}</td>'
         f'<td class="num">{"$%.2f" % v["lowest"]["bill"] if v.get("lowest") else ""}</td>'
         f'<td class="num">{"$%.2f" % v["highest"]["bill"] if v.get("highest") else ""}</td>'
+        f'<td class="num">{v["therms"] if v.get("therms") else TO_CONFIRM}</td>'
         f'<td class="num">{v["marketers"]}</td></tr>' for m, v in rows)
-    therms = next((v["therms"] for _, v in rows if v.get("therms")), None)
-    return head + ('<div class="tbl"><table><thead><tr><th>Month</th><th class="num">AGL base charge</th><th class="num">Lowest typical bill</th>'
-                   f'<th class="num">Highest typical bill</th><th class="num">Marketers listed</th></tr></thead><tbody>{trs}</tbody></table></div>'
-                   + (f'<p>The index prices a typical customer at {therms} therms a month.</p>' if therms else "")
+    return head + ('<div class="tbl"><table><thead><tr><th>Month</th><th class="num">AGL base charge</th><th class="num">Lowest typical bill, standard plans</th>'
+                   f'<th class="num">Highest typical bill, standard plans</th><th class="num">Typical use, therms</th><th class="num">Plans listed</th></tr></thead><tbody>{trs}</tbody></table></div>'
+                   + '<p>Lowest and highest are taken from the chart\'s "Standard Plans" section, leaving out the Regulated Provider. '
+                   'Introductory, reward and closed plans are counted under plans listed but not in the lowest and highest.</p>'
+                   + '<p>The typical use changes with the season, so the months are not alike: compare a month with the same month a year earlier.</p>'
                    + site.copied_note(f"Copied from the Commission's Marketers Pricing Index ({GAS_INDEX_URL}).", data.get("read")))
 
 

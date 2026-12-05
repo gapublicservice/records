@@ -149,19 +149,31 @@ class PagesTest(unittest.TestCase):
         # Rows as the Commission's variable pricing chart lays them out (Nov 2026).
         text = ("November 2026 Pricing Chart\n"
                 "NOTE: Senior citizens discount is either $14.00 or the total amount of the AGLC base charges, whichever is LESS\n"
+                "                          Standard Plans\n"
                 "Regulated Provider Group 1      $      83.94    $   1.61   $     0.6591    $  3.50      11/5/2026\n"
+                "Town Square Energy 1 Month Standard   $  101.00   $  1.94   $  0.9400   $  5.95\n"
                 "Gas South   $  165.84    $  3.19   $  2.1100   $6.95 - $9.95 CSC may be 9.95 based on credit   11/6/2026\n"
-                "True Natural Gas      $6.95 - $9.95  $3.45 see notes\n"
-                "Typical customer usage is 52 therms.\n")
+                "                            Other Plans\n"
+                "Georgia Natural Gas-Market Intro      $      64.32    $   1.24   $     0.3490    $   -\n"
+                "                    Existing Customer Plans\n"
+                "                           SCANA Energy\n"
+                "Two-part Variable        $     167.44    $   3.22   $       2.009   $   5.75\n"
+                "The October 2026 base charge is $39.71 for a typical customer, and is $25.59 for qualifying seniors.\n"
+                "(5) Total Monthly Bill = [(Marketer rate (variable or fixed) x 52 therms) + (customer service charge)]\n"
+                "(6) Total Annual Bill = [(Marketer fixed rate x 641 therms)]\n")
         g = h.parse_gas_pdf_text(text)
         self.assertEqual(g["therms"], 52)
-        self.assertIsNone(g["agl_base_charge"])  # the senior-discount note is not the base charge
-        self.assertEqual(g["marketers"], 2)
-        self.assertEqual(g["lowest"], {"marketer": "Regulated Provider Group 1", "bill": 83.94})
+        self.assertEqual(g["agl_base_charge"], 39.71)
+        self.assertEqual(g["base_charge_month"], "2026-10")  # the month the line names, kept as written
+        self.assertEqual(g["marketers"], 5)
+        self.assertEqual([r["section"] for r in g["rows"]], ["standard", "standard", "standard", "other", "existing"])
+        self.assertEqual(g["rows"][-1]["name"], "SCANA Energy: Two-part Variable")
+        # Lowest and highest are standard plans other than the regulated provider.
+        self.assertEqual(g["lowest"], {"marketer": "Town Square Energy 1 Month Standard", "bill": 101.00})
         self.assertEqual(g["highest"], {"marketer": "Gas South", "bill": 165.84})
 
     def test_gas_row_must_match_its_own_price_per_therm(self):
-        text = "Typical usage 50 therms\nOdd Line   $ 580.53   $ 2.00   $ 1.00   $ 3.00\nGood Gas   $ 100.00   $ 2.00   $ 1.00  $ 4.00\n"
+        text = "x 50 therms\nOdd Line   $ 580.53   $ 2.00   $ 1.00   $ 3.00\nGood Gas   $ 100.00   $ 2.00   $ 1.00  $ 4.00\n"
         g = h.parse_gas_pdf_text(text)
         self.assertEqual(g["marketers"], 1)
         self.assertEqual(g["highest"]["bill"], 100.00)
