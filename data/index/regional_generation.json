@@ -859,10 +859,10 @@
           "added_mw": 0.0,
           "county": "Wilcox",
           "owner": [
-            "SR Rochelle I, LLC"
+            "SR Rochelle, LLC"
           ],
           "planned_mw": 90.0,
-          "plant": "SR Rochelle I",
+          "plant": "SR Rochelle",
           "retired_mw": 0.0,
           "technology": [
             "Solar Photovoltaic"
@@ -1340,9 +1340,10 @@
     },
     "Northwest Georgia": {
       "added_by_technology": {
+        "Batteries": 57.5,
         "Solar Photovoltaic": 22.5
       },
-      "added_mw": 22.5,
+      "added_mw": 80.0,
       "canceled_mw": 225.0,
       "counties": [
         "Catoosa",
@@ -1361,18 +1362,16 @@
         "Polk",
         "Walker"
       ],
-      "planned_by_technology": {
-        "Batteries": 57.5
-      },
-      "planned_mw": 57.5,
+      "planned_by_technology": {},
+      "planned_mw": 0,
       "plants": [
         {
-          "added_mw": 0.0,
+          "added_mw": 57.5,
           "county": "Floyd",
           "owner": [
             "Georgia Power Co"
           ],
-          "planned_mw": 57.5,
+          "planned_mw": 0.0,
           "plant": "Hammond",
           "retired_mw": 0.0,
           "technology": [
@@ -2445,7 +2444,7 @@
   },
   "since": 2020,
   "source": {
-    "generators": "U.S. Energy Information Administration, Form EIA-860M (https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx)",
+    "generators": "U.S. Energy Information Administration, Form EIA-860M (https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx)",
     "regions": "Georgia Department of Audits and Accounts, Performance Audit Report No. 19-11, Regional Commissions (November 2019), Appendix C"
   },
   "unplaced_rows": 7
