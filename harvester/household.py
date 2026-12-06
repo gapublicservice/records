@@ -500,7 +500,7 @@ def gas_table_files(links, murl: str, ym: str, site_files: set) -> list[str]:
     return sorted(out, key=rank)
 
 
-GAS_PARSER = 3  # Dec 5, 2026: sections, plan owners, base charge month; bump to re-read every month
+GAS_PARSER = 4  # Dec 6, 2026: charts whose stated therms disagree with their own prices; bump to re-read every month
 
 _MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                        "september", "october", "november", "december"], 1)}
@@ -526,7 +526,7 @@ def parse_gas_pdf_text(text: str) -> dict:
     cands = [int(x) for x in re.findall(r"x\s*(\d{1,3})\s*therms", t, re.I)]
     cands += [int(x) for x in re.findall(r"(\d{1,3})\s*therms", t, re.I) if int(x) not in cands]
 
-    def rows_for(therms):
+    def rows_for(therms, implied=None):
         out, section, owner = [], "standard", ""
         for line in lines:
             st = line.strip()
@@ -549,7 +549,10 @@ def parse_gas_pdf_text(text: str) -> dict:
             if len(vals) < 2 or len(name) < 3 or name[0].isdigit():
                 continue
             total, per_therm = vals[0], vals[1]
-            if not therms or abs(total / therms - per_therm) > 0.02:
+            if implied:
+                if per_therm <= 0 or abs(total / per_therm - implied) / implied > 0.03:
+                    continue
+            elif not therms or abs(total / therms - per_therm) > 0.02:
                 continue
             plan = f"{owner}: {name}" if section == "existing" and owner else name
             out.append({"name": plan, "bill": total, "section": section,
@@ -561,12 +564,30 @@ def parse_gas_pdf_text(text: str) -> dict:
         r = rows_for(c)
         if len(r) > len(rows):
             therms, rows = c, r
+    stated = cands[0] if cands else None
+    therms_note = None
+    if not rows:
+        # Some charts state one usage in footnote 5 but price the rows at another
+        # (Sept 2025: "x 23 therms", rows at about 13). Then accept rows that agree
+        # with each other, and leave the usage marked as not confirmed.
+        ratios = []
+        for line in lines:
+            vals = [float(x.replace(",", "")) for x in re.findall(r"\$\s*([\d,]+\.\d{2,4})", line)]
+            if len(vals) >= 2 and vals[1] > 0 and len(line.split("$")[0].strip()) >= 3:
+                ratios.append(vals[0] / vals[1])
+        if len(ratios) >= 3:
+            mid = sorted(ratios)[len(ratios) // 2]
+            got = rows_for(None, implied=mid)
+            if len(got) >= 3:
+                rows, therms = got, None
+                therms_note = (f"The chart states {stated} therms, but its bills divide out to about "
+                               f"{round(mid)} therms.") if stated else None
     base = base_month = None
     m = re.search(r"The\s+([A-Z][a-z]+)\s+(\d{4})\s+base charge is\s+\$?\s*([\d,]+\.\d{2})", t)
     if m and m.group(1).lower() in _MONTHS:
         base = float(m.group(3).replace(",", ""))
         base_month = f"{m.group(2)}-{_MONTHS[m.group(1).lower()]:02d}"
-    out = {"agl_base_charge": base, "base_charge_month": base_month, "therms": therms,
+    out = {"agl_base_charge": base, "base_charge_month": base_month, "therms": therms, "therms_note": therms_note,
            "marketers": len(rows), "parser": GAS_PARSER}
     if rows:
         out["rows"] = rows
@@ -1065,6 +1086,15 @@ def _base_cell(ym: str, v: dict) -> str:
     return cell
 
 
+def _therms_mismatch_note(rows) -> str:
+    """Months whose chart states one typical usage but prices its bills at another."""
+    odd = [m for m, v in rows if v.get("therms_note")]
+    if not odd:
+        return ""
+    return ('<p>In ' + ", ".join(_mon(m) for m in sorted(odd)) + ', the chart\'s stated typical usage does not match '
+            'what its own bills divide out to, so the usage is marked ' + TO_CONFIRM + '. The bills are shown as the chart gives them.</p>')
+
+
 def section_gas(site, data: dict) -> str:
     months = data.get("months") or {}
     head = ('<h2 id="gas">Natural gas bills in the Atlanta Gas Light area</h2>'
@@ -1089,6 +1119,7 @@ def section_gas(site, data: dict) -> str:
                    f'<th class="num">Highest typical bill, standard plans</th><th class="num">Typical use, therms</th><th class="num">Plans listed</th></tr></thead><tbody>{trs}</tbody></table></div>'
                    + '<p>Lowest and highest are taken from the chart\'s "Standard Plans" section, leaving out the Regulated Provider. '
                    'Introductory, reward and closed plans are counted under plans listed but not in the lowest and highest.</p>'
+                   + _therms_mismatch_note(rows)
                    + '<p>The typical use changes with the season, so the months are not alike: compare a month with the same month a year earlier.</p>'
                    + site.copied_note(f"Copied from the Commission's Marketers Pricing Index ({GAS_INDEX_URL}).", data.get("read")))
 

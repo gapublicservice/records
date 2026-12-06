@@ -178,6 +178,18 @@ class PagesTest(unittest.TestCase):
         self.assertEqual(g["marketers"], 1)
         self.assertEqual(g["highest"]["bill"], 100.00)
 
+    def test_gas_chart_whose_stated_therms_disagree(self):
+        # Sept 2025: footnote says 23 therms, rows are priced at about 13.
+        text = ("Standard Plans\n"
+                "Constellation      $  59.63   $  4.59   $ 1.2990   $ 5.95\n"
+                "Fuel Georgia       $  66.00   $  5.08   $ 1.9900   $ 6.00\n"
+                "Gas South          $  70.20   $  5.40   $ 1.9900   $ 6.95\n"
+                "(5) Total Monthly Bill = [(Marketer rate (variable or fixed) x 23 therms)]\n")
+        g = h.parse_gas_pdf_text(text)
+        self.assertEqual(g["marketers"], 3)
+        self.assertIsNone(g["therms"])
+        self.assertIn("23 therms", g["therms_note"])
+
     def test_page_builds_with_no_data_and_marks_gaps(self):
         from unittest import mock
         from harvester import site
