@@ -13,9 +13,9 @@
       },
       "marketers": 31,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4302/january_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 115.18,
@@ -206,7 +206,8 @@
       ],
       "sha256": "01e34cc8d4426ac9617e71e3d95bf99ad31d0a59152ac6ed0a6bfb8f374c65d5",
       "text_file": "data/household/gas-text/2019-01.txt",
-      "therms": 141
+      "therms": 141,
+      "therms_note": null
     },
     "2019-02": {
       "agl_base_charge": 37.97,
@@ -221,9 +222,9 @@
       },
       "marketers": 32,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4315/february_2019_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 53.48,
@@ -420,7 +421,211 @@
       ],
       "sha256": "18830ccbd03241509704e956bf8f58cf6ff8a84ec6e67c96f7e7df73e958dd45",
       "text_file": "data/household/gas-text/2019-02.txt",
-      "therms": 108
+      "therms": 108,
+      "therms_note": null
+    },
+    "2019-03": {
+      "agl_base_charge": 37.97,
+      "base_charge_month": "2019-02",
+      "highest": {
+        "bill": 160.12,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 101.02,
+        "marketer": "Xoom Energy"
+      },
+      "marketers": 30,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2019/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/4325/march_2019_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 71.39,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 101.88,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 139.84,
+          "name": "Just Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 116.24,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 159.8,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 160.12,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 147.32,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 112.12,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 138.08,
+          "name": "North American Power and Gas- Variable Rate 1 (New/Existing Customers)",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 149.0,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 140.51,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 138.08,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 147.12,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 101.02,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 63.63,
+          "name": "Gas South - Introductory rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 156.92,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 68.29,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 159.62,
+          "name": "Georgia Natural Gas-Volume Discount Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 179.92,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 91.04,
+          "name": "Infinite Energy Promo Variable Plan (2 months)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 90.7,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 69.2,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 169.8,
+          "name": "SCANA Performance Plus Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 73.3,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 161.46,
+          "name": "Variable Market Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 179.92,
+          "name": "Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 163.8,
+          "name": "Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 149.64,
+          "name": "Standard Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 149.16,
+          "name": "Choice Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 145.57,
+          "name": "Two-part Variable",
+          "regulated_provider": false,
+          "section": "other"
+        }
+      ],
+      "sha256": "f95489e549e5fae566fbfe3a21a6c16414a15cd23d7aa5ba57b6e254c3f0a6f2",
+      "text_file": "data/household/gas-text/2019-03.txt",
+      "therms": null,
+      "therms_note": "The chart states 108 therms, but its bills divide out to about 84 therms."
     },
     "2019-04": {
       "agl_base_charge": 28.83,
@@ -435,9 +640,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4339/april_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 53.74,
@@ -622,7 +827,8 @@
       ],
       "sha256": "9f056930d9544b1dfb94c266af551b7681b28d662afa43cc095de3c713a07742",
       "text_file": "data/household/gas-text/2019-04.txt",
-      "therms": 42
+      "therms": 42,
+      "therms_note": null
     },
     "2019-05": {
       "agl_base_charge": 28.83,
@@ -637,9 +843,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4352/may_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 38.95,
@@ -824,7 +1030,8 @@
       ],
       "sha256": "3f3d0db04c06211743e5136de95e3569f9d16f2e3a0f3aea1dcde48246f05d99",
       "text_file": "data/household/gas-text/2019-05.txt",
-      "therms": 20
+      "therms": 20,
+      "therms_note": null
     },
     "2019-06": {
       "agl_base_charge": 25.25,
@@ -839,9 +1046,9 @@
       },
       "marketers": 29,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4365/june_2019_variable_pricing_rev_06282019.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 41.54,
@@ -1020,7 +1227,8 @@
       ],
       "sha256": "22304393351f99e8f326a710373fe01b8172551c5fb3b22f47b9ebb7a323c88c",
       "text_file": "data/household/gas-text/2019-06.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2019-07": {
       "agl_base_charge": 25.25,
@@ -1035,9 +1243,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4378/july_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 44.06,
@@ -1222,7 +1430,8 @@
       ],
       "sha256": "f9f07f4b9b8e255856af4cfd3486f83f2312c57dd7674b98e0b409ba91d9c66b",
       "text_file": "data/household/gas-text/2019-07.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2019-08": {
       "agl_base_charge": 25.25,
@@ -1237,9 +1446,9 @@
       },
       "marketers": 29,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4398/august_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 44.77,
@@ -1418,7 +1627,8 @@
       ],
       "sha256": "c8545fb998586a78309bc90f80a00ce0caa40f49dcd8eeeee0d7484162abad27",
       "text_file": "data/household/gas-text/2019-08.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2019-09": {
       "agl_base_charge": 25.25,
@@ -1433,9 +1643,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4604/september_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 55.9,
@@ -1620,7 +1830,8 @@
       ],
       "sha256": "0298dca1856f0c9a6d4288c2ca947625b4cbf17ee50beb92db6b4c8aeff271ea",
       "text_file": "data/household/gas-text/2019-09.txt",
-      "therms": 17
+      "therms": 17,
+      "therms_note": null
     },
     "2019-10": {
       "agl_base_charge": 25.36,
@@ -1635,9 +1846,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4643/october_2019_variable_pricing_rvsd_1017.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 61.49,
@@ -1822,7 +2033,8 @@
       ],
       "sha256": "d776fb8efdce5207c6e80518d6bf9daf531bc826b75368782c23ff046e1b7e23",
       "text_file": "data/household/gas-text/2019-10.txt",
-      "therms": 38
+      "therms": 38,
+      "therms_note": null
     },
     "2019-11": {
       "agl_base_charge": 28.55,
@@ -1837,9 +2049,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2019/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4668/november_2019_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 88.32,
@@ -2024,7 +2236,8 @@
       ],
       "sha256": "837f009ddde49508585c1a221fbe26f4c7ae61487075dc818e808edf81b35bb4",
       "text_file": "data/household/gas-text/2019-11.txt",
-      "therms": 85
+      "therms": 85,
+      "therms_note": null
     },
     "2019-12": {
       "agl_base_charge": 34.07,
@@ -2039,9 +2252,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/4718/december_2019_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 111.27,
@@ -2226,7 +2439,8 @@
       ],
       "sha256": "1426fa672d6f070660f77767bca7dee194e8257424c1b392facce09a1e9d0ed7",
       "text_file": "data/household/gas-text/2019-12.txt",
-      "therms": 134
+      "therms": 134,
+      "therms_note": null
     },
     "2020-01": {
       "agl_base_charge": 43.3,
@@ -2241,9 +2455,9 @@
       },
       "marketers": 29,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5125/january_2020_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 97.59,
@@ -2422,7 +2636,8 @@
       ],
       "sha256": "83de6e2e600009ef09bc7ade510d5d1b31fc34b2e637c9da325f9eb99a6bd835",
       "text_file": "data/household/gas-text/2020-01.txt",
-      "therms": 141
+      "therms": 141,
+      "therms_note": null
     },
     "2020-02": {
       "agl_base_charge": 44.45,
@@ -2437,9 +2652,9 @@
       },
       "marketers": 29,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5181/february_2020_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 80.62,
@@ -2618,35 +2833,205 @@
       ],
       "sha256": "e2170c5f4cc1b2dfda1d6df46a51992bc95b65ee467f506ebcc6ee0a238924ea",
       "text_file": "data/household/gas-text/2020-02.txt",
-      "therms": 108
+      "therms": 108,
+      "therms_note": null
     },
     "2020-03": {
       "agl_base_charge": 40.17,
       "base_charge_month": "2020-03",
       "highest": {
-        "bill": 0.55,
-        "marketer": "Walton EMC Natural Gas"
+        "bill": 172.02,
+        "marketer": "Generations Energy"
       },
       "lowest": {
-        "bill": 0.55,
-        "marketer": "Walton EMC Natural Gas"
+        "bill": 111.2,
+        "marketer": "Xoom Energy"
       },
-      "marketers": 1,
+      "marketers": 29,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2020/",
-      "parser": 3,
-      "pdf": "https://psc.ga.gov/site/assets/files/5283/march_2020_fixed_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/5283/march_2020_variable_pricing-1.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
-          "bill": 0.55,
+          "bill": 70.69,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 102.02,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 121.38,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 158.22,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 172.02,
+          "name": "Generations Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 166.94,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 155.82,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 117.26,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 143.22,
+          "name": "North American Power and Gas- Variable Rate 1 (Existing Customers only)",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 156.66,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 146.65,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 145.82,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 143.72,
           "name": "Walton EMC Natural Gas",
           "regulated_provider": false,
           "section": "standard"
+        },
+        {
+          "bill": 111.2,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 99.42,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 73.02,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 198.33,
+          "name": "Georgia Natural Gas-Volume Discount Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 184.22,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 82.74,
+          "name": "Infinite Energy Promo Variable Plan (2 months)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 78.62,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 70.98,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 177.46,
+          "name": "SCANA Performance Plus Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 70.04,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 168.8,
+          "name": "Variable Market Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 184.22,
+          "name": "Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 169.77,
+          "name": "Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 157.3,
+          "name": "Standard Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 156.82,
+          "name": "Choice Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 159.95,
+          "name": "Two-part Variable",
+          "regulated_provider": false,
+          "section": "other"
         }
       ],
-      "sha256": "a5176cd00831970f80e427aa9c9f75b0900f6e11b6d5b73767b65b7424002ddb",
+      "sha256": "61647adf588d7605c0ecfe780c1104a6a076c4a9142ff70cc221b2eabf57f999",
       "text_file": "data/household/gas-text/2020-03.txt",
-      "therms": 108
+      "therms": null,
+      "therms_note": "The chart states 108 therms, but its bills divide out to about 84 therms."
     },
     "2020-04": {
       "agl_base_charge": 28.45,
@@ -2661,9 +3046,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5335/april_2020_variable_pricing_revised.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 37.48,
@@ -2848,7 +3233,8 @@
       ],
       "sha256": "77aaf8a32953841bf764d8be39053c385a905d6991b8e6e705a895c54f7fa2da",
       "text_file": "data/household/gas-text/2020-04.txt",
-      "therms": 42
+      "therms": 42,
+      "therms_note": null
     },
     "2020-05": {
       "agl_base_charge": 27.41,
@@ -2863,9 +3249,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5389/may_2020_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 34.37,
@@ -3050,7 +3436,8 @@
       ],
       "sha256": "cf8f7c19ddc967ecb34a3a1d8d4c05ea56b79d3d6c71e7d729a2dafe22137600",
       "text_file": "data/household/gas-text/2020-05.txt",
-      "therms": 20
+      "therms": 20,
+      "therms_note": null
     },
     "2020-06": {
       "agl_base_charge": 26.28,
@@ -3065,9 +3452,9 @@
       },
       "marketers": 31,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5423/june_2020_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 43.37,
@@ -3258,7 +3645,8 @@
       ],
       "sha256": "adf48713b4e2912f4f8381aacf88a423832adaddd99fe6a3657753bb22f73a2c",
       "text_file": "data/household/gas-text/2020-06.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2020-07": {
       "agl_base_charge": 26.28,
@@ -3273,9 +3661,9 @@
       },
       "marketers": 31,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5438/july_2020_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 40.55,
@@ -3466,7 +3854,8 @@
       ],
       "sha256": "ff32eb77315f3e144bc67fb2b702c16df3ffeb5a03ef10473919a041b0b32dc4",
       "text_file": "data/household/gas-text/2020-07.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2020-08": {
       "agl_base_charge": 26.28,
@@ -3481,9 +3870,9 @@
       },
       "marketers": 32,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5493/august_2020_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 45.43,
@@ -3680,7 +4069,8 @@
       ],
       "sha256": "d62470953b6a07147cdd04abdf8a768935fad883f9fe46cdd3990a11945f6b17",
       "text_file": "data/household/gas-text/2020-08.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2020-09": {
       "agl_base_charge": 26.28,
@@ -3695,9 +4085,9 @@
       },
       "marketers": 32,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5537/september_2020_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 49.01,
@@ -3894,7 +4284,8 @@
       ],
       "sha256": "f443be24952a9dd68d78254beb374b5f7ab1205fefe8777cb7daa3397533ba10",
       "text_file": "data/household/gas-text/2020-09.txt",
-      "therms": 17
+      "therms": 17,
+      "therms_note": null
     },
     "2020-10": {
       "agl_base_charge": 26.3,
@@ -3909,9 +4300,9 @@
       },
       "marketers": 31,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5582/october_2020_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 60.45,
@@ -4102,7 +4493,217 @@
       ],
       "sha256": "d266fcd86b55bb46842bea968191594f46168491c1ae353143278b9e34a04a6e",
       "text_file": "data/household/gas-text/2020-10.txt",
-      "therms": 38
+      "therms": 38,
+      "therms_note": null
+    },
+    "2020-11": {
+      "agl_base_charge": 26.3,
+      "base_charge_month": "2020-11",
+      "highest": {
+        "bill": 197.57,
+        "marketer": "Stream Energy"
+      },
+      "lowest": {
+        "bill": 57.76,
+        "marketer": "Town Square"
+      },
+      "marketers": 31,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2020/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/5600/november_2020_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 89.96,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 122.19,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 113.18,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 120.97,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 158.92,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 57.76,
+          "name": "Town Square",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 168.62,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 147.18,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 138.77,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 135.28,
+          "name": "North American Power and Gas- Variable Rate 1 (Existing Customers only)",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 155.68,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 197.57,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 137.92,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 141.32,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 102.88,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 90.92,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 56.23,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 165.37,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 170.62,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 176.72,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 89.38,
+          "name": "Infinite Energy Promo Variable Plan (2 months)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 69.92,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 61.33,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 59.53,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 62.93,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 170.52,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 176.72,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 170.58,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 156.33,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 155.83,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 158.88,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "dc0a613fc596d9b6975a1ca04e1246f6ca43578a23336f6e1382011cc848c4ed",
+      "text_file": "data/household/gas-text/2020-11.txt",
+      "therms": null,
+      "therms_note": "The chart states 38 therms, but its bills divide out to about 85 therms."
     },
     "2020-12": {
       "agl_base_charge": 31.02,
@@ -4117,9 +4718,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2020/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5667/december_2020_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 121.55,
@@ -4304,7 +4905,211 @@
       ],
       "sha256": "fe6f0c75121fb2f414e7d43048bcadf043061d08b6d91a258620a886a08ca70a",
       "text_file": "data/household/gas-text/2020-12.txt",
-      "therms": 134
+      "therms": 134,
+      "therms_note": null
+    },
+    "2021-01": {
+      "agl_base_charge": null,
+      "base_charge_month": null,
+      "highest": {
+        "bill": 251.09,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 151.75,
+        "marketer": "Town Square"
+      },
+      "marketers": 30,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2021/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/5736/january_2021_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 112.24,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 158.45,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 167.49,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 179.28,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 234.83,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 151.75,
+          "name": "Town Square",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 251.09,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 230.7,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 206.32,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 231.99,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 205.77,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 205.03,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 204.9,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 151.91,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 131.63,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 84.14,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 245.64,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 253.09,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 268.28,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 119.76,
+          "name": "Infinite Energy Promo Variable Plan (2 months)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 101.83,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 88.8,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 86.12,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 91.28,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 254.75,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 268.28,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 253.86,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 233.08,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 231.7,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 231.23,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "af347ef6488f0bd2408fed3bc961052d48794932b2adcd6247be7372db5eb6d4",
+      "text_file": "data/household/gas-text/2021-01.txt",
+      "therms": null,
+      "therms_note": "The chart states 134 therms, but its bills divide out to about 129 therms."
     },
     "2021-02": {
       "agl_base_charge": 46.81,
@@ -4319,9 +5124,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2021/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5863/february_2021_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 82.89,
@@ -4506,7 +5311,205 @@
       ],
       "sha256": "4d3c9ea013b9d939ca86b8dcfe60d3a2b9ea2f7bb09dafcbe6edab5e5d0edeb2",
       "text_file": "data/household/gas-text/2021-02.txt",
-      "therms": 108
+      "therms": 108,
+      "therms_note": null
+    },
+    "2021-03": {
+      "agl_base_charge": 42.08,
+      "base_charge_month": "2021-03",
+      "highest": {
+        "bill": 188.41,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 112.53,
+        "marketer": "Town Square Energy"
+      },
+      "marketers": 29,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2021/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/5925/variable_march_2021_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 67.68,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 99.08,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 123.53,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 131.23,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 162.06,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 112.53,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 188.41,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 159.65,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 153.02,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 165.53,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 148.81,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 151.34,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 151.25,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 115.03,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 76.38,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 67.18,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 185.21,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 190.41,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 199.81,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 80.78,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 72.29,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 73.03,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 77.23,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 190.27,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 199.81,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 191.25,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 166.17,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 165.69,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 168.82,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "9e0f89a81e17f7331b5b49ebaeb74089455c5985edf7c77e0d6254d0d2b91bb3",
+      "text_file": "data/household/gas-text/2021-03.txt",
+      "therms": null,
+      "therms_note": "The chart states 108 therms, but its bills divide out to about 84 therms."
     },
     "2021-04": {
       "agl_base_charge": 33.76,
@@ -4521,9 +5524,9 @@
       },
       "marketers": 29,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2021/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/5957/april_2021_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 39.27,
@@ -4702,7 +5705,402 @@
       ],
       "sha256": "596751b00c92c1566cefe11dd9e0bd24ecabc60ba519dfe02ba51b507cbc1e61",
       "text_file": "data/household/gas-text/2021-04.txt",
-      "therms": 42
+      "therms": 42,
+      "therms_note": null
+    },
+    "2021-05": {
+      "agl_base_charge": 29.01,
+      "base_charge_month": "2021-05",
+      "highest": {
+        "bill": 69.57,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 50.83,
+        "marketer": "Xoom Energy"
+      },
+      "marketers": 29,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2021/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/6008/may_2021_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 34.95,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 45.62,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 52.93,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 54.8,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 64.75,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 50.91,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 69.57,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 61.13,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 59.95,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 61.53,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 59.71,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 60.35,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 59.53,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 50.83,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 44.75,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 35.98,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 69.57,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 71.57,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 73.77,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 42.75,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 42.95,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 43.03,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 43.63,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 68.87,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 73.77,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 74.13,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 61.53,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 62.33,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 70.58,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "29a6f7dffd973173661cdaa0ddc33efaad3d521054a0ad66def3d652e63947b8",
+      "text_file": "data/household/gas-text/2021-05.txt",
+      "therms": null,
+      "therms_note": "The chart states 42 therms, but its bills divide out to about 20 therms."
+    },
+    "2021-06": {
+      "agl_base_charge": 26.28,
+      "base_charge_month": "2021-06",
+      "highest": {
+        "bill": 61.86,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 46.57,
+        "marketer": "Town Square Energy"
+      },
+      "marketers": 29,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2021/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/6050/june_2021_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 41.71,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 51.54,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 52.98,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 49.69,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 58.44,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 46.57,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 61.86,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 54.74,
+          "name": "Infinite Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 53.8,
+          "name": "Kratos Gas and Power",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 55.22,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 54.81,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 54.28,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 53.54,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 48.56,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 42.44,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 33.43,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 62.06,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 63.86,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 65.68,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 40.04,
+          "name": "Kratos Gas and Power - Introductory Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 40.18,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 40.24,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 40.72,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 60.84,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 65.68,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 66.42,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 55.18,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 56.06,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 64.63,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "29b814674d63bfa2f7908c8cf28ae3044c85494910f7064798255ec11d189285",
+      "text_file": "data/household/gas-text/2021-06.txt",
+      "therms": null,
+      "therms_note": "The chart states 42 therms, but its bills divide out to about 16 therms."
     },
     "2021-07": {
       "agl_base_charge": 27.82,
@@ -4717,9 +6115,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2021/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6139/july_2021_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 46.51,
@@ -4892,7 +6290,8 @@
       ],
       "sha256": "d8f7363d7da320bbe02db7ff02ccfab931490b8d21c3a64ab494e79b224872da",
       "text_file": "data/household/gas-text/2021-07.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2021-08": {
       "agl_base_charge": 27.82,
@@ -4907,9 +6306,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2021/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6222/august_2021_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 49.43,
@@ -5070,7 +6469,187 @@
       ],
       "sha256": "dfaea096d55df0d8b11097cb3a07554a100db97440d9f5de0e063c0e07d88f9e",
       "text_file": "data/household/gas-text/2021-08.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
+    },
+    "2021-09": {
+      "agl_base_charge": 27.82,
+      "base_charge_month": "2021-09",
+      "highest": {
+        "bill": 66.24,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 50.65,
+        "marketer": "Fuel Georgia"
+      },
+      "marketers": 26,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2021/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/6263/september_2021_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 51.19,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 63.26,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 54.15,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 50.65,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 63.1,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 50.72,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 66.24,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 58.57,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 55.97,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 57.91,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 56.36,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 50.65,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 44.4,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 36.3,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 66.39,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 68.24,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 70.09,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 40.55,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 41.64,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 41.13,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 64.4,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 70.09,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 64.8,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 58.03,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 59.4,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 67.89,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "a17d6341398b26102adc616153a9efe4eebd08ad906f68ae0a9af07cdef1e7fd",
+      "text_file": "data/household/gas-text/2021-09.txt",
+      "therms": null,
+      "therms_note": "The chart states 16 therms, but its bills divide out to about 17 therms."
     },
     "2021-10": {
       "agl_base_charge": null,
@@ -5085,9 +6664,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2021/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6327/october_2021_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 72.3,
@@ -5248,7 +6827,187 @@
       ],
       "sha256": "6b3219d05608ba9570b05f5eca6c43cb247056d504792d013d7d2931899c5dd8",
       "text_file": "data/household/gas-text/2021-10.txt",
-      "therms": 38
+      "therms": 38,
+      "therms_note": null
+    },
+    "2021-11": {
+      "agl_base_charge": 32.5,
+      "base_charge_month": "2021-11",
+      "highest": {
+        "bill": 212.81,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 122.65,
+        "marketer": "Fuel Georgia"
+      },
+      "marketers": 26,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2021/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/6360/november_2021_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 119.47,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 159.09,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 140.37,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 122.65,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 186.1,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 148.1,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 212.81,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 178.62,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 141.43,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 177.0,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 165.87,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 123.27,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 126.6,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 91.92,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 209.56,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 214.81,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 215.81,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 72.37,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 80.77,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 81.62,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 211.31,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 215.81,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 187.54,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 179.27,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 178.77,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 181.82,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "8e75d463dc58b3f2ae8b21f6013c97650c890a3a35059391582e086960132165",
+      "text_file": "data/household/gas-text/2021-11.txt",
+      "therms": null,
+      "therms_note": "The chart states 38 therms, but its bills divide out to about 85 therms."
     },
     "2021-12": {
       "agl_base_charge": 40.81,
@@ -5263,9 +7022,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2021/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6377/december_2021_variable_pricing-2.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 164.08,
@@ -5426,7 +7185,8 @@
       ],
       "sha256": "6cf68e782c8eaf6c1718af623109adcc9d582908864c45bd2b74a23fccd93711",
       "text_file": "data/household/gas-text/2021-12.txt",
-      "therms": 134
+      "therms": 134,
+      "therms_note": null
     },
     "2022-01": {
       "agl_base_charge": 40.81,
@@ -5441,9 +7201,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6532/january_variable_2022.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 127.84,
@@ -5604,7 +7364,8 @@
       ],
       "sha256": "70e882ee8cf2ad0390a078f3fd35cddc780f5058d5d250069b56dddca93ef9e8",
       "text_file": "data/household/gas-text/2022-01.txt",
-      "therms": 141
+      "therms": 141,
+      "therms_note": null
     },
     "2022-02": {
       "agl_base_charge": 47.97,
@@ -5619,9 +7380,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6617/february_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 145.9,
@@ -5782,7 +7543,8 @@
       ],
       "sha256": "eecde01744d745e414ca15d9d7e13daf23be6c0c3c7688bd68e41b2c2edc23ac",
       "text_file": "data/household/gas-text/2022-02.txt",
-      "therms": 108
+      "therms": 108,
+      "therms_note": null
     },
     "2022-03": {
       "agl_base_charge": 44.22,
@@ -5797,9 +7559,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6663/var_march_2022_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 99.8,
@@ -5960,7 +7722,8 @@
       ],
       "sha256": "4e86606672cc62f4a7afd95a39c9440d8f792ee0be4a6d191c6b0bb1b9bf030b",
       "text_file": "data/household/gas-text/2022-03.txt",
-      "therms": 84
+      "therms": 84,
+      "therms_note": null
     },
     "2022-04": {
       "agl_base_charge": null,
@@ -5975,9 +7738,9 @@
       },
       "marketers": 25,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6703/april_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 59.63,
@@ -6132,7 +7895,8 @@
       ],
       "sha256": "dff2bb0fd49a71d500f46dd5ef3ba3ef3f300e7636f9a3eb2b6171001183b154",
       "text_file": "data/household/gas-text/2022-04.txt",
-      "therms": 42
+      "therms": 42,
+      "therms_note": null
     },
     "2022-05": {
       "agl_base_charge": 30.78,
@@ -6147,9 +7911,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6752/var_may_2022_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 45.18,
@@ -6310,7 +8074,8 @@
       ],
       "sha256": "41b10bef134383a2d7d532a829f1703eddfd60ed128d8e8b10152b940b0ba410",
       "text_file": "data/household/gas-text/2022-05.txt",
-      "therms": 20
+      "therms": 20,
+      "therms_note": null
     },
     "2022-06": {
       "agl_base_charge": 29.2,
@@ -6325,9 +8090,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6778/june_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 45.56,
@@ -6488,7 +8253,8 @@
       ],
       "sha256": "5f99f2b3d232d7740ac0e819a6e2f952a0ee94030d6e238275633e1c76237c91",
       "text_file": "data/household/gas-text/2022-06.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2022-07": {
       "agl_base_charge": 29.53,
@@ -6503,9 +8269,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6861/july_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 48.77,
@@ -6666,7 +8432,8 @@
       ],
       "sha256": "f75b4abcc6801970fa469e94b0c37692a895aef74b652d55b5200dc57c273530",
       "text_file": "data/household/gas-text/2022-07.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2022-08": {
       "agl_base_charge": 29.53,
@@ -6681,9 +8448,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6964/august_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 49.84,
@@ -6844,7 +8611,8 @@
       ],
       "sha256": "7579bb72584df88655988c020a0d0e2fd90ca0d229b1e6056c0a8238f0a5637f",
       "text_file": "data/household/gas-text/2022-08.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2022-09": {
       "agl_base_charge": 29.52,
@@ -6859,9 +8627,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/6995/september_2022_variable.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 55.6,
@@ -7022,7 +8790,8 @@
       ],
       "sha256": "6014642a9fadda84b239074974eec752448c7815edff9a2c65c47824587d1029",
       "text_file": "data/household/gas-text/2022-09.txt",
-      "therms": 17
+      "therms": 17,
+      "therms_note": null
     },
     "2022-10": {
       "agl_base_charge": 29.52,
@@ -7037,9 +8806,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7038/october_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 75.61,
@@ -7200,7 +8969,187 @@
       ],
       "sha256": "56c4e4cb8d0b28548b6560b1bb1cf547823a9d0399d325d1a8559526c244387f",
       "text_file": "data/household/gas-text/2022-10.txt",
-      "therms": 38
+      "therms": 38,
+      "therms_note": null
+    },
+    "2022-11": {
+      "agl_base_charge": 22.79,
+      "base_charge_month": "2022-11",
+      "highest": {
+        "bill": 125.09,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 84.19,
+        "marketer": "Town Square Energy"
+      },
+      "marketers": 26,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2022/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/7054/variable_november_2022_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 70.69,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 91.79,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 93.65,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 97.16,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 114.79,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 84.19,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 125.09,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 119.11,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 113.93,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 116.11,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 105.05,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 100.01,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 70.71,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 64.9,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 124.19,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 127.09,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 128.09,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 63.25,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 70.75,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 80.25,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 125.11,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 128.09,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 125.52,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 119.29,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 119.73,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 126.54,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "0da2764bbafe39a8250a10b945c29149fc9981e4a8052317ea218d4afb67ec74",
+      "text_file": "data/household/gas-text/2022-11.txt",
+      "therms": null,
+      "therms_note": "The chart states 85 therms, but its bills divide out to about 38 therms."
     },
     "2022-12": {
       "agl_base_charge": 43.3,
@@ -7215,9 +9164,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2022/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7097/december_2022_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 171.27,
@@ -7378,7 +9327,187 @@
       ],
       "sha256": "b2c3c939e1738733f24ae8d594d5f4869cadba03c9dc57ff64eaa15935c623b1",
       "text_file": "data/household/gas-text/2022-12.txt",
-      "therms": 134
+      "therms": 134,
+      "therms_note": null
+    },
+    "2023-01": {
+      "agl_base_charge": 51.33,
+      "base_charge_month": "2023-01",
+      "highest": {
+        "bill": 361.33,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 219.43,
+        "marketer": "Town Square Energy"
+      },
+      "marketers": 26,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2023/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/7186/january_2023_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 152.76,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 216.16,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 226.34,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 267.42,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 322.13,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 219.43,
+          "name": "Town Square Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 361.33,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 337.87,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 236.8,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 335.05,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 309.53,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 237.52,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 172.67,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 149.89,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 355.28,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 363.33,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 364.33,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 162.89,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 196.63,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 202.27,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 365.47,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 364.33,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 365.67,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 371.37,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 369.75,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 368.32,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "94414d20a4199de85a39fcaa37aab9d1eb62cf0879a66c058455dc2b18292b87",
+      "text_file": "data/household/gas-text/2023-01.txt",
+      "therms": null,
+      "therms_note": "The chart states 134 therms, but its bills divide out to about 141 therms."
     },
     "2023-02": {
       "agl_base_charge": 52.67,
@@ -7393,9 +9522,9 @@
       },
       "marketers": 25,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7296/february_2023_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 115.38,
@@ -7550,7 +9679,8 @@
       ],
       "sha256": "47610a7d18ed3aa126b4be41546a92670f65b1a95f598cc877541972f9fbace5",
       "text_file": "data/household/gas-text/2023-02.txt",
-      "therms": 108
+      "therms": 108,
+      "therms_note": null
     },
     "2023-03": {
       "agl_base_charge": 47.33,
@@ -7565,9 +9695,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7354/march_2023_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 90.66,
@@ -7728,7 +9858,8 @@
       ],
       "sha256": "5b673eb79c8303d204c50a59758bd98d584a876019278be7b4b4f32e668a11cb",
       "text_file": "data/household/gas-text/2023-03.txt",
-      "therms": 84
+      "therms": 84,
+      "therms_note": null
     },
     "2023-04": {
       "agl_base_charge": 36.62,
@@ -7743,9 +9874,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7373/april_2023_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 60.33,
@@ -7906,7 +10037,8 @@
       ],
       "sha256": "7442a53e8c297b89fc36265301c6a72d2e3d3488ba6d756816444273a8b89829",
       "text_file": "data/household/gas-text/2023-04.txt",
-      "therms": 42
+      "therms": 42,
+      "therms_note": null
     },
     "2023-05": {
       "agl_base_charge": 32.59,
@@ -7921,9 +10053,9 @@
       },
       "marketers": 27,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7405/may_2023_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 42.23,
@@ -8090,7 +10222,8 @@
       ],
       "sha256": "99464c7a0f2f1bd5563f9a6e6b6c68528c0db4f4277171f41a604c34a55b241b",
       "text_file": "data/household/gas-text/2023-05.txt",
-      "therms": 20
+      "therms": 20,
+      "therms_note": null
     },
     "2023-06": {
       "agl_base_charge": 31.26,
@@ -8105,9 +10238,9 @@
       },
       "marketers": 27,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7435/var_june_2023_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 47.97,
@@ -8274,7 +10407,8 @@
       ],
       "sha256": "b0c99e75d3b469e5fbe112e8b335e73ce90c4ce46f6d01f7afbc8105db35c8be",
       "text_file": "data/household/gas-text/2023-06.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2023-07": {
       "agl_base_charge": 31.26,
@@ -8289,9 +10423,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7542/july_2023_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 45.65,
@@ -8452,7 +10586,8 @@
       ],
       "sha256": "c4855bda5262979d45ac5a12d273db61d022a18ac527a1081d7b638f3e9cef9f",
       "text_file": "data/household/gas-text/2023-07.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2023-08": {
       "agl_base_charge": 31.24,
@@ -8467,9 +10602,9 @@
       },
       "marketers": 25,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7623/august_2023_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 50.31,
@@ -8624,7 +10759,8 @@
       ],
       "sha256": "29d05820959ff0659a1be7f26b24bc9b75dc4d993d09b642ff8b2ce0585235e1",
       "text_file": "data/household/gas-text/2023-08.txt",
-      "therms": 16
+      "therms": 16,
+      "therms_note": null
     },
     "2023-09": {
       "agl_base_charge": 31.24,
@@ -8639,9 +10775,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7684/september_2023_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 51.71,
@@ -8802,7 +10938,8 @@
       ],
       "sha256": "7e8a089d0f0c70677a648b567ce17b0193fe5daa60861dd713f4c759b93fc6b8",
       "text_file": "data/household/gas-text/2023-09.txt",
-      "therms": 17
+      "therms": 17,
+      "therms_note": null
     },
     "2023-10": {
       "agl_base_charge": 31.25,
@@ -8817,9 +10954,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7716/october_2023_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 65.0,
@@ -8980,7 +11117,8 @@
       ],
       "sha256": "2f502906fba883b30b5be5ab965cfbc1223d1c721a1ee503b2809758f254f18b",
       "text_file": "data/household/gas-text/2023-10.txt",
-      "therms": 38
+      "therms": 38,
+      "therms_note": null
     },
     "2023-11": {
       "agl_base_charge": 36.6,
@@ -8995,9 +11133,9 @@
       },
       "marketers": 25,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2023/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7783/november_2023_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 96.78,
@@ -9152,7 +11290,181 @@
       ],
       "sha256": "73528125aff3480725fcfb295324ac9ae4720e4e6a9fb2af2bd1413be1ff68c9",
       "text_file": "data/household/gas-text/2023-11.txt",
-      "therms": 85
+      "therms": 85,
+      "therms_note": null
+    },
+    "2023-12": {
+      "agl_base_charge": 46.01,
+      "base_charge_month": "2023-12",
+      "highest": {
+        "bill": 228.02,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 128.38,
+        "marketer": "Constellation"
+      },
+      "marketers": 25,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2023/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/7831/december_2023_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 127.8,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 141.24,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 128.38,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 161.66,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 208.11,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 228.02,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 204.88,
+          "name": "SCANA Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 160.13,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 199.01,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 196.38,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 158.03,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 89.11,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 88.43,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 224.77,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 230.02,
+          "name": "Georgia Natural Gas-Volume Discount Plan Tier 1",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 234.42,
+          "name": "Georgia Natural Gas-Variable Market Limited",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 80.78,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 97.68,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 98.53,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 229.92,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 234.42,
+          "name": "Georgia Natural Gas: Variable Market Limited (VML)",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 232.91,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 205.53,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 205.03,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 208.08,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "c58def6c9a4016ae28fe5b51599d23e4013650a399785b6e27bd39453cad2fb0",
+      "text_file": "data/household/gas-text/2023-12.txt",
+      "therms": null,
+      "therms_note": "The chart states 93 therms, but its bills divide out to about 85 therms."
     },
     "2024-01": {
       "agl_base_charge": 26.12,
@@ -9167,9 +11479,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/7857/variable_january_2024_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 122.52,
@@ -9330,7 +11642,8 @@
       ],
       "sha256": "1732082ec52bc9371115e9f32aff0b5bab7307a79abae3d3a8104c362d637b9a",
       "text_file": "data/household/gas-text/2024-01.txt",
-      "therms": 125
+      "therms": 125,
+      "therms_note": null
     },
     "2024-02": {
       "agl_base_charge": 26.12,
@@ -9345,9 +11658,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8000/february_2024_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 111.05,
@@ -9508,7 +11821,8 @@
       ],
       "sha256": "1c7726b3994b4b90e545b870599157a2a38ec611b8337034ea14874fcb6e5d36",
       "text_file": "data/household/gas-text/2024-02.txt",
-      "therms": 116
+      "therms": 116,
+      "therms_note": null
     },
     "2024-03": {
       "agl_base_charge": 50.36,
@@ -9523,9 +11837,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8033/march_2024_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 76.54,
@@ -9686,7 +12000,8 @@
       ],
       "sha256": "744d48da4e778c0b808a49c9072b4776e47ac7bda7e4babec260192e4f7c329e",
       "text_file": "data/household/gas-text/2024-03.txt",
-      "therms": 85
+      "therms": 85,
+      "therms_note": null
     },
     "2024-04": {
       "agl_base_charge": 39.0,
@@ -9701,9 +12016,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8067/variable_april_2024_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 44.88,
@@ -9864,7 +12179,8 @@
       ],
       "sha256": "8fb6680fb97f9b2ea364cab74ce71f78186995212d61d5db032e5bf5debc2065",
       "text_file": "data/household/gas-text/2024-04.txt",
-      "therms": 47
+      "therms": 47,
+      "therms_note": null
     },
     "2024-05": {
       "agl_base_charge": 34.71,
@@ -9879,9 +12195,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8118/may_2024_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 41.14,
@@ -10042,7 +12358,8 @@
       ],
       "sha256": "bdcb3769f9824fe169ed6c07017a56b9e6a084cdb66f6a92bd0672e338c5f4ec",
       "text_file": "data/household/gas-text/2024-05.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2024-06": {
       "agl_base_charge": 33.29,
@@ -10057,9 +12374,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8151/var_june_2024_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 44.18,
@@ -10220,7 +12537,8 @@
       ],
       "sha256": "b4b7f529b5333729291aad1f4ccfb1d24eb7118d009c19f50a835cc1072761d0",
       "text_file": "data/household/gas-text/2024-06.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2024-07": {
       "agl_base_charge": 33.28,
@@ -10235,9 +12553,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8250/july_2024_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 52.47,
@@ -10398,7 +12716,8 @@
       ],
       "sha256": "7c7c74265b73a8fd9b644929d05ba35bb42bcd49ba0cb321ccc0b86e7ab3e26d",
       "text_file": "data/household/gas-text/2024-07.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2024-08": {
       "agl_base_charge": 33.28,
@@ -10413,9 +12732,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8329/august_2024_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 57.86,
@@ -10576,7 +12895,8 @@
       ],
       "sha256": "27280899f00a20f01a6b3890a242063242e680f8e1aa7fbd8602d5672270579c",
       "text_file": "data/household/gas-text/2024-08.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2024-09": {
       "agl_base_charge": 33.28,
@@ -10591,9 +12911,9 @@
       },
       "marketers": 26,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8358/variable_september_2024_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 59.01,
@@ -10754,7 +13074,8 @@
       ],
       "sha256": "85f8cd9a8615b88c44295b314286710e1c818e3cf5f2689abfbbed9dc9369f1e",
       "text_file": "data/household/gas-text/2024-09.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2024-10": {
       "agl_base_charge": 33.28,
@@ -10769,9 +13090,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8379/october_2024_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 53.89,
@@ -10944,7 +13265,8 @@
       ],
       "sha256": "331833a19732c0519dd008a985fc2a81293e9592c810fad73e566d1ce7b9daf0",
       "text_file": "data/household/gas-text/2024-10.txt",
-      "therms": 18
+      "therms": 18,
+      "therms_note": null
     },
     "2024-11": {
       "agl_base_charge": 38.96,
@@ -10959,9 +13281,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8444/var_november_2024_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 77.37,
@@ -11134,7 +13456,8 @@
       ],
       "sha256": "5ca339ebe0ceb8272d92081d5a3deb109889050a275a5472b3caf903b084fe2e",
       "text_file": "data/household/gas-text/2024-11.txt",
-      "therms": 52
+      "therms": 52,
+      "therms_note": null
     },
     "2024-12": {
       "agl_base_charge": 48.89,
@@ -11149,9 +13472,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2024/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8473/december_2024_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 121.41,
@@ -11336,7 +13659,8 @@
       ],
       "sha256": "2759a71515b6903312384f31447d3c9899dff0eb1b1a5608bf071c044235e33f",
       "text_file": "data/household/gas-text/2024-12.txt",
-      "therms": 93
+      "therms": 93,
+      "therms_note": null
     },
     "2025-01": {
       "agl_base_charge": 59.28,
@@ -11351,9 +13675,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8515/january_2025_variable_pricing_1_15.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 146.48,
@@ -11538,7 +13862,8 @@
       ],
       "sha256": "716cdbeac5d633d8dcd16ffcc441c7aab6eb40e3a74facf84e193030032c24a1",
       "text_file": "data/household/gas-text/2025-01.txt",
-      "therms": 125
+      "therms": 125,
+      "therms_note": null
     },
     "2025-02": {
       "agl_base_charge": 60.8,
@@ -11553,9 +13878,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8688/february_2025_variable_pricing_2_17_2025.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 122.15,
@@ -11740,7 +14065,8 @@
       ],
       "sha256": "90af3e76f85fb0dac69d994ecaa1b74d689ecc1038b959f99de6b2e407560d77",
       "text_file": "data/household/gas-text/2025-02.txt",
-      "therms": 116
+      "therms": 116,
+      "therms_note": null
     },
     "2025-03": {
       "agl_base_charge": 54.74,
@@ -11755,9 +14081,9 @@
       },
       "marketers": 30,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8708/variable_march_2025_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 77.75,
@@ -11942,7 +14268,8 @@
       ],
       "sha256": "cec21a7f5ceb55543959c2e0cdfc6909f924a502982578c23a55a3d93e6d6483",
       "text_file": "data/household/gas-text/2025-03.txt",
-      "therms": 85
+      "therms": 85,
+      "therms_note": null
     },
     "2025-04": {
       "agl_base_charge": 44.14,
@@ -11957,9 +14284,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8751/april_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 61.98,
@@ -12132,7 +14459,8 @@
       ],
       "sha256": "07fb651bc946231cd0a6329545582503daaa19dba22795701f3d8a474d171936",
       "text_file": "data/household/gas-text/2025-04.txt",
-      "therms": 47
+      "therms": 47,
+      "therms_note": null
     },
     "2025-05": {
       "agl_base_charge": 38.1,
@@ -12147,9 +14475,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8772/may_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 71.74,
@@ -12322,7 +14650,8 @@
       ],
       "sha256": "2aa74f0d715642b54b19401040f865cd347a526c530d6a905d0d72124c3a7417",
       "text_file": "data/household/gas-text/2025-05.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2025-06": {
       "agl_base_charge": 36.58,
@@ -12337,9 +14666,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8815/var_june_2025_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 63.58,
@@ -12512,7 +14841,8 @@
       ],
       "sha256": "12f648ca2b4b45c0a9422d69f4ac6627e66511dfe378484fcca350288f08e418",
       "text_file": "data/household/gas-text/2025-06.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2025-07": {
       "agl_base_charge": 36.66,
@@ -12527,9 +14857,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8898/july_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 59.04,
@@ -12702,7 +15032,8 @@
       ],
       "sha256": "0c21029e4fbb7e0e55c0ae1bc60148cba1aae292abb0471eea01cbc3a2770ca1",
       "text_file": "data/household/gas-text/2025-07.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2025-08": {
       "agl_base_charge": 36.79,
@@ -12717,9 +15048,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/8994/august_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 65.42,
@@ -12892,7 +15223,199 @@
       ],
       "sha256": "0ff5e291af2c6894b3057849a9b64cfb9a2606c98c872f49afac71ebfe666b54",
       "text_file": "data/household/gas-text/2025-08.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
+    },
+    "2025-09": {
+      "agl_base_charge": 36.79,
+      "base_charge_month": "2025-08",
+      "highest": {
+        "bill": 73.15,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 55.61,
+        "marketer": "Green Mountain- Carbon Concious Plan (Variable)"
+      },
+      "marketers": 28,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/september-2026/",
+      "parser": 4,
+      "pdf": "https://psc.ga.gov/site/assets/files/9046/september_2025_variable_pricing.pdf",
+      "read": "2026-12-06T08:43:58+00:00",
+      "rows": [
+        {
+          "bill": 54.88,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 65.98,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 59.63,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 63.46,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 72.09,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 73.15,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 55.61,
+          "name": "Green Mountain- Carbon Concious Plan (Variable)",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 68.73,
+          "name": "SCANA Standard Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 63.58,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 67.57,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 68.68,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 61.48,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 51.81,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 41.98,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 73.5,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 51.96,
+          "name": "Green Mountain- Carbon Concious Plan (Introductory)",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 68.99,
+          "name": "SCANA Carbon-Neutral Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 47.93,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 48.19,
+          "name": "SCANA Introductory Carbon-Neutral Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 51.8,
+          "name": "Town Square Energy 1 Month Introductory",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 48.87,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 50.82,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 71.65,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 75.15,
+          "name": "Georgia Natural Gas: Volume Discount Plan - Tier 1",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 73.56,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 68.66,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 69.6,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 78.41,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "bd116548e51cad4aaf20c4699a4a5eb4fc46e70cfd5633e81313253e284176af",
+      "text_file": "data/household/gas-text/2025-09.txt",
+      "therms": null,
+      "therms_note": "The chart states 23 therms, but its bills divide out to about 13 therms."
     },
     "2025-10": {
       "agl_base_charge": 36.7,
@@ -12907,9 +15430,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9060/october_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 57.11,
@@ -13082,7 +15605,8 @@
       ],
       "sha256": "b26a78307b09eed2cef61929a4e61ade4871254681a9346f61397f791323bad7",
       "text_file": "data/household/gas-text/2025-10.txt",
-      "therms": 18
+      "therms": 18,
+      "therms_note": null
     },
     "2025-11": {
       "agl_base_charge": 42.76,
@@ -13097,9 +15621,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9105/november_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 86.48,
@@ -13272,7 +15796,8 @@
       ],
       "sha256": "69f86a781e72d545a565e8ca77ac46a5bd3b7237506dc3902663663d85d91206",
       "text_file": "data/household/gas-text/2025-11.txt",
-      "therms": 52
+      "therms": 52,
+      "therms_note": null
     },
     "2025-12": {
       "agl_base_charge": 52.2,
@@ -13287,9 +15812,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2025/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9159/december_2025_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 131.07,
@@ -13462,7 +15987,8 @@
       ],
       "sha256": "013b00c2169626e699e9d03e27bb37850ccb9a11fb849a12fc355d8fd0fa18d7",
       "text_file": "data/household/gas-text/2025-12.txt",
-      "therms": 93
+      "therms": 93,
+      "therms_note": null
     },
     "2026-01": {
       "agl_base_charge": 63.94,
@@ -13477,9 +16003,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/january-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9224/january_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 161.73,
@@ -13652,7 +16178,8 @@
       ],
       "sha256": "904dfaaf996ceb4935030b87a8f95e934691b15d81042ee8a33c8b98e6266027",
       "text_file": "data/household/gas-text/2026-01.txt",
-      "therms": 125
+      "therms": 125,
+      "therms_note": null
     },
     "2026-02": {
       "agl_base_charge": 65.59,
@@ -13667,9 +16194,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/february-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9356/february_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 167.6,
@@ -13842,7 +16369,8 @@
       ],
       "sha256": "2158e68bcbc48db003946a28a71014fa92ce0766e4f1425854a4a933474f6ba9",
       "text_file": "data/household/gas-text/2026-02.txt",
-      "therms": 116
+      "therms": 116,
+      "therms_note": null
     },
     "2026-03": {
       "agl_base_charge": 63.94,
@@ -13857,9 +16385,9 @@
       },
       "marketers": 27,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/march-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9387/march_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 87.58,
@@ -14026,7 +16554,8 @@
       ],
       "sha256": "cc43a6e1e8c85b0a3af8bb91313196ddce9cca009155ac3220b3dfafe75d3d33",
       "text_file": "data/household/gas-text/2026-03.txt",
-      "therms": 85
+      "therms": 85,
+      "therms_note": null
     },
     "2026-04": {
       "agl_base_charge": 46.14,
@@ -14041,9 +16570,9 @@
       },
       "marketers": 27,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/april-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9421/var_april_2026_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 90.33,
@@ -14210,7 +16739,8 @@
       ],
       "sha256": "900516dfd9f924381b221a241e562675372103636cc9ad921dedd490de1fedfe",
       "text_file": "data/household/gas-text/2026-04.txt",
-      "therms": 47
+      "therms": 47,
+      "therms_note": null
     },
     "2026-05": {
       "agl_base_charge": 41.33,
@@ -14225,9 +16755,9 @@
       },
       "marketers": 27,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/may-2027/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9459/may_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 70.89,
@@ -14394,7 +16924,8 @@
       ],
       "sha256": "0a602e571b18a21215ef81cad0b31ae521748363d4794308922e2a44b29649f6",
       "text_file": "data/household/gas-text/2026-05.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2026-06": {
       "agl_base_charge": 39.72,
@@ -14409,9 +16940,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/june-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9490/june_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 57.25,
@@ -14584,7 +17115,8 @@
       ],
       "sha256": "3baf49cf3cebc6b287c3b77ccf2c66c78cb92d0bf3f04ff87e121c78ad1e6807",
       "text_file": "data/household/gas-text/2026-06.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2026-07": {
       "agl_base_charge": 39.72,
@@ -14599,9 +17131,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/july-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9569/july_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 59.06,
@@ -14774,7 +17306,8 @@
       ],
       "sha256": "a115b25042a6b042478daa96419f550171ec8ba964c81ad05c0ba7ea30510fbd",
       "text_file": "data/household/gas-text/2026-07.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2026-08": {
       "agl_base_charge": 39.71,
@@ -14789,9 +17322,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/august-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9686/august_2026_variable_pricing-1.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 64.94,
@@ -14964,7 +17497,8 @@
       ],
       "sha256": "1258e6bb74b99a0d7d7068ffa55d98ad0b286ff02e84b39c3468bb51a144b821",
       "text_file": "data/household/gas-text/2026-08.txt",
-      "therms": 23
+      "therms": 23,
+      "therms_note": null
     },
     "2026-10": {
       "agl_base_charge": 39.71,
@@ -14979,9 +17513,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/october-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9761/october_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 61.11,
@@ -15154,7 +17688,8 @@
       ],
       "sha256": "e69231c510c3da91dbb0a22f3bbb9f6f4d1e8b738f89e701dc80f567beec385a",
       "text_file": "data/household/gas-text/2026-10.txt",
-      "therms": 18
+      "therms": 18,
+      "therms_note": null
     },
     "2026-11": {
       "agl_base_charge": 39.71,
@@ -15169,9 +17704,9 @@
       },
       "marketers": 28,
       "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2026/",
-      "parser": 3,
+      "parser": 4,
       "pdf": "https://psc.ga.gov/site/assets/files/9796/november_2026_variable_pricing.pdf",
-      "read": "2026-12-05T08:44:45+00:00",
+      "read": "2026-12-06T08:43:58+00:00",
       "rows": [
         {
           "bill": 83.94,
@@ -15344,23 +17879,11 @@
       ],
       "sha256": "1948327bcb74a52acc4c4e28a0338d48b4da55a112831fbe659794110045fca5",
       "text_file": "data/household/gas-text/2026-11.txt",
-      "therms": 52
+      "therms": 52,
+      "therms_note": null
     }
   },
   "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/",
-  "problems": [
-    "2025-09: table file: https://psc.ga.gov/site/assets/files/9046/september_2025_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/9046/september_2025_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/9046/september_2025_prepay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/9046/september_2025_senior_pricing.pdf (no marketer bills found)",
-    "2023-12: table file: https://psc.ga.gov/site/assets/files/7831/december_2023_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7831/december_2023_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7831/december_2023_prepay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7831/december_2023_senior_pricing.pdf (no marketer bills found)",
-    "2023-01: table file: https://psc.ga.gov/site/assets/files/7186/january_2023_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7186/january_2023_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7186/january_2023_prepay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7186/january_2023_sr_pricing.pdf (no marketer bills found)",
-    "2022-11: table file: https://psc.ga.gov/site/assets/files/7054/variable_november_2022_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7054/fixed_november_2022_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7054/prepay_november_2022_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/7054/senior_november_2022_pricing.pdf (no marketer bills found)",
-    "2021-11: table file: https://psc.ga.gov/site/assets/files/6360/november_2021_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6360/november_2021_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6360/november_2021_pre_pay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6360/november_2021_senior_pricing.pdf (no marketer bills found)",
-    "2021-09: table file: https://psc.ga.gov/site/assets/files/6263/september_2021_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6263/september_2021_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6263/september_2021_prepay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6263/september_2021_senior_pricing.pdf (no marketer bills found)",
-    "2021-06: table file: https://psc.ga.gov/site/assets/files/6050/june_2021_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6050/june_2021_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6050/june_2021_pre_pay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6050/june_2021_senior_pricing.pdf (no marketer bills found)",
-    "2021-05: table file: https://psc.ga.gov/site/assets/files/6008/may_2021_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6008/may_2021_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6008/may_2021_pre_pay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/6008/may_2021_senior_pricing.pdf (no marketer bills found)",
-    "2021-03: table file: https://psc.ga.gov/site/assets/files/5925/variable_march_2021_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5925/fixed_march_2021_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5925/prepay_march_2021_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5925/senior_march_2021_pricing.pdf (no marketer bills found)",
-    "2021-01: table file: https://psc.ga.gov/site/assets/files/5736/january_2021_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5736/january_2021_fixed_pricing-1.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5736/january_2021_senior_pricing.pdf (no marketer bills found)",
-    "2020-11: table file: https://psc.ga.gov/site/assets/files/5600/november_2020_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5600/november_2020_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5600/november_2020_prepay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/5600/november_2020_senior_pricing.pdf (no marketer bills found)",
-    "2019-03: table file: https://psc.ga.gov/site/assets/files/4325/march_2019_variable_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/4325/march_2019_fixed_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/4325/march_2019_pre-pay_pricing.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/1195/21758_agl_seniorenergyassistance_application_psc-apr2023.pdf (no marketer bills found); https://psc.ga.gov/site/assets/files/4325/march_2019_senior_pricing.pdf (no marketer bills found)"
-  ],
-  "read": "2026-12-05T08:44:45+00:00"
+  "problems": [],
+  "read": "2026-12-06T08:43:58+00:00"
 }
