@@ -500,7 +500,7 @@ def gas_table_files(links, murl: str, ym: str, site_files: set) -> list[str]:
     return sorted(out, key=rank)
 
 
-GAS_PARSER = 4  # Dec 6, 2026: charts whose stated therms disagree with their own prices; bump to re-read every month
+GAS_PARSER = 5  # Dec 7, 2026: rows marked closed to new customers. Earlier: 4, Dec 6, 2026: charts whose stated therms disagree with their own prices; bump to re-read every month
 
 _MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august",
                                        "september", "october", "november", "december"], 1)}
@@ -525,6 +525,8 @@ def parse_gas_pdf_text(text: str) -> dict:
     # figure makes the most rows check out.
     cands = [int(x) for x in re.findall(r"x\s*(\d{1,3})\s*therms", t, re.I)]
     cands += [int(x) for x in re.findall(r"(\d{1,3})\s*therms", t, re.I) if int(x) not in cands]
+
+    closed = re.compile(r"existing customers? only|no new customers|not available for new|no longer offered", re.I)
 
     def rows_for(therms, implied=None):
         out, section, owner = [], "standard", ""
@@ -556,7 +558,8 @@ def parse_gas_pdf_text(text: str) -> dict:
                 continue
             plan = f"{owner}: {name}" if section == "existing" and owner else name
             out.append({"name": plan, "bill": total, "section": section,
-                        "regulated_provider": name.lower().startswith("regulated provider")})
+                        "regulated_provider": name.lower().startswith("regulated provider"),
+                        "closed": section == "existing" or bool(closed.search(line))})
         return out
 
     therms, rows = None, []
@@ -734,7 +737,14 @@ STYLE = (
     '.hh .key .k-win{background:var(--paper);border:1.5px solid var(--ink);border-radius:50%}'
     '.hh .key .k-ord{background:var(--ink);transform:rotate(45deg) scale(.85)}.hh .key .k-bar{background:var(--amber)}'
     '.hh .kind{font:500 11px/1 "IBM Plex Mono",monospace;padding:4px 6px;border:1px solid var(--ink);white-space:nowrap}'
-    '.hh .kind.ord{background:var(--ink);color:var(--paper)}.hh .tbl{overflow-x:auto}</style>')
+    '.hh .kind.ord{background:var(--ink);color:var(--paper)}.hh .kind.promo{background:var(--amber);color:var(--ink)}'
+    '.hh-chart .g-rng{stroke:var(--muted);stroke-width:3;opacity:.55}.hh-chart .g-std{stroke:var(--ink);stroke-width:1.5;fill:none}'
+    '.hh-chart .p-promo{fill:var(--amber);stroke:var(--ink);stroke-width:1}.hh-chart .p-plan{fill:var(--paper);stroke:var(--ink);stroke-width:1.2}'
+    '.hh-chart .col{fill:transparent}.hh-chart .col.hv:hover,.hh-chart .col.on{fill:var(--line);stroke:none;opacity:.6}'
+    '.hh .key .k-rng{width:4px;height:14px;background:var(--muted);opacity:.55;vertical-align:-3px}'
+    '.hh .key .k-std{height:0;border-top:1.5px solid var(--ink);width:16px;vertical-align:3px}'
+    '.hh .key .k-promo{background:var(--amber);border:1px solid var(--ink);border-radius:50%}'
+    '.hh .key .k-plan{background:var(--paper);border:1.2px solid var(--ink);border-radius:50%}.hh .tbl{overflow-x:auto}</style>')
 TO_CONFIRM = '<span class="tc">[to confirm]</span>'
 
 # One small script for both pages: show the pointed-at, focused or tapped
@@ -1095,12 +1105,80 @@ def _therms_mismatch_note(rows) -> str:
             'what its own bills divide out to, so the usage is marked ' + TO_CONFIRM + '. The bills are shown as the chart gives them.</p>')
 
 
+GAS_FROM = "2020-01"  # Paul, Nov 30: history from 2020
+GAS_KIND = "Marketers Pricing Index: typical bill"
+
+
+def gas_open_plans(v: dict) -> dict | None:
+    """Paul, Dec 7, 2026: the range covers every plan open to new customers, and
+    the chart's introductory and reward plans ("Other Plans") are marked as promos.
+    Left out: the Regulated Provider and plans the chart marks closed."""
+    rows = [r for r in v.get("rows") or [] if r["section"] in ("standard", "other")
+            and not r.get("regulated_provider") and not r.get("closed")]
+    if not rows:
+        return None
+    std = [r for r in rows if r["section"] == "standard"]
+    return {"low": min(rows, key=lambda r: r["bill"]), "high": max(rows, key=lambda r: r["bill"]),
+            "std_low": min(std, key=lambda r: r["bill"]) if std else None, "count": len(rows)}
+
+
+def _gas_bill(r: dict | None) -> str:
+    if not r:
+        return ""
+    return f'${r["bill"]:.2f}' + (' <span class="kind promo">Promo</span>' if r["section"] == "other" else "")
+
+
+def _plan_line(label: str, r: dict | None) -> str:
+    if not r:
+        return ""
+    return f'{label}: {r["name"]}, ${r["bill"]:.2f}' + (" (promo)" if r["section"] == "other" else "")
+
+
+def gas_chart(rows: list) -> str:
+    pts = [(m, v, gas_open_plans(v)) for m, v in sorted(rows)]
+    pts = [p for p in pts if p[2]]
+    if len(pts) < 2:
+        return ""
+    W, H, L, R, T, B = 820, 320, 52, 8, 12, 36
+    top = 50 * int(max(o["high"]["bill"] for _, _, o in pts) // 50 + 1)
+    cw = (W - L - R) / len(pts)
+    def y(v): return T + (H - B - T) * (1 - v / top)
+    g, std, cols = [], [], []
+    for v in range(0, top + 1, 50):
+        g.append(f'<line class="grid" x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>'
+                 f'<text class="ax" x="{L - 8}" y="{y(v) + 4:.1f}" text-anchor="end">${v}</text>')
+    for i, (m, v, o) in enumerate(pts):
+        cx = L + (i + .5) * cw
+        if m.endswith("-01") or i == 0:
+            g.append(f'<text class="ax" x="{L + i * cw:.1f}" y="{H - B + 18}">{m[:4]}</text>')
+        g.append(f'<line class="g-rng" x1="{cx:.1f}" x2="{cx:.1f}" y1="{y(o["low"]["bill"]):.1f}" y2="{y(o["high"]["bill"]):.1f}"/>')
+        for end in ("low", "high"):
+            r = o[end]
+            g.append(f'<circle class="{"p-promo" if r["section"] == "other" else "p-plan"}" cx="{cx:.1f}" '
+                     f'cy="{y(r["bill"]):.1f}" r="{min(3.5, cw * .42):.1f}"/>')
+        if o["std_low"]:
+            std.append(f'{cx:.1f},{y(o["std_low"]["bill"]):.1f}')
+        lines = [_plan_line("Lowest", o["low"]), _plan_line("Highest", o["high"]),
+                 _plan_line("Lowest standard plan", o["std_low"]),
+                 f'Typical use: {v["therms"]} therms' if v.get("therms") else "Typical use: to confirm",
+                 f'{o["count"]} plans open to new customers']
+        a = _attrs(_mon(m), f'${o["low"]["bill"]:.2f} to ${o["high"]["bill"]:.2f}', GAS_KIND, False, lines,
+                   v.get("page"), f"The Commission's pricing index, {_mon(m)}")
+        cols.append(f'<rect class="hv col" x="{L + i * cw:.1f}" y="{T}" width="{cw:.1f}" height="{H - B - T}" '
+                    f'tabindex="0" role="button" aria-label="{_mon(m)}: ${o["low"]["bill"]:.2f} to ${o["high"]["bill"]:.2f}" {a}/>')
+    g.append('<polyline class="g-std" points="' + " ".join(std) + '"/>')
+    return _chart((f'viewBox="0 0 {W} {H}"', "".join(cols) + "".join(g)),
+                  f"Typical gas bill in the Atlanta Gas Light area each month, {_mon(pts[0][0])} to {_mon(pts[-1][0])}: "
+                  "the range across plans open to new customers, with promo plans marked and the lowest standard plan "
+                  "drawn as a line. Choose a month for its plans and source.")
+
+
 def section_gas(site, data: dict) -> str:
     months = data.get("months") or {}
     head = ('<h2 id="gas">Natural gas bills in the Atlanta Gas Light area</h2>'
             '<p>Each month the Commission\'s Marketers Pricing Index lists what a typical customer in the Atlanta Gas Light '
             'area would pay each gas marketer, and the Atlanta Gas Light base charge.</p>')
-    rows = [(m, v) for m, v in sorted(months.items(), reverse=True) if v.get("marketers")]
+    rows = [(m, v) for m, v in sorted(months.items(), reverse=True) if v.get("marketers") and m >= GAS_FROM]
     if not gas_rows_checked():
         # Dec 2, 2026: the first full read took the senior pricing sheets and the
         # parser misread them (base charge in the hundreds, "bills" under $5).
@@ -1108,20 +1186,34 @@ def section_gas(site, data: dict) -> str:
         rows = []
     if not rows:
         return head + f'<p>The pricing index has not been read into the record yet. {TO_CONFIRM}</p>'
-    trs = "".join(
-        f'<tr><td><a href="{e(v["page"])}">{_mon(m)}</a></td>'
-        f'<td class="num">{_base_cell(m, v)}</td>'
-        f'<td class="num">{"$%.2f" % v["lowest"]["bill"] if v.get("lowest") else ""}</td>'
-        f'<td class="num">{"$%.2f" % v["highest"]["bill"] if v.get("highest") else ""}</td>'
-        f'<td class="num">{v["therms"] if v.get("therms") else TO_CONFIRM}</td>'
-        f'<td class="num">{v["marketers"]}</td></tr>' for m, v in rows)
-    return head + ('<div class="tbl"><table><thead><tr><th>Month</th><th class="num">AGL base charge</th><th class="num">Lowest typical bill, standard plans</th>'
-                   f'<th class="num">Highest typical bill, standard plans</th><th class="num">Typical use, therms</th><th class="num">Plans listed</th></tr></thead><tbody>{trs}</tbody></table></div>'
-                   + '<p>Lowest and highest are taken from the chart\'s "Standard Plans" section, leaving out the Regulated Provider. '
-                   'Introductory, reward and closed plans are counted under plans listed but not in the lowest and highest.</p>'
-                   + _therms_mismatch_note(rows)
-                   + '<p>The typical use changes with the season, so the months are not alike: compare a month with the same month a year earlier.</p>'
-                   + site.copied_note(f"Copied from the Commission's Marketers Pricing Index ({GAS_INDEX_URL}).", data.get("read")))
+    def cells(v):
+        o = gas_open_plans(v)
+        if o:
+            return _gas_bill(o["low"]), _gas_bill(o["high"]), _gas_bill(o["std_low"]), o["count"]
+        lo, hi = v.get("lowest"), v.get("highest")
+        return ("$%.2f" % lo["bill"] if lo else ""), ("$%.2f" % hi["bill"] if hi else ""), "", v["marketers"]
+    trs = ""
+    for m, v in rows:
+        lo, hi, sl, n = cells(v)
+        trs += (f'<tr><td><a href="{e(v["page"])}">{_mon(m)}</a></td>'
+                f'<td class="num">{_base_cell(m, v)}</td><td class="num">{lo}</td><td class="num">{hi}</td>'
+                f'<td class="num">{sl}</td><td class="num">{v["therms"] if v.get("therms") else TO_CONFIRM}</td>'
+                f'<td class="num">{n}</td></tr>')
+    key = ('<p class="key"><span><i class="k-rng"></i>Range, plans open to new customers</span>'
+           '<span><i class="k-promo"></i>Promo plan (introductory or reward)</span><span><i class="k-plan"></i>Standard plan</span>'
+           '<span><i class="k-std"></i>Lowest standard plan</span></p>')
+    return head + key + gas_chart(rows) + (
+        '<div class="tbl"><table><thead><tr><th>Month</th><th class="num">AGL base charge</th><th class="num">Lowest typical bill</th>'
+        '<th class="num">Highest typical bill</th><th class="num">Lowest standard plan</th><th class="num">Typical use, therms</th>'
+        f'<th class="num">Plans open to new customers</th></tr></thead><tbody>{trs}</tbody></table></div>'
+        + '<p>Lowest and highest cover every plan the chart lists for new customers, in its Standard Plans and Other Plans '
+        'sections. They leave out the Regulated Provider, which serves low-income customers qualified by the state and '
+        'customers who cannot get service from a marketer, and plans the chart marks as closed to new customers. '
+        '<b>Promo</b> marks a plan from the chart\'s Other Plans section, its introductory and reward plans; the chart\'s '
+        'notes give each plan\'s terms. The lowest standard plan is shown beside them.</p>'
+        + _therms_mismatch_note(rows)
+        + '<p>The typical use changes with the season, so the months are not alike: compare a month with the same month a year earlier.</p>'
+        + site.copied_note(f"Copied from the Commission's Marketers Pricing Index ({GAS_INDEX_URL}).", data.get("read")))
 
 
 SHOW = (("disconnections", "Disconnections for nonpayment"),

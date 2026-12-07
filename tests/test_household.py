@@ -313,6 +313,25 @@ class GasRowsHeldTest(unittest.TestCase):
         with mock.patch.object(h, "gas_rows_checked", return_value=True):
             self.assertIn("580.53", h.section_gas(site, data))
 
+    def test_open_range_marks_promos_and_skips_closed_plans(self):
+        from unittest import mock
+        from harvester import site
+        rows = [{"name": "Regulated Provider Group 1", "bill": 50.0, "section": "standard", "regulated_provider": True, "closed": False},
+                {"name": "Plain Standard", "bill": 101.0, "section": "standard", "regulated_provider": False, "closed": False},
+                {"name": "Old Standard", "bill": 90.0, "section": "standard", "regulated_provider": False, "closed": True},
+                {"name": "Big Standard", "bill": 175.83, "section": "standard", "regulated_provider": False, "closed": False},
+                {"name": "Intro Deal", "bill": 64.32, "section": "other", "regulated_provider": False, "closed": False},
+                {"name": "Closed Co: Old Plan", "bill": 40.0, "section": "existing", "regulated_provider": False, "closed": True}]
+        v = {"page": "https://psc.ga.gov/x/", "agl_base_charge": 39.71, "marketers": 6, "therms": 52, "rows": rows}
+        o = h.gas_open_plans(v)
+        self.assertEqual((o["low"]["name"], o["high"]["name"], o["std_low"]["name"], o["count"]),
+                         ("Intro Deal", "Big Standard", "Plain Standard", 3))
+        with mock.patch.object(h, "gas_rows_checked", return_value=True):
+            page = h.section_gas(site, {"months": {"2026-11": v, "2026-10": dict(v), "2019-12": dict(v)}})
+        self.assertIn('$64.32 <span class="kind promo">Promo</span>', page)
+        self.assertIn('class="hv col"', page)
+        self.assertNotIn("Dec 2019", page)
+
     def test_senior_sheet_goes_last(self):
         murl = "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/november-2026/"
         links = [("/site/assets/files/9796/november_2026_senior_pricing.pdf", "Senior"),
