@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110739,
+      "bytes": 224004,
+      "fetched": "2026-12-07T17:56:01+00:00",
+      "name": "Customer Deposits Order 44280.docx",
+      "sha256": "8fc1045865b6fdce4f0ad2e07d04a5d8021fb5d455f9c28ae5d8efcc1de599bc",
+      "text": "docx",
+      "text_file": "data/text/229/229669/110739.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229669/110739"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER ADDRESSING CUSTOMER SECURITY DEPOSITS",
+  "dockets": [
+    44280
+  ],
+  "document_id": 229669,
+  "filed_date": "2026-12-07",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-07",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229669"
+}

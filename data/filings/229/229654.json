@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110724,
+      "bytes": 127719,
+      "fetched": "2026-12-07T17:55:30+00:00",
+      "name": "agl_price_filing_12_07_26_-_1_10_27.zip",
+      "sha256": "d01332818e4ba93c66e45ee10c40e8b74b211154a15174546b467489d6d41228",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229654/110724.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229654/110724"
+    }
+  ],
+  "company": "Constellation NewEnergy-Gas Division, LLC",
+  "description": "December Pricing",
+  "dockets": [
+    25425
+  ],
+  "document_id": 229654,
+  "filed_date": "2026-12-04",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-04",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229654"
+}

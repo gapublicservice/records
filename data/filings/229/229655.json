@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110725,
+      "bytes": 159570,
+      "fetched": "2026-12-07T17:55:33+00:00",
+      "name": "monthly_pricing_form_-_december_2026.zip",
+      "sha256": "e1ecec76595dbee7b7e473608269b016f7ee6ada8b44a90ee876da12c46980c5",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229655/110725.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229655/110725"
+    }
+  ],
+  "company": "Walton EMC Natural Gas",
+  "description": "Monthly Pricing From - December 2026",
+  "dockets": [
+    15727
+  ],
+  "document_id": 229655,
+  "filed_date": "2026-12-04",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-04",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229655"
+}

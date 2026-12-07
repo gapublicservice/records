@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110720,
+      "bytes": 207893,
+      "fetched": "2026-12-07T17:55:22+00:00",
+      "name": "dn_55356_december_2026_price_offer.pdf",
+      "sha256": "faf58732f55796e14ae1d84fa1b105ef0e0631fd7cdba3c71fa66f2726c3638e",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229650/110720.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229650/110720"
+    }
+  ],
+  "company": "SCANA Energy Marketing, LLC Regulated Division",
+  "description": "SCANA Energy Regulated Division December 2026 Price Offer",
+  "dockets": [
+    55356
+  ],
+  "document_id": 229650,
+  "filed_date": "2026-12-07",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-07",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229650"
+}

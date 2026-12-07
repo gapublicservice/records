@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110710,
+      "bytes": 89295,
+      "fetched": "2026-12-07T17:54:55+00:00",
+      "name": "rp_cost_adjustment_factor_calc_2026_october_pd.zip",
+      "sha256": "7c9bac20f8fa71a2c125a56bee9b2944dd07233222fd7911840403468a939136",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed); 2 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229639/110710.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229639/110710"
+    }
+  ],
+  "company": "SCANA Energy Marketing, LLC Regulated Division",
+  "description": "Regulated Division’s SCANA Energy Marketing, LLC October 2026 Commodity COG True-Up Costs Report as Required by Paragraph 3.113 of the Consent Order",
+  "dockets": [
+    55356
+  ],
+  "document_id": 229639,
+  "filed_date": "2026-12-07",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-07",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229639"
+}

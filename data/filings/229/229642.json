@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110713,
+      "bytes": 265930,
+      "fetched": "2026-12-07T17:55:01+00:00",
+      "name": "STF-ASR-17.DR-44280.PD.docx",
+      "sha256": "5e21489d87e3485fd8b087e7790fa9586582f6e31c5ac282b13423bb314ac9ae",
+      "text": "docx",
+      "text_file": "data/text/229/229642/110713.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229642/110713"
+    }
+  ],
+  "company": "Staff",
+  "description": "Data Request from Commission Staff (STF-ASR-17)",
+  "dockets": [
+    44280
+  ],
+  "document_id": 229642,
+  "filed_date": "2026-12-07",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-07",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229642"
+}

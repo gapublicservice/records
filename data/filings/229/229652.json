@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110722,
+      "bytes": 260022,
+      "fetched": "2026-12-07T17:55:26+00:00",
+      "name": "december_2026_psc_documents.zip",
+      "sha256": "16405c0fc8542a0d81f7b56329c782dcb7da095c23a853eed2ef6935fb4737a8",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229652/110722.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229652/110722"
+    }
+  ],
+  "company": "SouthStar Energy Services, LLC d/b/a Georgia Natural Gas",
+  "description": "GNG's December 2026 Pricing Documents",
+  "dockets": [
+    9574
+  ],
+  "document_id": 229652,
+  "filed_date": "2026-12-07",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-07",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229652"
+}

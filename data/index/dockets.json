@@ -1386,11 +1386,13 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 408,
+    "filings": 410,
     "first_filed": "2022-12-02",
-    "last_filed": "2026-12-01",
+    "last_filed": "2026-12-07",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "10-1-761": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -1799,9 +1801,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 652,
+    "filings": 653,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-12-03",
+    "last_filed": "2026-12-07",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -2068,9 +2070,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 91,
+    "filings": 92,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-11-10",
+    "last_filed": "2026-12-04",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -2111,9 +2113,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 91,
+    "filings": 92,
     "first_filed": "2022-10-05",
-    "last_filed": "2026-11-10",
+    "last_filed": "2026-12-04",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -3381,9 +3383,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 114,
+    "filings": 115,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-11-10",
+    "last_filed": "2026-12-07",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -4405,11 +4407,15 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 108,
+    "filings": 109,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-11-13",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-04",
+    "laws": {
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "515-7-3-.04": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
@@ -9965,9 +9971,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 87,
+    "filings": 88,
     "first_filed": "2022-10-03",
-    "last_filed": "2026-11-10",
+    "last_filed": "2026-12-03",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -11295,9 +11301,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 89,
+    "filings": 90,
     "first_filed": "2022-09-28",
-    "last_filed": "2026-11-12",
+    "last_filed": "2026-11-25",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -12370,9 +12376,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 277,
+    "filings": 278,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-02",
+    "last_filed": "2026-12-07",
     "laws": {
       "Commission powers": 1
     },
@@ -12957,9 +12963,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 89,
+    "filings": 90,
     "first_filed": "2022-10-05",
-    "last_filed": "2026-12-01",
+    "last_filed": "2026-12-04",
     "laws": {},
     "laws_cited": {
       "10-1-761": 1
@@ -16603,7 +16609,7 @@
       "Burke": 3,
       "Chatham": 2,
       "Cherokee": 5,
-      "Clarke": 121,
+      "Clarke": 122,
       "Cobb": 3,
       "Columbia": 3,
       "DeKalb": 51,
@@ -16622,9 +16628,9 @@
       "Staff"
     ],
     "disagreement_filings": 5,
-    "filings": 459,
+    "filings": 461,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-04",
+    "last_filed": "2026-12-07",
     "laws": {
       "Cogeneration and Distributed Generation Act": 6,
       "Commission powers": 9,
@@ -16664,7 +16670,7 @@
       "Georgia Mountains": 2,
       "Heart of Georgia Altamaha": 1,
       "Middle Georgia": 2,
-      "Northeast Georgia": 122,
+      "Northeast Georgia": 123,
       "Northwest Georgia": 4,
       "River Valley": 16,
       "Southern Georgia": 7,
@@ -28180,12 +28186,15 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 170,
+    "filings": 172,
     "first_filed": "2023-10-17",
-    "last_filed": "2026-12-04",
-    "laws": {},
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Gas rules": 1
+    },
     "laws_cited": {
-      "46-4-166": 2
+      "46-4-166": 2,
+      "515-7-3-.04": 1
     },
     "proceedings": {},
     "regions": {},
@@ -42387,11 +42396,15 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 1,
+    "filings": 2,
     "first_filed": "2026-07-30",
-    "last_filed": "2026-07-30",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -48711,16 +48724,16 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 21,
+    "filings": 22,
     "first_filed": "2026-04-21",
-    "last_filed": "2026-12-04",
+    "last_filed": "2026-12-07",
     "laws": {
-      "Commission powers": 2,
+      "Commission powers": 3,
       "Gas rules": 2
     },
     "laws_cited": {
-      "46-2-20": 2,
-      "46-2-26.5": 2,
+      "46-2-20": 3,
+      "46-2-26.5": 3,
       "515-7-2-.06": 1,
       "515-7-2-.08": 1
     },
@@ -48992,6 +49005,26 @@
     "last_filed": "2026-07-30",
     "laws": {},
     "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57105": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -50553,6 +50586,86 @@
     "regions_in_text": {},
     "units": []
   },
+  "57289": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57291": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57292": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57297": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
   "57298": {
     "committees": [],
     "contested": false,
@@ -50821,6 +50934,26 @@
       "Telecommunications"
     ]
   },
+  "57333": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
   "57338": {
     "committees": [],
     "contested": false,
@@ -50832,6 +50965,106 @@
     "last_filed": "2026-11-16",
     "laws": {},
     "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57340": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57342": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57344": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57346": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57359": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -51008,6 +51241,26 @@
     "units": [
       "Telecommunications"
     ]
+  },
+  "57388": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-07",
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
   },
   "57398": {
     "committees": [
@@ -52386,11 +52639,15 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 1,
+    "filings": 2,
     "first_filed": "2026-08-28",
-    "last_filed": "2026-08-28",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -52952,11 +53209,15 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 1,
+    "filings": 2,
     "first_filed": "2026-09-11",
-    "last_filed": "2026-09-11",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-07",
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -54093,11 +54354,15 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 94,
+    "filings": 95,
     "first_filed": "2022-10-05",
-    "last_filed": "2026-11-10",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-04",
+    "laws": {
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "515-7-3-.04": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
@@ -54153,9 +54418,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 110,
+    "filings": 111,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-11-13",
+    "last_filed": "2026-12-07",
     "laws": {},
     "laws_cited": {},
     "proceedings": {

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110736,
+      "bytes": 261570,
+      "fetched": "2026-12-07T17:55:55+00:00",
+      "name": "docket 57346.rtf",
+      "sha256": "239f9e778262910a0b1d0ffa4690d79ccbc2a58ecfbdee96cd7ec5b70d0a1d72",
+      "text": "rtf (unrtf)",
+      "text_file": "data/text/229/229666/110736.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229666/110736"
+    }
+  ],
+  "company": "GPSC",
+  "description": "FINAL ORDER - Case Closed",
+  "dockets": [
+    57346
+  ],
+  "document_id": 229666,
+  "filed_date": "2026-12-07",
+  "harvested": "2026-12-07",
+  "received_date": "2026-12-07",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229666"
+}
