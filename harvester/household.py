@@ -740,7 +740,7 @@ STYLE = (
     '.hh .kind.ord{background:var(--ink);color:var(--paper)}.hh .kind.promo{background:var(--amber);color:var(--ink)}'
     '.hh-chart .g-rng{stroke:var(--muted);stroke-width:3;opacity:.55}.hh-chart .g-std{stroke:var(--ink);stroke-width:1.5;fill:none}'
     '.hh-chart .p-promo{fill:var(--amber);stroke:var(--ink);stroke-width:1}.hh-chart .p-plan{fill:var(--paper);stroke:var(--ink);stroke-width:1.2}'
-    '.hh-chart .col{fill:transparent}.hh-chart .col.hv:hover,.hh-chart .col.on{fill:var(--line);stroke:none;opacity:.6}'
+    '.hh-chart .g-rng,.hh-chart .g-std,.hh-chart .p-promo,.hh-chart .p-plan{pointer-events:none}.hh-chart .col{fill:transparent}.hh-chart .col.hv:hover,.hh-chart .col.on{fill:var(--line);stroke:none;opacity:.6}'
     '.hh .key .k-rng{width:4px;height:14px;background:var(--muted);opacity:.55;vertical-align:-3px}'
     '.hh .key .k-std{height:0;border-top:1.5px solid var(--ink);width:16px;vertical-align:3px}'
     '.hh .key .k-promo{background:var(--amber);border:1px solid var(--ink);border-radius:50%}'
