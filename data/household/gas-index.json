@@ -20501,9 +20501,228 @@
       "text_file": "data/household/gas-text/2026-11.txt",
       "therms": 52,
       "therms_note": null
+    },
+    "2026-12": {
+      "agl_base_charge": 57.47,
+      "base_charge_month": "2026-12",
+      "highest": {
+        "bill": 290.36,
+        "marketer": "Georgia Natural Gas-Variable Select"
+      },
+      "lowest": {
+        "bill": 152.61,
+        "marketer": "Constellation"
+      },
+      "marketers": 28,
+      "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/december-2026/",
+      "parser": 5,
+      "pdf": "https://psc.ga.gov/site/assets/files/9809/december_2026_variable_pricing-1.pdf",
+      "read": "2026-12-08T08:56:57+00:00",
+      "rows": [
+        {
+          "bill": 127.53,
+          "closed": false,
+          "name": "Regulated Provider Group 1",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 175.65,
+          "closed": false,
+          "name": "Regulated Provider Group 2",
+          "regulated_provider": true,
+          "section": "standard"
+        },
+        {
+          "bill": 152.61,
+          "closed": false,
+          "name": "Constellation",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 248.54,
+          "closed": false,
+          "name": "Fuel Georgia",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 276.67,
+          "closed": false,
+          "name": "Gas South",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 290.36,
+          "closed": false,
+          "name": "Georgia Natural Gas-Variable Select",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 258.63,
+          "closed": false,
+          "name": "SCANA Standard Variable",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 213.29,
+          "closed": false,
+          "name": "Stream Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 156.15,
+          "closed": false,
+          "name": "Town Square Energy 1 Month Standard",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 259.65,
+          "closed": false,
+          "name": "True Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 267.93,
+          "closed": false,
+          "name": "Walton EMC Natural Gas",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 211.19,
+          "closed": true,
+          "name": "Xoom Energy",
+          "regulated_provider": false,
+          "section": "standard"
+        },
+        {
+          "bill": 112.99,
+          "closed": false,
+          "name": "Gas South Introductory Variable Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 89.93,
+          "closed": false,
+          "name": "Georgia Natural Gas-Market Intro",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 286.71,
+          "closed": false,
+          "name": "Georgia Natural Gas-Market Advantage Plan",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 260.49,
+          "closed": false,
+          "name": "SCANA Carbon-Neutral Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 99.6,
+          "closed": false,
+          "name": "SCANA Introductory Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 101.46,
+          "closed": false,
+          "name": "SCANA Introductory Carbon-Neutral Variable",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 150.84,
+          "closed": false,
+          "name": "Town Square Energy 1 Month Introductory",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 130.19,
+          "closed": false,
+          "name": "Xoom Energy Introductory Rate",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 131.12,
+          "closed": false,
+          "name": "Xoom Introductory Rate - Airline Rewards",
+          "regulated_provider": false,
+          "section": "other"
+        },
+        {
+          "bill": 292.58,
+          "closed": true,
+          "name": "Georgia Natural Gas: Variable Market Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 292.36,
+          "closed": true,
+          "name": "Georgia Natural Gas: Volume Discount Plan - Tier 1",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 283.06,
+          "closed": true,
+          "name": "Georgia Natural Gas: Volume Discount Plan - Tier 2",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 276.58,
+          "closed": true,
+          "name": "Georgia Natural Gas: Variable Combo Plan",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 259.36,
+          "closed": true,
+          "name": "SCANA Energy: Standard Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 258.7,
+          "closed": true,
+          "name": "SCANA Energy: Choice Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        },
+        {
+          "bill": 261.11,
+          "closed": true,
+          "name": "SCANA Energy: Two-part Variable",
+          "regulated_provider": false,
+          "section": "existing"
+        }
+      ],
+      "sha256": "21cb169f8ba020269742412aaa4ba8836e29394b3e1b4e56cee73463344ae17e",
+      "text_file": "data/household/gas-text/2026-12.txt",
+      "therms": 93,
+      "therms_note": null
     }
   },
   "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/",
   "problems": [],
-  "read": "2026-12-07T09:22:46+00:00"
+  "read": "2026-12-08T08:56:57+00:00"
 }
