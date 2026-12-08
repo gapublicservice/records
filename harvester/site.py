@@ -544,10 +544,10 @@ def text_note(by_docket) -> str:
         title = _short(docket_title(by_docket.get(str(d), []), str(d)), 140)
         items.append(f'<li><a class="mono" href="docket/{d}/">{d}</a> {html.escape(title)}</li>')
     return ('<div class="note" id="textnote" hidden><p><b>Searching inside filings</b> covers the text of '
-            '<span id="textcount">the</span> filings Records has read in full, most of them on the 12 dockets listed below. '
-            'On every other docket, search matches only the title, filer and docket number. Put words in quotes to find an exact phrase.</p>'
+            '<span id="textcount">the</span> filings Records has read, most of them on the 12 dockets listed below. '
+            'On other dockets, most filings are matched only by title, filer and docket number. Put words in quotes to find an exact phrase.</p>'
             '<p>The text was read from each file by machine, and scanned pages can carry errors, '
-            'so check the filing itself before quoting it. Files marked as trade secret are never read.</p>'
+            'so check the filing itself before quoting it. Text from files marked as trade secret is never stored or searched.</p>'
             f'<details><summary>The 12 dockets</summary><ul>{"".join(items)}</ul></details></div>')
 
 

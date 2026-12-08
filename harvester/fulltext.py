@@ -30,7 +30,7 @@ from .run import DATA, ROOT, PRIORITY_DOCKETS
 OUT = ROOT / "_site" / "pagefind"
 CACHE = ROOT / ".pagefind-cache"
 STAMP = "built-from.txt"
-MAX_CHARS = 2_000_000  # per filing; the longest stored filing is well under this
+MAX_CHARS = 8_000_000  # per filing; the longest stored filing (224393) is about 6.8 million characters
 
 
 def _skip(att: dict) -> bool:
