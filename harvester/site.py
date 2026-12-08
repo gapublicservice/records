@@ -16,6 +16,7 @@ import html
 import json
 import re
 import shutil
+import urllib.parse
 from pathlib import Path
 
 from . import corrections, explainers, hearings, ics, infrastructure, legal, meetings, official, positions, regionmap, wire
@@ -176,7 +177,18 @@ def ps_bar(up: str = "", on: str = "") -> str:
         if not url.startswith("https://") or not label or it.get("child") or label.startswith("-"):
             continue  # dropdown entries stay on Ghost; the bar shows the top level
         host = url.split("/")[2].lower()
-        if host in RECORDS_HOSTS:
+        rpath = urllib.parse.urlsplit(url).path.strip("/") if host in RECORDS_HOSTS else ""
+        if host in RECORDS_HOSTS and rpath not in ("", "index.html"):
+            # A Ghost item that points at a Records page (Dockets -> the dockets
+            # page, Dec 8, 2026) keeps its own page rather than becoming the
+            # Records home link.
+            stem = rpath[:-5] if rpath.endswith(".html") else rpath
+            if stem in SECTIONS:
+                href, k = ("legislature/index.html" if stem == "legislature" else stem + ".html"), TAB_SUN.get(stem, stem)
+            else:
+                href, k = rpath + ("/index.html" if urllib.parse.urlsplit(url).path.endswith("/") else ""), "records"
+            items.append(f'<a target="_self" class="k-{k}" href="{up}{e(href)}">{e(label)}</a>')
+        elif host in RECORDS_HOSTS:
             has_records = True
             items.append(f'<a target="_self" class="here k-records" aria-current="true" href="{up}index.html">{e(label)}</a>')
         else:

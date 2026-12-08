@@ -32,7 +32,7 @@ def test_bar_marks_records_and_keeps_links_in_tab(monkeypatch):
                     {"label": "About", "url": "https://www.gapublicservice.org/about/"}]})
     out = site.page("T", "<p>x</p>", on="search", depth=1)
     bar = out[out.index('<div class="ps-top">'):out.index("</nav></div></div>")]
-    assert 'class="here" aria-current="true" href="../index.html">Records &lt;b&gt;</a>' in bar
+    assert 'class="here k-records" aria-current="true" href="../index.html">Records &lt;b&gt;</a>' in bar
     assert 'href="https://www.gapublicservice.org/about/">About' in bar
     assert 'target="_blank"' not in bar
     assert "Visit the site" not in out
@@ -43,7 +43,7 @@ def test_bar_adds_records_when_ghost_menu_lacks_it(monkeypatch):
     monkeypatch.setattr(site, "ghost_nav", lambda: {
         "primary": [{"label": "Home", "url": "https://www.gapublicservice.org/"}]})
     out = site.ps_bar("", "search")
-    assert out.count('class="here"') == 1 and ">Records</a>" in out
+    assert out.count('class="here k-records"') == 1 and ">Records</a>" in out
 
 
 def test_dropdown_entries_are_marked_and_left_off_the_bar(monkeypatch):
@@ -59,3 +59,18 @@ def test_title_full_stop_is_the_amber_dot(monkeypatch):
     monkeypatch.setattr(site, "ghost_nav", lambda: {"title": "Public Service.", "primary": []})
     out = site.ps_bar("", "")
     assert "<span>Public Service</span><span class=\"dot\">" in out and "Service.<" not in out
+
+
+def test_ghost_item_pointing_at_a_records_page_keeps_that_page(monkeypatch):
+    # Dec 8, 2026: Ghost's Dockets item links to the Records dockets page.
+    for url in ("https://records.gapublicservice.org/dockets.html",
+                "https://records.gapublicservice.org/dockets/",
+                "https://records.gapublicservice.org/dockets"):
+        monkeypatch.setattr(site, "ghost_nav", lambda url=url: {"primary": [
+            {"label": "Home", "url": "https://www.gapublicservice.org/"},
+            {"label": "Dockets", "url": url},
+            {"label": "Records", "url": "https://records.gapublicservice.org/"}]})
+        out = site.ps_bar("../", "dockets")
+        assert '<a target="_self" class="k-dockets" href="../dockets.html">Dockets</a>' in out
+        assert out.count('aria-current="true"') == 1
+        assert 'aria-current="true" href="../index.html">Records</a>' in out
