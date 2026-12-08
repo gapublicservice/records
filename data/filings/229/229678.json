@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110799,
+      "bytes": 263126,
+      "fetched": "2026-12-08T17:47:36+00:00",
+      "name": "docket 57238.rtf",
+      "sha256": "e9b886f07953d3ad69169627ce7e30e5c8f57641c946982b6d4d4716cfabaf47",
+      "text": "rtf (unrtf)",
+      "text_file": "data/text/229/229678/110799.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229678/110799"
+    }
+  ],
+  "company": "GPSC",
+  "description": "FINAL ORDER",
+  "dockets": [
+    57238
+  ],
+  "document_id": 229678,
+  "filed_date": "2026-12-08",
+  "harvested": "2026-12-08",
+  "received_date": "2026-12-08",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229678"
+}
