@@ -19,7 +19,7 @@ import shutil
 import urllib.parse
 from pathlib import Path
 
-from . import corrections, explainers, hearings, ics, infrastructure, legal, meetings, official, positions, regionmap, wire
+from . import corrections, explainers, hearings, ics, infrastructure, legal, meetings, official, positions, regionmap, walkthrough, wire
 from .run import DATA, ROOT
 
 OUT = ROOT / "_site"
@@ -311,7 +311,7 @@ def docket_laws(v: dict) -> str:
     trs = "".join(
         f'<tr><td>{_cite_link(c)}</td><td>{e(legal.law_of(c) or "")}</td><td class="num mono">{n:,}</td></tr>'
         for c, n in cited.items())
-    return f"""<h2>Laws cited on this docket</h2>
+    return f"""<h2 id="laws">Laws cited on this docket</h2>
 <p class="muted">Every Georgia Code section or Commission rule that a filing here cites by number, found automatically in filing titles and stored text, most cited first. Procedural citations (discovery, intervention, trade secrets, notice) are left out. Code links go to the free text of the law on Justia, and rule links to the Secretary of State's official rules site; a section shown without a link is one whose page hasn't been checked yet. <a href="../../laws.html">How law tags work</a>.</p>
 <table><thead><tr><th>Cited</th><th>Law tag</th><th class="num">Filings</th></tr></thead><tbody>{trs}</tbody></table>"""
 
@@ -845,7 +845,7 @@ def agenda_table(items: list[dict], up: str = "", checked: str | None = None) ->
         f'<td>{e(_short(x["line"], 220))}</td><td>'
         + (f'<a href="{e(_agenda_href(x, up))}">Agenda</a> · ' if x.get("page") else "")
         + f'<a href="{e(x["file"])}">File</a></td></tr>' for x in items)
-    return ('<h2>On Commission agendas</h2><p class="muted">Meetings whose agenda names this docket, read from the '
+    return ('<h2 id="agendas">On Commission agendas</h2><p class="muted">Meetings whose agenda names this docket, read from the '
             'agenda files the Commission attaches to its calendar. The line shown is the agenda\'s own wording; '
             'agendas are often amended, so the Commission\'s file is the one to cite.</p>'
             + copied_note("Agendas are copies.", checked) +
@@ -1471,14 +1471,18 @@ def build():
             facts.append(("Parties that filed a disagreement", "; ".join(v["disagreeing_filers"])))
         stat = "".join(f"<tr><th>{e(k)}</th><td>{e(x)}</td></tr>" for k, x in facts)
         badge = '<span class="tag dis">contested</span> ' if v["contested"] else ""
+        tl = timeline_html(fs, meta, on_agenda.get(d, []), events, d, now)
+        walk = walkthrough.block(d, title, meta, v, fs, explainers.for_docket(d, exp_entries),
+                                 on_agenda.get(d, []), bool(tl))
         body = f"""<div class="kicker">Docket <span class="mono">{d}</span></div>
 <h1>{e(title[:200]) or "Docket " + d}</h1>
 <p>{badge}<a href="{PSC_DOCKET}{d}">This docket on the Commission's site</a></p>
 {explainers.block(d, exp_entries) or explainers.auto_block(meta, fs[-1] if fs else None)}
 <p class="btns">{'<a class="pin-follow" href="#timeline">Timeline</a> ' if fs else ""}<a class="pin-follow" href="#comment">How to comment</a> <a class="pin-follow" href="#official">Official record</a> {f'<a class="pin-follow" href="{e(FOLLOW_URL)}?docket={d}">{FOLLOW_DOCKET_LABEL}</a>' if FOLLOW_URL else ""}{agenda_button(on_agenda.get(d, []), now, "../../")}</p>
+{walk}
 <table>{stat}</table>
 {official.comment_box(d, official.next_date(d, events, on_agenda.get(d, []), now))}
-{timeline_html(fs, meta, on_agenda.get(d, []), events, d, now)}
+{tl}
 {agenda_table(on_agenda.get(d, []), "../../", agendas_checked)}
 {positions.docket_link(d, pos_docs)}
 {docket_laws(v)}
@@ -1488,7 +1492,8 @@ def build():
         p = OUT / "docket" / d
         p.mkdir(parents=True, exist_ok=True)
         (p / "index.html").write_text(page(f"Docket {d}", body, "dockets", depth=2,
-                                           extra_head=explainers.STYLE if (explainers.for_docket(d, exp_entries) or explainers.AUTO_ON) else ""))
+                                           extra_head=(explainers.STYLE if (explainers.for_docket(d, exp_entries) or explainers.AUTO_ON) else "")
+                                           + (walkthrough.STYLE if walkthrough.WALK_ON else "")))
 
     # Last night
     new = sorted((r for r in rows if r["document_id"] in new_ids), key=lambda r: r["document_id"], reverse=True)
