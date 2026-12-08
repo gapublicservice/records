@@ -111,3 +111,10 @@ class SlugTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_objections_and_answers_are_not_read_as_testimony_or_complaints():
+    from harvester.hearings import kind_of
+    assert kind_of({"description": "Respondent's Objections to Pre-Filed Testimony and Exhibits"}) == "Response"
+    assert kind_of({"description": "AGL's Answer and Defenses to Petitioner's Complaint"}) == "Answer"
+    assert kind_of({"description": "Direct Testimony of Jane Doe"}) == "Testimony"

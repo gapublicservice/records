@@ -103,6 +103,10 @@ def is_party(r: dict) -> bool:
 KINDS = [
     (r"\btranscript", "Hearing transcript"),
     (r"notice of hearing|scheduling order|procedural (and scheduling )?order", "Scheduling order or notice of hearing"),
+    # Objections to testimony and answers to complaints name the thing they answer,
+    # so these are read before the testimony and complaint rules below.
+    (r"\bobjections?\b", "Response"),
+    (r"\banswer\b", "Answer"),
     (r"surrebuttal testimony", "Surrebuttal testimony"),
     (r"rebuttal testimony", "Rebuttal testimony"),
     (r"direct testimony|\btestimony\b", "Testimony"),
