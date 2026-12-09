@@ -1,0 +1,26 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110802,
+      "bytes": 255322,
+      "fetched": "2026-12-09T18:10:57+00:00",
+      "name": "STF-PIA-26.DR-56002 & 56003.docx",
+      "sha256": "7df0a9b92f2a9344c22e756090fc578550211be32f8f78edceb2459092b47ca3",
+      "text": "docx",
+      "text_file": "data/text/229/229685/110802.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229685/110802"
+    }
+  ],
+  "company": "Staff",
+  "description": "Data Request from Commission Staff (STF-PIA-26)",
+  "dockets": [
+    56002,
+    56003
+  ],
+  "document_id": 229685,
+  "filed_date": "2026-12-09",
+  "harvested": "2026-12-09",
+  "received_date": "2026-12-09",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229685"
+}

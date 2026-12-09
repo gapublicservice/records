@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110800,
+      "bytes": 326920,
+      "fetched": "2026-12-09T18:10:53+00:00",
+      "name": "pd_town_square_sqm_report_for_nov_2026.zip",
+      "sha256": "18330b520243352570e33f300063eac9f0839d89f94271e34daf564241359513",
+      "text": "zip (4 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229683/110800.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229683/110800"
+    }
+  ],
+  "company": "Town Square Energy Georgia, LP",
+  "description": "Town Square's SQM Compliance Filing for November 2026.",
+  "dockets": [
+    15296
+  ],
+  "document_id": 229683,
+  "filed_date": "2026-12-08",
+  "harvested": "2026-12-09",
+  "received_date": "2026-12-08",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229683"
+}
