@@ -12,7 +12,7 @@ import datetime as dt
 import html
 
 e = html.escape
-WALK_ON = False
+WALK_ON = True
 GUIDE_URL = "https://www.gapublicservice.org/how-to-read-a-docket-page/"
 
 
