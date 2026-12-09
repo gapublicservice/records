@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 107631,
+      "bytes": 45577246,
+      "fetched": "2026-12-09T19:44:13+00:00",
       "name": "winder_oconee_cwsp_revised_joint_petition.zip",
-      "text": "not read yet",
+      "sha256": "4b82449d941f83af4603dab13599501b72e8d863b9f2909bc2b14c9a6c6d08c2",
+      "text": "zip (5 read)",
+      "text_file": "data/text/226/226353/107631.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226353/107631"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 226353,
   "filed_date": "2026-04-23",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-04-23",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226353"
 }

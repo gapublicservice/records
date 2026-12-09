@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 108287,
+      "bytes": 897222,
+      "fetched": "2026-12-09T19:46:07+00:00",
       "name": "DN 43820 Final Order Approving Amended 2025 - 2034 iCDP_.docx",
-      "text": "not read yet",
+      "sha256": "843cd22410b17d6c575d16076998b698471262ee691023b449cc72e118c335f4",
+      "text": "docx",
+      "text_file": "data/text/226/226958/108287.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226958/108287"
     },
     {
       "attachment_id": 108288,
+      "bytes": 3077200,
+      "fetched": "2026-12-09T19:46:19+00:00",
       "name": "226958.pdf",
-      "text": "not read yet",
+      "sha256": "1e54e6b5173c157083450e6174739a57b03b0228ae3a961ce9a43485906440b4",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/226/226958/108288.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226958/108288"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 226958,
   "filed_date": "2026-06-22",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-06-22",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226958"
 }

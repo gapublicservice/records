@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108177,
+      "bytes": 21693288,
+      "fetched": "2026-12-09T19:39:05+00:00",
       "name": "petition_and_exhibits_a_b_c.zip",
-      "text": "not read yet",
+      "sha256": "db236384345f253f307dc3da46ddfe1606782e83f5207591c3066cfdbf36db0f",
+      "text": "zip (4 read)",
+      "text_file": "data/text/226/226835/108177.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226835/108177"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 226835,
   "filed_date": "2026-06-10",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-06-10",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226835"
 }

@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108540,
+      "bytes": 28982,
+      "fetched": "2026-12-09T19:46:06+00:00",
       "name": "DN 43820 Staff's 24th Set of DRs.docx",
-      "text": "not read yet",
+      "sha256": "3b7ce990c442e2e1f29b470776eca34ac70095ed247d8b1c35b48096113ced73",
+      "text": "docx",
+      "text_file": "data/text/227/227302/108540.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227302/108540"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 227302,
   "filed_date": "2026-07-22",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-07-22",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227302"
 }

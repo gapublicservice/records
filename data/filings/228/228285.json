@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 109469,
+      "bytes": 41144,
+      "fetched": "2026-12-09T19:46:04+00:00",
       "name": "DN 43820 Staffs 25th Set of DRs.docx",
-      "text": "not read yet",
+      "sha256": "c230799e220365e609ede9b9f924b28d2c0f35c910395fcc0c81ff315e0565a9",
+      "text": "docx",
+      "text_file": "data/text/228/228285/109469.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228285/109469"
     },
     {
       "attachment_id": 109472,
+      "bytes": 83583,
+      "fetched": "2026-12-09T19:46:05+00:00",
       "name": "DN 43820 Staffs 25th Set of DRs.pdf",
-      "text": "not read yet",
+      "sha256": "2108dc407e2eb4d407d1e74e7ad4f14f64c990844692020673f4a3e1278efc12",
+      "text": "pdftotext",
+      "text_file": "data/text/228/228285/109472.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228285/109472"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 228285,
   "filed_date": "2026-09-02",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-09-02",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228285"
 }

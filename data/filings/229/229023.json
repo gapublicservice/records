@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109943,
+      "bytes": 2271331,
+      "fetched": "2026-12-09T19:46:25+00:00",
       "name": "stf-pia-12_public_disclosure.zip",
-      "text": "not read yet",
+      "sha256": "2cf7936720072117ea0e4b9222b63050c345afa0b3a7f1a2368f0e51e42182c3",
+      "text": "zip (31 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229023/109943.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229023/109943"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 229023,
   "filed_date": "2026-10-05",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-10-05",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229023"
 }

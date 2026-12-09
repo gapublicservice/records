@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110317,
+      "bytes": 48128,
+      "fetched": "2026-12-09T19:36:59+00:00",
       "name": "winder_ltr_summary_11_09_26.doc",
-      "text": "not read yet",
+      "sha256": "b6fc91bab7a28d4c53ee1a88b83b6579016b13ee970b41585568e4d297874f35",
+      "text": "doc (antiword)",
+      "text_file": "data/text/229/229396/110317.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229396/110317"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229396,
   "filed_date": "2026-11-09",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-11-09",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229396"
 }

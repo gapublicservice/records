@@ -2,15 +2,23 @@
   "attachments": [
     {
       "attachment_id": 109502,
+      "bytes": 251169,
+      "fetched": "2026-12-09T19:46:21+00:00",
       "name": "STF-PIA-12.DR-44160.docx",
-      "text": "not read yet",
+      "sha256": "22d8b31d1443494768b67e7769196bc0d54256bdddeb353f569058c3321666dd",
+      "text": "docx",
+      "text_file": "data/text/228/228298/109502.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228298/109502"
     },
     {
       "attachment_id": 109506,
+      "bytes": 162794,
+      "fetched": "2026-12-09T19:46:22+00:00",
       "name": "STF-PIA-12.DR-44160.pdf",
-      "text": "not read yet",
+      "sha256": "35eac4929ea47e5fc9f23eaba77354e481543abd1ec5f29f5ef4a10807b3f3cb",
+      "text": "pdftotext",
+      "text_file": "data/text/228/228298/109506.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228298/109506"
     }
@@ -22,7 +30,7 @@
   ],
   "document_id": 228298,
   "filed_date": "2026-09-03",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-09-03",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228298"
 }

@@ -2,22 +2,34 @@
   "attachments": [
     {
       "attachment_id": 108977,
+      "bytes": 249891,
+      "fetched": "2026-12-09T19:46:00+00:00",
       "name": "dkt_43107_q2_2026_redi_csii_report.zip",
-      "text": "not read yet",
+      "sha256": "d83f0a0fb1d52a0ab9039191734c6f388905c29ed67463948033a33847039040",
+      "text": "zip (3 read)",
+      "text_file": "data/text/227/227637/108977.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227637/108977"
     },
     {
       "attachment_id": 108992,
+      "bytes": 33922,
+      "fetched": "2026-12-09T19:46:01+00:00",
       "name": "Cover Letter Q2 2026 (stamp).docx",
-      "text": "not read yet",
+      "sha256": "0eedd0a056034f978fc7571e9a52175022fac96c7dec0994923ec933d5ddbd23",
+      "text": "docx",
+      "text_file": "data/text/227/227637/108992.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227637/108992"
     },
     {
       "attachment_id": 108993,
+      "bytes": 63436,
+      "fetched": "2026-12-09T19:46:02+00:00",
       "name": "Cover Letter Q2 2026 (stamp).pdf",
-      "text": "not read yet",
+      "sha256": "a36810978144be9de5d3aa83cd2ef84bdda14d00ee41e2f6f56ee04bbce3cd58",
+      "text": "pdftotext",
+      "text_file": "data/text/227/227637/108993.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227637/108993"
     }
@@ -29,7 +41,7 @@
   ],
   "document_id": 227637,
   "filed_date": "2026-08-17",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-08-17",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227637"
 }

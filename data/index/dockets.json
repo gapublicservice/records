@@ -4194,8 +4194,18 @@
     ],
     "contested": false,
     "counties": {
-      "Oconee": 2,
-      "Walton": 1
+      "Barrow": 3,
+      "Cobb": 2,
+      "Crawford": 2,
+      "Fulton": 1,
+      "Gwinnett": 1,
+      "Hall": 1,
+      "Madison": 1,
+      "Morgan": 1,
+      "Newton": 1,
+      "Oconee": 5,
+      "Oglethorpe": 2,
+      "Walton": 4
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
@@ -4203,10 +4213,18 @@
     "first_filed": "2026-04-22",
     "last_filed": "2026-11-09",
     "laws": {
-      "Gas rules": 3
+      "Facility protection rules": 4,
+      "Gas rules": 4
     },
     "laws_cited": {
-      "515-7-1-.15": 3
+      "10-1-761": 1,
+      "46-4-28": 1,
+      "515-7-1-.01": 1,
+      "515-7-1-.03": 1,
+      "515-7-1-.04": 1,
+      "515-7-1-.13": 1,
+      "515-7-1-.15": 4,
+      "515-9-7-.01": 4
     },
     "proceedings": {
       "Certificate of convenience": "the docket's title says \"Certificate of Public Convenience\""
@@ -4214,7 +4232,12 @@
     "regions": {
       "Northeast Georgia": 3
     },
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 2,
+      "Georgia Mountains": 1,
+      "Middle Georgia": 2,
+      "Northeast Georgia": 3
+    },
     "units": [
       "Natural Gas"
     ]
@@ -5307,20 +5330,65 @@
     ],
     "contested": false,
     "counties": {
-      "Troup": 2
+      "Coweta": 2,
+      "Harris": 2,
+      "Heard": 2,
+      "Jackson": 1,
+      "Meriwether": 2,
+      "Troup": 5
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
     "filings": 5,
     "first_filed": "2023-04-26",
     "last_filed": "2026-10-27",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Facility protection rules": 3,
+      "Gas rules": 2,
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-30": 1,
+      "46-2-50": 1,
+      "46-2-51": 1,
+      "46-2-52": 1,
+      "46-2-53": 1,
+      "46-2-54": 1,
+      "46-2-58": 1,
+      "46-2-71": 1,
+      "46-2-90": 1,
+      "46-2-91": 1,
+      "46-2-92": 1,
+      "46-2-93": 1,
+      "46-4-1": 1,
+      "46-4-20": 1,
+      "46-4-21": 1,
+      "46-4-22": 1,
+      "46-4-23": 1,
+      "46-4-28": 1,
+      "46-4-30": 1,
+      "46-4-31": 1,
+      "515-7-1-.01": 1,
+      "515-7-1-.13": 1,
+      "515-7-1-.15": 2,
+      "515-9-1-.01": 1,
+      "515-9-3-.01": 1,
+      "515-9-3-.03": 1,
+      "515-9-6-.01": 1,
+      "515-9-7-.01": 3
+    },
     "proceedings": {},
     "regions": {
       "Three Rivers": 2
     },
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Northeast Georgia": 1,
+      "River Valley": 2,
+      "Three Rivers": 3
+    },
     "units": [
       "Natural Gas"
     ]
@@ -5727,7 +5795,10 @@
     ],
     "contested": false,
     "counties": {
-      "Oconee": 2
+      "Barrow": 2,
+      "Oconee": 4,
+      "Oglethorpe": 2,
+      "Walton": 2
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
@@ -5735,16 +5806,20 @@
     "first_filed": "2026-04-22",
     "last_filed": "2026-11-09",
     "laws": {
+      "Facility protection rules": 2,
       "Gas rules": 2
     },
     "laws_cited": {
-      "515-7-1-.15": 2
+      "515-7-1-.15": 2,
+      "515-9-7-.01": 2
     },
     "proceedings": {},
     "regions": {
       "Northeast Georgia": 2
     },
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Northeast Georgia": 2
+    },
     "units": [
       "Natural Gas"
     ]
@@ -5755,7 +5830,17 @@
     ],
     "contested": false,
     "counties": {
-      "Walton": 4
+      "Barrow": 1,
+      "Cobb": 2,
+      "Crawford": 2,
+      "Fulton": 1,
+      "Gwinnett": 1,
+      "Hall": 1,
+      "Madison": 1,
+      "Morgan": 1,
+      "Newton": 1,
+      "Oconee": 1,
+      "Walton": 5
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
@@ -5763,16 +5848,29 @@
     "first_filed": "2023-02-24",
     "last_filed": "2026-06-10",
     "laws": {
-      "Gas rules": 1
+      "Facility protection rules": 2,
+      "Gas rules": 2
     },
     "laws_cited": {
-      "515-7-1-.15": 1
+      "10-1-761": 1,
+      "46-4-28": 1,
+      "515-7-1-.01": 1,
+      "515-7-1-.03": 1,
+      "515-7-1-.04": 1,
+      "515-7-1-.13": 1,
+      "515-7-1-.15": 2,
+      "515-9-7-.01": 2
     },
     "proceedings": {},
     "regions": {
       "Northeast Georgia": 4
     },
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 2,
+      "Georgia Mountains": 1,
+      "Middle Georgia": 2,
+      "Northeast Georgia": 1
+    },
     "units": [
       "Natural Gas"
     ]
@@ -5885,22 +5983,67 @@
     ],
     "contested": false,
     "counties": {
-      "Troup": 2
+      "Coweta": 2,
+      "Harris": 2,
+      "Heard": 2,
+      "Jackson": 1,
+      "Meriwether": 2,
+      "Troup": 5
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
     "filings": 5,
     "first_filed": "2023-04-26",
     "last_filed": "2026-10-27",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Commission powers": 1,
+      "Facility protection rules": 3,
+      "Gas rules": 2,
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-30": 1,
+      "46-2-50": 1,
+      "46-2-51": 1,
+      "46-2-52": 1,
+      "46-2-53": 1,
+      "46-2-54": 1,
+      "46-2-58": 1,
+      "46-2-71": 1,
+      "46-2-90": 1,
+      "46-2-91": 1,
+      "46-2-92": 1,
+      "46-2-93": 1,
+      "46-4-1": 1,
+      "46-4-20": 1,
+      "46-4-21": 1,
+      "46-4-22": 1,
+      "46-4-23": 1,
+      "46-4-28": 1,
+      "46-4-30": 1,
+      "46-4-31": 1,
+      "515-7-1-.01": 1,
+      "515-7-1-.13": 1,
+      "515-7-1-.15": 2,
+      "515-9-1-.01": 1,
+      "515-9-3-.01": 1,
+      "515-9-3-.03": 1,
+      "515-9-6-.01": 1,
+      "515-9-7-.01": 3
+    },
     "proceedings": {
       "Certificate of convenience": "the docket's title says \"Certificate of Public Convenience\""
     },
     "regions": {
       "Three Rivers": 2
     },
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Northeast Georgia": 1,
+      "River Valley": 2,
+      "Three Rivers": 3
+    },
     "units": [
       "Natural Gas"
     ]
@@ -11712,19 +11855,21 @@
     ],
     "contested": false,
     "counties": {
-      "Bartow": 3,
+      "Bartow": 5,
       "Bibb": 1,
       "Chatham": 6,
       "Clarke": 1,
+      "Coweta": 1,
       "Dawson": 3,
       "Effingham": 1,
-      "Glynn": 5,
-      "Hall": 4,
-      "Jackson": 8,
+      "Gilmer": 1,
+      "Glynn": 6,
+      "Hall": 5,
+      "Jackson": 9,
+      "Jeff Davis": 1,
       "Lowndes": 1,
-      "Lumpkin": 3,
-      "McIntosh": 1,
-      "Spalding": 1
+      "Lumpkin": 4,
+      "McIntosh": 2
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
@@ -11733,7 +11878,7 @@
     "last_filed": "2026-12-02",
     "laws": {
       "Commission powers": 1,
-      "Gas rules": 1
+      "Gas rules": 2
     },
     "laws_cited": {
       "46-2-20": 1,
@@ -11741,7 +11886,8 @@
       "46-2-23": 1,
       "46-4-150": 1,
       "46-4-161": 1,
-      "515-7-5-.07": 1
+      "515-7-5-.01": 1,
+      "515-7-5-.07": 2
     },
     "proceedings": {},
     "regions": {
@@ -11754,10 +11900,12 @@
       "Three Rivers": 1
     },
     "regions_in_text": {
-      "Coastal": 2,
-      "Georgia Mountains": 1,
-      "Northeast Georgia": 1,
-      "Northwest Georgia": 1
+      "Coastal": 3,
+      "Georgia Mountains": 2,
+      "Heart of Georgia Altamaha": 1,
+      "Northeast Georgia": 2,
+      "Northwest Georgia": 3,
+      "Three Rivers": 1
     },
     "units": [
       "Natural Gas"
@@ -14241,20 +14389,20 @@
     ],
     "contested": false,
     "counties": {
-      "Bryan": 1,
+      "Bartow": 1,
       "Chatham": 5,
       "Cherokee": 5,
-      "Coweta": 1,
+      "Coweta": 2,
       "Dawson": 2,
-      "Gilmer": 2,
+      "Gilmer": 3,
       "Glynn": 1,
       "Gordon": 1,
       "Jackson": 4,
-      "Jeff Davis": 1,
+      "Jeff Davis": 2,
       "Lowndes": 1,
       "Lumpkin": 2,
       "McIntosh": 1,
-      "Wheeler": 4,
+      "Wheeler": 5,
       "White": 3
     },
     "disagreeing_filers": [],
@@ -14264,7 +14412,7 @@
     "last_filed": "2026-11-17",
     "laws": {
       "Commission powers": 1,
-      "Gas rules": 4
+      "Gas rules": 5
     },
     "laws_cited": {
       "46-2-20": 1,
@@ -14272,7 +14420,8 @@
       "46-2-23": 1,
       "46-4-150": 1,
       "46-4-161": 1,
-      "515-7-5-.07": 4
+      "515-7-5-.01": 1,
+      "515-7-5-.07": 5
     },
     "proceedings": {},
     "regions": {
@@ -14286,7 +14435,10 @@
       "Three Rivers": 1
     },
     "regions_in_text": {
-      "Coastal": 1
+      "Coastal": 1,
+      "Heart of Georgia Altamaha": 1,
+      "Northwest Georgia": 1,
+      "Three Rivers": 1
     },
     "units": [
       "Natural Gas"
@@ -15147,7 +15299,7 @@
     ],
     "contested": false,
     "counties": {
-      "McIntosh": 1
+      "McIntosh": 2
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
@@ -15159,7 +15311,7 @@
     "proceedings": {},
     "regions": {},
     "regions_in_text": {
-      "Coastal": 1
+      "Coastal": 2
     },
     "units": [
       "Natural Gas"
@@ -16204,7 +16356,8 @@
     "contested": false,
     "counties": {
       "Clarke": 1,
-      "DeKalb": 1
+      "DeKalb": 1,
+      "Twiggs": 1
     },
     "disagreeing_filers": [
       "Sierra Club, Georgia Interfaith Power & Light and Partnership for Southern Equity"
@@ -16232,6 +16385,7 @@
     "regions": {},
     "regions_in_text": {
       "Atlanta": 1,
+      "Middle Georgia": 1,
       "Northeast Georgia": 1
     },
     "units": [
@@ -16243,7 +16397,10 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Chatham": 1,
+      "Twiggs": 1
+    },
     "disagreeing_filers": [
       "Sierra Club, Georgia Interfaith Power & Light and Partnership for Southern Equity"
     ],
@@ -16258,7 +16415,10 @@
       "Demand-side management": "the docket's title says \"Demand Side\""
     },
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Coastal": 1,
+      "Middle Georgia": 1
+    },
     "units": [
       "Electric",
       "Energy Efficiency and Renewable Energy"
@@ -36359,7 +36519,10 @@
       "Energy"
     ],
     "contested": true,
-    "counties": {},
+    "counties": {
+      "Bartow": 1,
+      "Fulton": 2
+    },
     "disagreeing_filers": [
       "City of Cartersville",
       "Georgia Power Company"
@@ -36368,11 +36531,24 @@
     "filings": 38,
     "first_filed": "2024-10-11",
     "last_filed": "2026-11-06",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Territorial Electric Service Act": 4
+    },
+    "laws_cited": {
+      "46-2-58": 1,
+      "46-3-1": 1,
+      "46-3-13": 1,
+      "46-3-15": 1,
+      "46-3-2": 1,
+      "46-3-3": 4,
+      "46-3-8": 4
+    },
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 2,
+      "Northwest Georgia": 1
+    },
     "units": [
       "Electric"
     ]
@@ -41395,8 +41571,12 @@
     "filings": 1,
     "first_filed": "2026-04-27",
     "last_filed": "2026-04-27",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -43322,8 +43502,12 @@
     "filings": 1,
     "first_filed": "2025-11-13",
     "last_filed": "2025-11-13",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -43682,8 +43866,12 @@
     "filings": 1,
     "first_filed": "2026-07-15",
     "last_filed": "2026-07-15",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -44670,8 +44858,12 @@
     "filings": 1,
     "first_filed": "2025-12-11",
     "last_filed": "2025-12-11",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -44926,8 +45118,12 @@
     "filings": 1,
     "first_filed": "2026-06-25",
     "last_filed": "2026-06-25",
-    "laws": {},
-    "laws_cited": {},
+    "laws": {
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-91": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
@@ -48723,25 +48919,29 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Chatham": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
     "filings": 22,
     "first_filed": "2026-04-21",
     "last_filed": "2026-12-07",
     "laws": {
-      "Commission powers": 3,
-      "Gas rules": 2
+      "Commission powers": 4,
+      "Gas rules": 3
     },
     "laws_cited": {
-      "46-2-20": 3,
-      "46-2-26.5": 3,
+      "46-2-20": 4,
+      "46-2-26.5": 4,
       "515-7-2-.06": 1,
-      "515-7-2-.08": 1
+      "515-7-2-.08": 2
     },
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Coastal": 1
+    },
     "units": [
       "Natural Gas"
     ]

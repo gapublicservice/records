@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 107879,
+      "bytes": 290411,
+      "fetched": "2026-12-09T19:46:26+00:00",
       "name": "dkt_44160_44161_ihm_report_q1_2026.zip",
-      "text": "not read yet",
+      "sha256": "414f3831c689e2c5a3903a3f023ae9b64882b3a3e372b1feb0de8b1b9933411f",
+      "text": "zip (4 read)",
+      "text_file": "data/text/226/226622/107879.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226622/107879"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 226622,
   "filed_date": "2026-05-15",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-05-15",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226622"
 }

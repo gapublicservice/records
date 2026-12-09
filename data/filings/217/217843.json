@@ -2,22 +2,34 @@
   "attachments": [
     {
       "attachment_id": 98922,
+      "bytes": 230368,
+      "fetched": "2026-12-09T19:44:57+00:00",
       "name": "28944 29409 Order Approving Amend AGL Cert Troup CWSP Mar 5 2024.docx",
-      "text": "not read yet",
+      "sha256": "23f9a0dc7726a9020f6cfb3a0ee698b5bfab33a91aceb79b339beabf5b471fcb",
+      "text": "docx",
+      "text_file": "data/text/217/217843/98922.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217843/98922"
     },
     {
       "attachment_id": 98923,
+      "bytes": 2822136,
+      "fetched": "2026-12-09T19:45:09+00:00",
       "name": "217843.pdf",
-      "text": "not read yet",
+      "sha256": "bf0335f535f4280d4436bc5ab4c404e42519cce114718f929eca1af3c63f97b0",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/217/217843/98923.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217843/98923"
     },
     {
       "attachment_id": 110362,
+      "bytes": 3730072,
+      "fetched": "2026-12-09T19:45:56+00:00",
       "name": "29844 Troup CWSP Exhibit A March 2024.pdf",
-      "text": "not read yet",
+      "sha256": "0b7d9f82e4aeeec36503272405aabe3d8e238131879e6021b7a7f4eadcf94989",
+      "text": "ocr (tesseract; 40 pages)",
+      "text_file": "data/text/217/217843/110362.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/217843/110362"
     }
@@ -30,7 +42,7 @@
   ],
   "document_id": 217843,
   "filed_date": "2024-03-05",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2024-03-05",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=217843"
 }

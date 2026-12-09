@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108178,
+      "bytes": 461074,
+      "fetched": "2026-12-09T19:37:03+00:00",
       "name": "pd_app_buford_certi_amend.zip",
-      "text": "not read yet",
+      "sha256": "66187c386e8e9c1d5de254ea98df38a9124dd4a12589e58f0c106320c5f3c3d1",
+      "text": "zip (5 read)",
+      "text_file": "data/text/226/226836/108178.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/226836/108178"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 226836,
   "filed_date": "2026-06-10",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-06-10",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=226836"
 }

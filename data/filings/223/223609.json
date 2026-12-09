@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 104905,
+      "bytes": 5317020,
+      "fetched": "2026-12-09T19:44:56+00:00",
       "name": "troup_county.zip",
-      "text": "not read yet",
+      "sha256": "c99a53cff3c9b7488ae8113d61e679ad6403d29ff8efa01b15bd1118d27eb917",
+      "text": "zip (7 read)",
+      "text_file": "data/text/223/223609/104905.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/223609/104905"
     }
@@ -16,7 +20,7 @@
   ],
   "document_id": 223609,
   "filed_date": "2025-08-08",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2025-08-08",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=223609"
 }

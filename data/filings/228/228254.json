@@ -2,22 +2,34 @@
   "attachments": [
     {
       "attachment_id": 109415,
+      "bytes": 792673,
+      "fetched": "2026-12-09T19:47:40+00:00",
       "name": "stipulation (3).zip",
-      "text": "not read yet",
+      "sha256": "b134a3f5f13d3f8ed087f96f733fdfa45d89d6992a24c4196cdb8febd2f3ff9e",
+      "text": "zip (5 read)",
+      "text_file": "data/text/228/228254/109415.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228254/109415"
     },
     {
       "attachment_id": 109420,
+      "bytes": 213193,
+      "fetched": "2026-12-09T19:47:41+00:00",
       "name": "2026-09-01 Cover Letter - Joint Testimony and Stipulation.docx",
-      "text": "not read yet",
+      "sha256": "6b9c110618da83a289110838d6d56fef58687ee556f7a007c2a8ecdad8806d16",
+      "text": "docx",
+      "text_file": "data/text/228/228254/109420.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228254/109420"
     },
     {
       "attachment_id": 109421,
+      "bytes": 214725,
+      "fetched": "2026-12-09T19:47:42+00:00",
       "name": "2026-09-01 Cover Letter - Joint Testimony and Stipulation.pdf",
-      "text": "not read yet",
+      "sha256": "06e882db8e86b6a74c074bda60d10cd111f91ea4429a2965a049678e0ad4d789",
+      "text": "pdftotext",
+      "text_file": "data/text/228/228254/109421.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228254/109421"
     }
@@ -29,7 +41,7 @@
   ],
   "document_id": 228254,
   "filed_date": "2026-09-01",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-09-01",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228254"
 }

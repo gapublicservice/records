@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 109675,
+      "bytes": 559535,
+      "fetched": "2026-12-09T19:46:48+00:00",
       "name": "55973 Initial Decision of the Hearing Officer.pdf",
-      "text": "not read yet",
+      "sha256": "bde8c813762eff8802514887e8850e5f6cc5f569a08160b47656e9a3ff4368bf",
+      "text": "pdftotext",
+      "text_file": "data/text/228/228415/109675.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/228415/109675"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 228415,
   "filed_date": "2026-09-11",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-09-11",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=228415"
 }

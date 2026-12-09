@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 108560,
+      "bytes": 238830,
+      "fetched": "2026-12-09T19:47:07+00:00",
       "name": "55973 Third Amend to Notice of Hearing and Scheduling Order.pdf",
-      "text": "not read yet",
+      "sha256": "06260d4529992a82039cc58f993b066bcd214ece9fb8774efc46bce52cd777a5",
+      "text": "pdftotext",
+      "text_file": "data/text/227/227327/108560.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/227327/108560"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 227327,
   "filed_date": "2026-07-20",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-07-20",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=227327"
 }

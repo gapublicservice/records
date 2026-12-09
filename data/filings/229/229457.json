@@ -2,8 +2,12 @@
   "attachments": [
     {
       "attachment_id": 110379,
+      "bytes": 251225,
+      "fetched": "2026-12-09T19:45:59+00:00",
       "name": "dkt_43107_q3_2026_redi_csii_report.zip",
-      "text": "not read yet",
+      "sha256": "cfe011ace2ee27726fb72701b241665c8a4aa906d9bc0ceba2ac34b4690bb27f",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229457/110379.txt",
       "trade_secret_marked": false,
       "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229457/110379"
     }
@@ -15,7 +19,7 @@
   ],
   "document_id": 229457,
   "filed_date": "2026-11-16",
-  "harvested": "2026-11-19",
+  "harvested": "2026-12-09",
   "received_date": "2026-11-16",
   "url": "https://psc.ga.gov/search/facts-document/?documentId=229457"
 }
