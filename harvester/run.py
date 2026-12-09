@@ -84,6 +84,47 @@ def withhold(att: dict, reason: str) -> None:
         att.pop(k, None)
 
 
+def read_attachment(fetcher: Fetcher, att: dict, dest: Path, root: Path) -> None:
+    """Download one public attachment, run the trade-secret checks, and keep its text.
+
+    Fills att in place: the text written to dest (recorded relative to root),
+    or the reason it was withheld or not read. Used by store() for this record
+    and by harvester.alltext for the second text repo.
+    """
+    try:
+        data = fetcher.get(att["url"], max_bytes=MAX_ATTACHMENT_BYTES)
+    except TooLarge:
+        att["text"] = "not read: file too large"
+        return
+    except Exception as e:
+        att["text"] = f"download failed: {type(e).__name__}"
+        return
+    reason = guard.metadata_reason(att["name"], data)
+    if reason:
+        withhold(att, reason)
+        return
+    text, how = extract.text_for(att["name"], data)
+    reason, review = guard.text_reason(text)
+    if reason:
+        withhold(att, reason)
+        return
+    att["bytes"] = len(data)
+    # Provenance: anyone can download the file from att["url"] and compare.
+    att["sha256"] = hashlib.sha256(data).hexdigest()
+    att["fetched"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    att["text"] = how
+    if review:
+        att["review"] = review
+    elif text and TS_BRACKET_RE.search(text):
+        # Public versions bracket redacted trade-secret passages. Flag them
+        # so a person confirms the passage really is redacted.
+        att["review"] = "trade-secret brackets in text"
+    if text and text.strip():
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(extract.clean(text))
+        att["text_file"] = str(dest.relative_to(root))
+
+
 def store(fetcher: Fetcher, f: Filing, with_text: bool) -> dict:
     rec = f.to_dict()
     rec["harvested"] = today()
@@ -95,39 +136,7 @@ def store(fetcher: Fetcher, f: Filing, with_text: bool) -> dict:
         if not with_text:
             att["text"] = "not read yet"
             continue
-        try:
-            data = fetcher.get(att["url"], max_bytes=MAX_ATTACHMENT_BYTES)
-        except TooLarge:
-            att["text"] = "not read: file too large"
-            continue
-        except Exception as e:
-            att["text"] = f"download failed: {type(e).__name__}"
-            continue
-        reason = guard.metadata_reason(att["name"], data)
-        if reason:
-            withhold(att, reason)
-            continue
-        text, how = extract.text_for(att["name"], data)
-        reason, review = guard.text_reason(text)
-        if reason:
-            withhold(att, reason)
-            continue
-        att["bytes"] = len(data)
-        # Provenance: anyone can download the file from att["url"] and compare.
-        att["sha256"] = hashlib.sha256(data).hexdigest()
-        att["fetched"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-        att["text"] = how
-        if review:
-            att["review"] = review
-        elif text and TS_BRACKET_RE.search(text):
-            # Public versions bracket redacted trade-secret passages. Flag them
-            # so a person confirms the passage really is redacted.
-            att["review"] = "trade-secret brackets in text"
-        if text and text.strip():
-            p = text_path(f.document_id, att["attachment_id"])
-            p.parent.mkdir(parents=True, exist_ok=True)
-            p.write_text(extract.clean(text))
-            att["text_file"] = str(p.relative_to(ROOT))
+        read_attachment(fetcher, att, text_path(f.document_id, att["attachment_id"]), ROOT)
     save_json(filing_path(f.document_id), rec)
     return rec
 
