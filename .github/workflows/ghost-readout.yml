@@ -1,0 +1,35 @@
+name: Ghost readout post
+
+# Run by hand, only for a readout Paul has said yes to. Publishes the staged
+# readouts in ghost_drafts/ on gapublicservice.org under Meetings, web only:
+# no email is sent. Never overwrites an existing post. Dry run unless "apply"
+# is ticked. Uses the GHOST_ADMIN_KEY secret, which only the owner sets.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: "Readout slugs, space separated"
+        required: true
+      apply:
+        description: "Publish (otherwise only list what would happen)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish readouts
+        env:
+          GHOST_ADMIN_KEY: ${{ secrets.GHOST_ADMIN_KEY }}
+          SLUGS: ${{ inputs.slugs }}
+          APPLY: ${{ inputs.apply && '--apply' || '' }}
+        run: python -m alerts.readout_post $APPLY $SLUGS

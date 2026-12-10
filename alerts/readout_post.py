@@ -1,0 +1,75 @@
+"""Publish a committee meeting readout on Ghost, web only (no email).
+
+Each readout Paul has said yes to is staged in ghost_drafts/: SLUG.html (the
+HTML card, exactly as built) and an entry in ghost_drafts/posts.json (title,
+excerpt, meeting date). This makes a new post with one HTML card, tag Meetings
+and the same feature image as the earlier Meetings posts, dated the meeting
+day. It never sends email (no newsletter is named) and never overwrites: a slug
+that already has a post on Ghost is skipped.
+
+  python -m alerts.readout_post SLUG [SLUG...]          # dry run, changes nothing
+  python -m alerts.readout_post --apply SLUG [SLUG...]  # publish
+
+After a publish, record the copy with ghost_guard.py record SLUG and remove the
+draft from ghost_drafts/.
+"""
+from __future__ import annotations
+
+import json
+import pathlib
+import sys
+
+from alerts.drift import html_cards, norm
+
+DRAFTS = pathlib.Path(__file__).resolve().parent.parent / "ghost_drafts"
+MODEL = "committee-meeting-oct-1-2026"   # an earlier Meetings post, for tag and image
+
+
+def lexical(html: str) -> str:
+    return json.dumps({"root": {"children": [{"type": "html", "version": 1, "html": html}],
+                                "direction": None, "format": "", "indent": 0,
+                                "type": "root", "version": 1}})
+
+
+def run(slugs: list[str], apply: bool, g=None) -> int:
+    if g is None:
+        from alerts.ghost import Ghost
+        g = Ghost()
+    meta = json.loads((DRAFTS / "posts.json").read_text())
+    model = g.call("GET", f"/posts/slug/{MODEL}/", include="tags")["posts"][0]
+    tags = [{"id": t["id"]} for t in model.get("tags") or [] if t.get("name") == "Meetings"]
+    if not tags or not model.get("feature_image"):
+        raise SystemExit(f"STOP: {MODEL} has no Meetings tag or feature image to copy")
+    bad = 0
+    for slug in slugs:
+        m, path = meta.get(slug), DRAFTS / f"{slug}.html"
+        if not m or not path.exists():
+            print(f"FAIL {slug}: no staged draft"); bad += 1; continue
+        found = g.call("GET", "/posts/", filter=f"slug:{slug}+status:[published,draft,scheduled]", limit=1)["posts"]
+        if found:
+            print(f"SKIP {slug}: a post with this slug is already on Ghost ({found[0]['status']}); not overwritten")
+            continue
+        html = path.read_text()
+        post = {"title": m["title"], "slug": slug, "custom_excerpt": m["excerpt"],
+                "lexical": lexical(html), "status": "published",
+                "published_at": f"{m['date']}T22:00:00.000Z", "visibility": "public",
+                "tags": tags, "feature_image": model["feature_image"],
+                "feature_image_alt": model.get("feature_image_alt"),
+                "feature_image_caption": model.get("feature_image_caption")}
+        if not apply:
+            print(f"DRY {slug}: would publish '{m['title']}' dated {m['date']}, tag Meetings, "
+                  f"{len(html)} chars, no email")
+            continue
+        out = g.call("POST", "/posts/", {"posts": [post]})["posts"][0]
+        live = g.call("GET", f"/posts/{out['id']}/", formats="lexical")["posts"][0]
+        same = norm(html_cards(live.get("lexical") or "")) == norm(html)
+        print(f"{'OK' if same else 'CHECK'} {slug}: {live['status']}, {live.get('url')}, "
+              f"email {'none' if not live.get('email') else 'SENT'}, card {'matches' if same else 'DIFFERS'}")
+        bad += 0 if same and live["status"] == "published" else 1
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    apply = "--apply" in args
+    sys.exit(run([a for a in args if a != "--apply"], apply))
