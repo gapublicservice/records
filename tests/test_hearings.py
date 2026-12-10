@@ -118,3 +118,12 @@ def test_objections_and_answers_are_not_read_as_testimony_or_complaints():
     assert kind_of({"description": "Respondent's Objections to Pre-Filed Testimony and Exhibits"}) == "Response"
     assert kind_of({"description": "AGL's Answer and Defenses to Petitioner's Complaint"}) == "Answer"
     assert kind_of({"description": "Direct Testimony of Jane Doe"}) == "Testimony"
+
+
+class HearingOfficerDecisionFiledAsStaff(unittest.TestCase):
+    def test_decision_is_not_a_party_statement(self):
+        from harvester.hearings import is_party
+        self.assertFalse(is_party({"company": "Staff", "description": "Initial Decision of the Hearing Officer"}))
+        self.assertTrue(is_party({"company": "Georgia Power Company",
+                                  "description": "Appeal of Hearing Officer's Initial Decision"}))
+        self.assertTrue(is_party({"company": "City of Cartersville", "description": "Petitioner's Post-Hearing Brief"}))

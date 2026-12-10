@@ -95,6 +95,11 @@ def is_party(r: dict) -> bool:
         return False
     if co == "Staff" and re.search(r"notice of hearing|scheduling", r.get("description") or "", re.I):
         return False
+    # A hearing officer's decision is sometimes filed under Staff's name (228415, Dec 2026).
+    if re.match(r"\s*(((initial|final|recommended)\s+)?(decision|order|ruling)\b.*\bhearing officer|"
+                r"hearing officer'?s?\s+((initial|recommended)\s+)?(decision|order|ruling))",
+                r.get("description") or "", re.I):
+        return False
     return True
 
 
