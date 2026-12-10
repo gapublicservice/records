@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110821,
+      "bytes": 671067,
+      "fetched": "2026-12-10T19:59:38+00:00",
+      "name": "docket_10473_market_share_report_12102026.zip",
+      "sha256": "5fdf5bf4015de92f0b26e7c3f18ea96ad30f126f42772db3fc16f0529070a34c",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229697/110821.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229697/110821"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "MarketShare Report",
+  "dockets": [
+    10473
+  ],
+  "document_id": 229697,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-10",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229697"
+}

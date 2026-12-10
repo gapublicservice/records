@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110822,
+      "bytes": 75062,
+      "fetched": "2026-12-10T19:59:39+00:00",
+      "name": "Liberty Consent Order - 2027 Traditional Rate Case - Final.docx",
+      "sha256": "d7bd303413843e3f127f477616f97dbbe6711503691e0ffed1d39d45fe2e33fc",
+      "text": "docx",
+      "text_file": "data/text/229/229698/110822.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229698/110822"
+    },
+    {
+      "attachment_id": 110823,
+      "bytes": 2820785,
+      "fetched": "2026-12-10T19:59:51+00:00",
+      "name": "229698.pdf",
+      "sha256": "d00dd1cbb89ece48516a635aa6fb65a9e2e4505e8ae9b2d0342a36836d7fe8f9",
+      "text": "ocr (tesseract; 7 pages)",
+      "text_file": "data/text/229/229698/110823.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229698/110823"
+    }
+  ],
+  "company": "GPSC",
+  "description": "CONSENT ORDER",
+  "dockets": [
+    42959
+  ],
+  "document_id": 229698,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-10",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229698"
+}

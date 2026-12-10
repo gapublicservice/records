@@ -14,9 +14,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 420,
+    "filings": 421,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-11-19",
+    "last_filed": "2026-12-10",
     "laws": {},
     "laws_cited": {
       "46-2A-1": 4
@@ -182,9 +182,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 53,
+    "filings": 54,
     "first_filed": "2022-10-11",
-    "last_filed": "2026-11-10",
+    "last_filed": "2026-12-10",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -2490,6 +2490,26 @@
       "Natural Gas"
     ]
   },
+  "16707": {
+    "committees": [
+      "Telecommunications"
+    ],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-10",
+    "last_filed": "2026-12-10",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": [
+      "Telecommunications"
+    ]
+  },
   "16845": {
     "committees": [
       "Telecommunications"
@@ -3185,9 +3205,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 58,
+    "filings": 59,
     "first_filed": "2022-10-21",
-    "last_filed": "2026-11-16",
+    "last_filed": "2026-12-10",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -12526,16 +12546,16 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 279,
+    "filings": 280,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-07",
+    "last_filed": "2026-12-10",
     "laws": {
-      "Commission powers": 1
+      "Commission powers": 2
     },
     "laws_cited": {
-      "46-2-20": 1,
-      "46-2-23": 1,
-      "46-2-23.1": 1,
+      "46-2-20": 2,
+      "46-2-23": 2,
+      "46-2-23.1": 2,
       "46-4-151": 1
     },
     "proceedings": {
@@ -13137,12 +13157,16 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 128,
+    "filings": 129,
     "first_filed": "2022-09-30",
-    "last_filed": "2026-12-07",
-    "laws": {},
+    "last_filed": "2026-12-10",
+    "laws": {
+      "Commission powers": 1
+    },
     "laws_cited": {
-      "46-2-23.1": 1,
+      "46-2-20": 1,
+      "46-2-23": 1,
+      "46-2-23.1": 2,
       "46-2-26.5": 1
     },
     "proceedings": {
@@ -19537,12 +19561,12 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 57,
+    "filings": 58,
     "first_filed": "2022-12-30",
-    "last_filed": "2026-12-09",
+    "last_filed": "2026-12-10",
     "laws": {},
     "laws_cited": {
-      "46-5-30": 1
+      "46-5-30": 2
     },
     "proceedings": {},
     "regions": {

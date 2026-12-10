@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110826,
+      "bytes": 207144,
+      "fetched": "2026-12-10T20:00:06+00:00",
+      "name": "12-10-2026 Order for Special Energy Committee - Non Docket Disscussion.docx",
+      "sha256": "4298511c1e9afd47b5d3b784cfdf0910dea589a7dd82f10cde7827a2431b4359",
+      "text": "docx",
+      "text_file": "data/text/229/229700/110826.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229700/110826"
+    },
+    {
+      "attachment_id": 110827,
+      "bytes": 384838,
+      "fetched": "2026-12-10T20:00:08+00:00",
+      "name": "229700.pdf",
+      "sha256": "fbbc6ed49f893f4f247b8f3d0ed7a3520ba0060f8e2e762a724ca9b1746a235f",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/229/229700/110827.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229700/110827"
+    }
+  ],
+  "company": "GPSC",
+  "description": "NOTICE OF SPECIAL ENERGY COMMITTEE NON – DOCKET DISCUSSION",
+  "dockets": [
+    1,
+    2
+  ],
+  "document_id": 229700,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-10",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229700"
+}

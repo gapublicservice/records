@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110824,
+      "bytes": 74958,
+      "fetched": "2026-12-10T19:59:52+00:00",
+      "name": "AGL Consent Order - 2027 Traditional Rate Case - Final.docx",
+      "sha256": "f3d58da7ade36787817e7381950e55475474d65d4e0cfb8c07f392ce5d661de8",
+      "text": "docx",
+      "text_file": "data/text/229/229699/110824.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229699/110824"
+    },
+    {
+      "attachment_id": 110825,
+      "bytes": 2744842,
+      "fetched": "2026-12-10T20:00:04+00:00",
+      "name": "229699.pdf",
+      "sha256": "d94a2851478d009514a25af4764541b18c77ad3bd619573563b4b9a6d7569d21",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/229/229699/110825.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229699/110825"
+    }
+  ],
+  "company": "GPSC",
+  "description": "CONSENT ORDER",
+  "dockets": [
+    42315
+  ],
+  "document_id": 229699,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-10",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229699"
+}
