@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110829,
+      "bytes": 245415,
+      "fetched": "2026-12-10T20:26:19+00:00",
+      "name": "Order Overturning Hearing Officer's Discovery Order.docx",
+      "sha256": "14e3a1c4d4b57899612dcb5c90afc19b0f24f08d7329f6d45ff8e2df0d0eb97e",
+      "text": "docx",
+      "text_file": "data/text/229/229702/110829.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229702/110829"
+    },
+    {
+      "attachment_id": 110830,
+      "bytes": 2424288,
+      "fetched": "2026-12-10T20:26:30+00:00",
+      "name": "229702.pdf",
+      "sha256": "e3dc0592f58c374a65ea2bdefb1a777d4629088d5364945a09a8279f803a017b",
+      "text": "ocr (tesseract; 4 pages)",
+      "text_file": "data/text/229/229702/110830.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229702/110830"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER OVERTURNING HEARING OFFICER’S ORDER GRANTING PETITIONER’S ACCESS TO TRADE SECRET INFORMATION",
+  "dockets": [
+    57243
+  ],
+  "document_id": 229702,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-10",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229702"
+}
