@@ -974,11 +974,11 @@ def main() -> int:
         return show_held()
     if a.release:
         return release(a.release.strip())
-    if a.assemblyai_key:
-        return save_aai_key()
     if not in_env() or not os.environ.get("PSC_TRANSCRIPTS_READY"):
         setup()
         return 0
+    if a.assemblyai_key:  # after setup, so the check uses the private Python's certificates
+        return save_aai_key()
     if a.install:
         install()
         say("\nStarting the first run now. Leave this window open, or close it and the "
