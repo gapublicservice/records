@@ -45,9 +45,6 @@ CLIMATE_LINE = ("Public Service believes in the necessity of climate action by a
                 "and society, on an individual and collective basis, and therefore prioritizes coverage "
                 "of proceedings and potential solutions in its weekly newsletter.")
 
-# Corrections contact, shown on the About page only once the Corrections page is on.
-CORRECTIONS_ADDRESS = "paul@gapublicservice.org"
-
 e = html.escape
 
 PSC_FILE = "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/{doc}/{att}"
@@ -1601,7 +1598,6 @@ def build():
 <h2>Who is behind it</h2>
 <p>Public Service Records is edited by Paul Glaze. The editor works for Georgia Conservation Voters, a 501(c)(4), and Georgia Conservation Voters Education Fund, a 501(c)(3), including communications on PSC matters.</p>
 <p>Many of the groups that take part in Commission proceedings, among them conservation, consumer, faith and community groups, work alongside the editor in that other work. None of them funds this record, and none decides what it contains. The record holds every public filing, whoever filed it, and lists each party's stated position with the filing it comes from.</p>
-{f'<p>Spotted an error? Write to {e(CORRECTIONS_ADDRESS)}. The Corrections page explains how fixes are made and lists every one.</p>' if corrections.enabled() else ""}
 <h2>How the record is made</h2>
 <p>The Commission has no single feed of new filings. Every filing has its own numbered page, so each night at 3 AM a program walks the numbers forward, stores what it finds and rechecks recent numbers the Commission fills in late. The code and every stored record are public at <a href="https://github.com/gapublicservice/records">github.com/gapublicservice/records</a>.</p>
 <p>Trade-secret versions of filings are never public and are never stored here. A file is held back when its name, the filing's description, the file's own title or a banner on its first pages marks it as a trade secret or confidential, unless it calls itself the public version; such a file is listed, with a link to the Commission's page, but its text is not kept.</p>
@@ -1609,6 +1605,7 @@ def build():
 <p>Every tag is a written rule applied to what the Commission published, and each carries the rule that set it. <strong>Staff unit and committee</strong> follow the Commission's own 2025 annual report. <strong>Counties</strong> are those a filing's title names. <strong>Disagreement</strong> means a filing's own title objects, opposes, complains, protests, takes exceptions, appeals, asks for rehearing or moves to compel, dismiss or strike. <strong>Law tags</strong>, marked §, mean a filing's title or stored text cites a section of the Georgia Code or a Commission rule by number; <a href="laws.html">how law tags work</a>. <strong>Kind of proceeding</strong>, on docket pages, comes from words in the docket's own title, such as "rate case" or "fuel cost recovery". None of this is a judgment about who is right.</p>
 <h2>How to check a record</h2>
 <p>Every filing links to the Commission's own page. Each stored file carries a SHA-256 fingerprint of the file as downloaded, so anyone can download the original and confirm it is the same. Each Friday five records chosen at random are checked by hand against the Commission's pages, and the result is posted in the record.</p>
+{'<p>If you find a mistake, our <a href="corrections.html">corrections page</a> says how to report it and lists every fix we&#x27;ve made.</p>' if corrections.enabled() else ""}
 <h2>Files and downloads</h2>
 <p>Each filing shows whether the Commission offers a file anyone can download. <strong>Download file</strong> goes straight to the file on the Commission's site; when there are several, the link opens the Commission's page that lists them. When there is nothing to download, the marker says why in general terms: no file was posted, every file listed is marked as a trade secret, or our last attempt to reach the file failed. Hover over the marker, or tap it on a phone, to read the reason. Trade-secret files are never stored here.</p>
 <p>This archive shows what the Commission posted. It does not show that what a filing says is true.</p>"""

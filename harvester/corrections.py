@@ -2,7 +2,9 @@
 
 Policy text: data/reference/corrections-policy.md, written by the editor.
     Plain paragraphs separated by blank lines. A line starting "## " is a
-    heading. The page stays unbuilt while this file is empty or missing.
+    heading. A paragraph may open with a bold lead, **like this:**, and an
+    email address becomes a mail link. The first paragraph is the page's lede.
+    The page stays unbuilt while this file is empty or missing.
 Correction log: data/reference/corrections.json, a list of entries, newest
     shown first:
     {"date": "2026-12-03",            # when the correction went up
@@ -23,7 +25,8 @@ import re
 
 from .run import DATA
 
-ON = False
+ON = True
+ADDRESS = "corrections@gapublicservice.org"
 POLICY = DATA / "reference" / "corrections-policy.md"
 LOG = DATA / "reference" / "corrections.json"
 FIELDS = ("date", "page", "wrong", "changed")
@@ -49,16 +52,31 @@ def load_log() -> list[dict]:
     return sorted(rows, key=lambda r: r["date"], reverse=True)
 
 
+EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+
+
+def _inline(text: str) -> str:
+    """Escape a paragraph, then turn **bold** into strong and addresses into mail links."""
+    t = html.escape(" ".join(text.split()))
+    t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+    return EMAIL.sub(lambda m: f'<a href="mailto:{m.group(0)}">{m.group(0)}</a>', t)
+
+
 def _policy_html(text: str) -> str:
-    e = html.escape
     out = []
     for block in re.split(r"\n\s*\n", text):
         b = block.strip()
         if b.startswith("## "):
-            out.append(f"<h3>{e(b[3:].strip())}</h3>")
+            out.append(f"<h3>{html.escape(b[3:].strip())}</h3>")
         elif b:
-            out.append(f"<p>{e(' '.join(b.split()))}</p>")
+            cls = ' class="lede"' if not out else ""
+            out.append(f"<p{cls}>{_inline(b)}</p>")
     return "\n".join(out)
+
+
+def _when(d: str) -> str:
+    x = dt.date.fromisoformat(d)
+    return f"{x:%b} {x.day}, {x.year}"
 
 
 def _page_link(p: str) -> str:
@@ -72,20 +90,18 @@ def body(rows: list[dict] | None = None, policy: str | None = None) -> str:
     rows = load_log() if rows is None else rows
     policy = policy_text() if policy is None else policy
     if rows:
-        trs = "".join(f'<tr><td class="mono">{e(r["date"])}</td><td>{_page_link(r["page"])}</td>'
+        trs = "".join(f'<tr><td class="mono">{e(_when(r["date"]))}</td><td>{_page_link(r["page"])}</td>'
                       f'<td>{e(r["wrong"])}</td><td>{e(r["changed"])}</td></tr>' for r in rows)
-        log = (f'<table class="wide"><thead><tr><th>Date</th><th>Page</th><th>What was wrong</th>'
-               f'<th>What changed</th></tr></thead><tbody>{trs}</tbody></table>')
+        log = (f'<table class="wide"><thead><tr><th>Date fixed</th><th>Page</th><th>What was wrong</th>'
+               f'<th>What it says now</th></tr></thead><tbody>{trs}</tbody></table>')
     else:
-        log = '<p class="muted">No corrections yet.</p>'
+        log = (f'<p class="muted">No corrections yet. If you spot a mistake, tell us at '
+               f'<a href="mailto:{ADDRESS}">{ADDRESS}</a>.</p>')
     return f"""<div class="kicker">Corrections</div>
 <h1>Corrections</h1>
 <section id="policy">
-<h2>Our corrections policy</h2>
 {_policy_html(policy)}
 </section>
 <section id="log">
-<h2>Correction log</h2>
-<p>Every correction to this site, newest first. The full history of every change is also public in the <a href="https://github.com/gapublicservice/records/commits/main">record's change history</a>.</p>
 {log}
 </section>"""
