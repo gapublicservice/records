@@ -243,6 +243,20 @@ def map_html(lists: list[dict], e=html.escape, reg: dict | None = None) -> str:
     except (OSError, ValueError):
         return ""
     ps, left_off = pins(lists, geo)
+    off_groups = []
+    for lst in lists:
+        names = [x["name"] for x in lst["projects"] if not [c for c in x.get("counties", []) if c in geo["counties"]]]
+        if names:
+            off_groups.append((lst["layer"], names))
+    off_list = ""
+    if off_groups:
+        off_list = (f'<h3 id="rm-off">Not on the map yet ({left_off})</h3>'
+                    '<p class="muted">These have no county named in their source yet, so they have no pin. '
+                    'Each one is listed with its source <a href="#unplaced">in the table below</a>.</p>'
+                    '<div class="rm-off">' + "".join(
+                        f'<div><div class="rm-k">{e(layer)} ({len(names)})</div><ul>'
+                        + "".join(f"<li>{e(nm)}</li>" for nm in names) + "</ul></div>"
+                        for layer, names in off_groups) + "</div>")
     vb = " ".join(str(v) for v in geo["viewBox"])
     county_paths = "".join(f'<path data-c="{e(n, quote=True)}" d="{c["d"]}"><title>{e(n)} County</title></path>'
                            for n, c in geo["counties"].items())
@@ -331,12 +345,15 @@ def map_html(lists: list[dict], e=html.escape, reg: dict | None = None) -> str:
 <g class="pins">{"".join(pmarks)}{"".join(marks)}</g></svg>
 {"".join(boxes)}</div>
 <p class="muted rm-src">Thick lines are the borders of Georgia's 12 regional commissions. County shapes: {e(geo["source"])}. The pins are rebuilt from the project lists below at every build, so a new project appears here when it is added to a list.{' The plants are rebuilt from each new edition of EIA&#39;s generator list.' if pls else ''}</p>
+{off_list}
 </div>
 <style>
 .rm{{margin:20px 0 28px}}
 .rm-key{{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;margin:0 0 10px;color:var(--muted)}}
 .rm-key span{{display:inline-flex;align-items:center;gap:6px}}
 .rm-key b{{font-weight:600;color:var(--ink);min-width:7.5em}}
+.rm-off{{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px 28px;margin:8px 0 0}}
+.rm-off ul{{margin:4px 0 0;padding-left:1.1em;font-size:14px}} .rm-off li{{margin:2px 0}}
 .rm-key i{{display:inline-block;width:11px;height:11px;border:1.5px solid var(--ink);background:var(--amber)}}
 .rm-key i.kc{{border-radius:50%}} .rm-key i.kd{{transform:rotate(45deg);width:9px;height:9px}}
 .rm-key i.half{{background:linear-gradient(0deg,var(--amber) 50%,var(--paper) 50%)}} .rm-key i.open{{background:var(--paper)}}
