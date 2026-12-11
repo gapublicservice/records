@@ -312,3 +312,27 @@ class MacScriptDoOne(unittest.TestCase):
             tr, used = self._run(tm, "hearing", key, cloud_fails=False)
             self.assertNotIn("cloud", used)
             self.assertEqual(tr["model"], "faster-whisper small.en")
+
+
+class MacScriptRedo(unittest.TestCase):
+    def test_redo_once_and_only_full_videos(self):
+        tm = _mac_script()
+        vids = {"2026-04-07-session": 5400, "2026-05-05-session": 157}
+        done = []
+        find = lambda since, skip, quiet=False: [
+            {"id": mid, "date": mid[:10], "kind": "session", "title": mid, "length": n, "url": "u", "others": []}
+            for mid, n in vids.items() if mid[:10] == since]
+
+        def do_one(m, *a):
+            (tm.OUT / m["id"]).mkdir(parents=True, exist_ok=True)
+            done.append(m["id"])
+
+        with tempfile.TemporaryDirectory() as out, mock.patch.object(tm, "OUT", Path(out)), \
+                mock.patch.object(tm, "find", side_effect=find), mock.patch.object(tm, "do_one", side_effect=do_one), \
+                mock.patch.object(tm, "send", return_value=True) as send, mock.patch.object(tm, "notify"):
+            tm.redo_pending(None, None, "small.en", lambda m: None)
+            self.assertEqual(done, [])  # nothing without a GitHub key
+            tm.redo_pending("k", None, "small.en", lambda m: None)
+            tm.redo_pending("k", None, "small.en", lambda m: None)
+        self.assertEqual(done, ["2026-04-07-session"])  # once, and not the 157-second one
+        self.assertTrue(send.call_args.kwargs["release"])

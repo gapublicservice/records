@@ -936,6 +936,31 @@ def release(mid: str) -> int:
     return 1
 
 
+# Meetings first made from a short false-start video, to make again once from the full one
+# (Paul, Dec 11, 2026: "Redo both"). A scheduled run does one of these only when no new
+# meeting is waiting, and marks it done on this Mac so it never repeats.
+REDO = ["2026-04-07-session", "2026-05-05-session"]
+REDO_MIN = 600  # the full video must be at least ten minutes, or it is left alone
+
+
+def redo_pending(key: str | None, model, model_name: str, cloud_for) -> None:
+    if not key:
+        return
+    for mid in REDO:
+        mark = OUT / mid / ".redone"
+        if mark.exists():
+            continue
+        m = next((t for t in find(mid[:10], set(), quiet=True) if t["id"] == mid), None)
+        if not m or m["length"] < REDO_MIN:
+            say(f"Not redoing {mid}: no video of ten minutes or more found.")
+            continue
+        say(f"Making {mid} again from its full video ({clock(m['length'])}).")
+        do_one(m, model, model_name, cloud_for(m))
+        if send(mid, key, release=True, what="Redone transcript of"):
+            mark.write_text(now() + "\n")
+            notify(f"Redone transcript of {m['title']} sent to Records.")
+
+
 def redo(mid: str, key: str | None, model, model_name: str, cloud_for) -> int:
     """Make one meeting's transcript again from its longest video and send it to Records in
     place of the copy there (for a meeting first done from a short false-start video)."""
@@ -1021,6 +1046,11 @@ def main() -> int:
     waiting = sorted(made_here - have)
     if a.limit:
         todo = todo[:a.limit]
+    if not todo:
+        try:
+            redo_pending(key, model, a.model, cloud_for)
+        except (Exception, SystemExit) as err:
+            say(f"Couldn't redo the older meetings this run ({err}).")
     if not todo and not waiting:
         say("Records already has every meeting and hearing. Nothing to do.")
         return 0
