@@ -1801,12 +1801,12 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 655,
+    "filings": 656,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-12-08",
+    "last_filed": "2026-12-11",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 1
+      "10-1-761": 2
     },
     "proceedings": {
       "Rulemaking": "the docket's title says \"Rulemaking\""
@@ -3402,19 +3402,25 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Cobb": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 115,
+    "filings": 116,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-12-07",
+    "last_filed": "2026-12-11",
     "laws": {},
-    "laws_cited": {},
+    "laws_cited": {
+      "10-1-761": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
     "units": [
       "Natural Gas"
     ]
@@ -4270,9 +4276,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 90,
+    "filings": 91,
     "first_filed": "2022-09-28",
-    "last_filed": "2026-11-12",
+    "last_filed": "2026-12-11",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -6200,9 +6206,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 731,
+    "filings": 732,
     "first_filed": "2022-04-13",
-    "last_filed": "2026-12-08",
+    "last_filed": "2026-12-11",
     "laws": {
       "Telecommunications rules": 1
     },
@@ -11466,9 +11472,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 90,
+    "filings": 91,
     "first_filed": "2022-09-28",
-    "last_filed": "2026-11-25",
+    "last_filed": "2026-12-11",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -26362,9 +26368,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 70,
+    "filings": 71,
     "first_filed": "2023-05-23",
-    "last_filed": "2026-11-12",
+    "last_filed": "2026-12-11",
     "laws": {
       "Gas rules": 3
     },

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110842,
+      "bytes": 544179,
+      "fetched": "2026-12-11T18:15:08+00:00",
+      "name": "pd_-_48th_set_of_drs.zip",
+      "sha256": "a9ea3dc5ac58be5d6f84eeb5e1ce364a0162bfd20d1eb483ce4fca9af4d64494",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229709/110842.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229709/110842"
+    }
+  ],
+  "company": "Gas South, LLC",
+  "description": "Gas South Answers to 48th Set of DRs",
+  "dockets": [
+    21109
+  ],
+  "document_id": 229709,
+  "filed_date": "2026-12-11",
+  "harvested": "2026-12-11",
+  "received_date": "2026-12-11",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229709"
+}
