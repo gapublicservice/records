@@ -362,9 +362,10 @@ class MacScriptRedo(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as out, mock.patch.object(tm, "OUT", Path(out)), \
                 mock.patch.object(tm, "find", side_effect=vids), mock.patch.object(tm, "do_one", side_effect=do_one), \
-                mock.patch.object(tm, "send", return_value=True), mock.patch.object(tm, "notify"):
+                mock.patch.object(tm, "send", return_value=True), mock.patch.object(tm, "notify"), \
+                mock.patch.object(tm, "REDO_BATCH", 6):
             tm.redo_pending("k", None, "small.en", "aai", have)
-            self.assertEqual(done, sorted(have, reverse=True)[:tm.REDO_BATCH])
+            self.assertEqual(done, sorted(have, reverse=True)[:6])
             fail["on"] = "2026-03-01-session"
             tm.redo_pending("k", None, "small.en", "aai", have)
             self.assertEqual(done[-1], "2026-04-01-session")  # stopped at the failure
