@@ -151,3 +151,164 @@ class HearingHold(unittest.TestCase):
                     self.assertEqual(meetings.take(z, replace=replace), want, name)
                 got = json.loads((tmp / "meetings" / mid / "transcript.json").read_text())
                 self.assertEqual(got["segments"][-1]["text"], "This part is confidential.")
+
+
+def _mac_script():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("tm", Path(__file__).parent.parent / "tools/transcribe_meetings.py")
+    tm = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(tm)
+    return tm
+
+
+class MacScriptQuality(unittest.TestCase):
+    def setUp(self):
+        self.tm = _mac_script()
+
+    def test_collapse_loops_keeps_votes(self):
+        seg = lambda i, t: {"start": float(i), "end": float(i + 1), "text": t}
+        segs = ([seg(0, "Call to order.")] + [seg(1 + i, "Yeah.") for i in range(18)]
+                + [seg(30 + i, "Aye.") for i in range(5)]
+                + [seg(40 + i, "what happens to the customer?") for i in range(3)]
+                + [seg(50 + i, "Okay.") for i in range(2)])
+        out = [s["text"] for s in self.tm.collapse_loops(segs)]
+        self.assertEqual(out, ["Call to order.", "Yeah.", "Aye.", "Aye.", "Aye.", "Aye.", "Aye.",
+                               "what happens to the customer?", "Okay.", "Okay."])
+
+    def test_terms_are_short_and_public(self):
+        self.assertLessEqual(len(self.tm.TERMS), 60)
+        self.assertTrue(all(1 <= len(t.split()) <= 6 for t in self.tm.TERMS))
+
+    def test_split_utterance(self):
+        words = [{"text": w, "start": i * 1000, "end": i * 1000 + 900}
+                 for i, w in enumerate("Good morning. I call this meeting to order today.".split())]
+        out = self.tm.split_utterance({"speaker": "A", "start": 0, "end": 8900, "words": words, "text": "x"})
+        self.assertEqual([s["text"] for s in out], ["Good morning. I call this meeting to order today."])
+        self.assertEqual(out[0]["speaker"], "A")
+        long = [{"text": "word", "start": i * 1000, "end": i * 1000 + 900} for i in range(70)]
+        out = self.tm.split_utterance({"speaker": "B", "start": 0, "end": 69900, "words": long})
+        self.assertTrue(all(s["end"] - s["start"] <= 31 for s in out))
+        self.assertEqual(sum(len(s["text"].split()) for s in out), 70)
+
+    def test_find_takes_longest_video(self):
+        lines = "\n".join(json.dumps(v) for v in [
+            {"id": "aaaaaaaaaaa", "title": "PSC Administrative Session 4/7/2026", "duration": 61},
+            {"id": "bbbbbbbbbbb", "title": "PSC Administrative Session 4/7/2026", "duration": 5400},
+            {"id": "ccccccccccc", "title": "PSC Committee Hearings - 4/2/2026", "duration": 3000}])
+        with mock.patch.object(self.tm, "yt_dlp", return_value=lines):
+            got = self.tm.find("2026-01-01", set(), quiet=True)
+        by = {t["id"]: t for t in got}
+        self.assertEqual(by["2026-04-07-session"]["url"], "https://www.youtube.com/watch?v=bbbbbbbbbbb")
+        self.assertEqual(by["2026-04-07-session"]["others"], ["https://www.youtube.com/watch?v=aaaaaaaaaaa"])
+        self.assertEqual(len(got), 2)
+
+    def test_schedule_plist_parses(self):
+        import plistlib
+        text = self.tm.PLIST_TEXT.format(label="x", runner="/r.sh", log="/l", times=self.tm.plist_times())
+        times = plistlib.loads(text.encode())["StartCalendarInterval"]
+        self.assertEqual(len(times), 5 * 10 + 2 * 3)
+        self.assertIn({"Weekday": 2, "Hour": 11, "Minute": 0}, times)
+        self.assertIn({"Weekday": 6, "Hour": 15, "Minute": 0}, times)
+
+    def test_cloud_segments_and_delete(self):
+        calls = []
+        done = {"status": "completed", "utterances": [
+            {"speaker": "A", "start": 0, "end": 2000, "text": "Good morning.",
+             "words": [{"text": "Good", "start": 0, "end": 900}, {"text": "morning.", "start": 1000, "end": 2000}]},
+            {"speaker": "B", "start": 2500, "end": 4000, "text": "Thank you.", "words": []}]}
+
+        def fake(method, path, key, **kw):
+            calls.append((method, path))
+            return {"/v2/upload": {"upload_url": "https://cdn.example/u"},
+                    "/v2/transcript": {"id": "t1"}}.get(path, done if method == "GET" else {})
+
+        with tempfile.NamedTemporaryFile(suffix=".m4a") as f, \
+                mock.patch.object(self.tm, "aai", side_effect=fake), mock.patch("time.sleep"):
+            segs = self.tm.cloud_segments(Path(f.name), "k")
+        self.assertEqual([(s["speaker"], s["text"]) for s in segs], [("A", "Good morning."), ("B", "Thank you.")])
+        self.assertEqual(calls[-1], ("DELETE", "/v2/transcript/t1"))
+
+    def test_cloud_failure_still_deletes(self):
+        calls = []
+
+        def fake(method, path, key, **kw):
+            calls.append((method, path))
+            if path == "/v2/upload":
+                return {"upload_url": "u"}
+            if path == "/v2/transcript":
+                return {"id": "t2"}
+            return {"status": "error", "error": "no credit"} if method == "GET" else {}
+
+        with tempfile.NamedTemporaryFile(suffix=".m4a") as f, \
+                mock.patch.object(self.tm, "aai", side_effect=fake), mock.patch("time.sleep"):
+            with self.assertRaises(self.tm.CloudFailed):
+                self.tm.cloud_segments(Path(f.name), "k")
+        self.assertIn(("DELETE", "/v2/transcript/t2"), calls)
+
+    def test_records_drops_speaker_letters_for_now(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            meta, tr = _meeting("2026-11-17-session", "PSC Administrative Session 11-17-2026")
+            tr["model"] = "AssemblyAI assemblyai-stt-3-7"
+            tr["segments"] = [{"start": 0, "end": 2, "text": "Call to order.", "speaker": "A"}]
+            z = tmp / "t.zip"
+            with zipfile.ZipFile(z, "w") as zf:
+                zf.writestr(f"meetings/{meta['id']}/meta.json", json.dumps(meta))
+                zf.writestr(f"meetings/{meta['id']}/transcript.json", json.dumps(tr))
+            with mock.patch.object(meetings, "MEETINGS", tmp / "meetings"):
+                self.assertEqual(meetings.take(z), [meta["id"]])
+            got = json.loads((tmp / "meetings" / meta["id"] / "transcript.json").read_text())
+            self.assertEqual(got["segments"], [{"start": 0, "end": 2, "text": "Call to order."}])
+
+
+class MacScriptDoOne(unittest.TestCase):
+    def _run(self, tm, kind, cloud_key, cloud_fails):
+        from types import SimpleNamespace as NS
+        mid = {"session": "2026-12-10-session", "hearing": "2026-12-09-hearing-57243"}[kind]
+        m = {"id": mid, "date": mid[:10], "kind": kind, "title": "t", "url": "https://www.youtube.com/watch?v=abcdefghijk"}
+        used = {}
+
+        def fake_dl(*args, **kw):
+            out = Path(args[args.index("-o") + 1].replace("%(ext)s", "m4a"))
+            out.write_bytes(b"sound")
+            out.with_name(f"{mid}.info.json").write_text(json.dumps({"duration": 30, "title": "t"}))
+
+        class Model:
+            def transcribe(self, audio, **kw):
+                used["local"] = kw
+                if "hotwords" in kw:
+                    raise TypeError("old version")
+                segs = [NS(start=i * 1.0, end=i + 1.0, text=" Yeah.") for i in range(9)]
+                return iter(segs), NS(language="en")
+
+        def fake_cloud(audio, key):
+            used["cloud"] = True
+            if cloud_fails:
+                raise tm.CloudFailed("AssemblyAI said 401")
+            return [{"start": 0.0, "end": 2.0, "text": "Good morning.", "speaker": "A"}]
+
+        with tempfile.TemporaryDirectory() as out, mock.patch.object(tm, "OUT", Path(out)), \
+                mock.patch.object(tm, "yt_dlp", side_effect=fake_dl), mock.patch.object(tm, "decode", return_value=None), \
+                mock.patch.object(tm, "cloud_segments", side_effect=fake_cloud), mock.patch.object(tm, "notify"):
+            tm.do_one(m, lambda: Model(), "small.en", cloud_key)
+            tr = json.loads((Path(out) / mid / "transcript.json").read_text())
+        return tr, used
+
+    def test_cloud_used_then_local_fallback(self):
+        tm = _mac_script()
+        tr, used = self._run(tm, "session", "k", cloud_fails=False)
+        self.assertEqual(tr["model"], "AssemblyAI assemblyai-stt-3-7")
+        self.assertEqual(tr["segments"][0]["speaker"], "A")
+        self.assertNotIn("local", used)
+        tr, used = self._run(tm, "session", "k", cloud_fails=True)
+        self.assertTrue(used["cloud"])
+        self.assertEqual(tr["model"], "faster-whisper small.en")
+        self.assertEqual([s["text"] for s in tr["segments"]], ["Yeah."])  # the loop collapsed
+        self.assertFalse(used["local"]["condition_on_previous_text"])
+
+    def test_no_key_stays_local(self):
+        tm = _mac_script()
+        for key in (None, "k"):  # a hearing stays local even with a key
+            tr, used = self._run(tm, "hearing", key, cloud_fails=False)
+            self.assertNotIn("cloud", used)
+            self.assertEqual(tr["model"], "faster-whisper small.en")

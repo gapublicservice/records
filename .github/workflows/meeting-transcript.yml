@@ -36,7 +36,8 @@ jobs:
           [ ${#zips[@]} -gt 0 ] || { echo "Inbox is empty."; exit 0; }
           for z in "${zips[@]}"; do
             echo "== $z"
-            # A *.release.zip puts back passages held from a hearing transcript, so it
+            # A *.release.zip puts back passages held from a hearing transcript, or is a
+            # transcript made again from a better video (--redo), so it
             # replaces the copy Records already has. Every other zip only adds.
             if [[ "$z" == *.release.zip ]]; then
               python -m harvester.meetings take --replace "$z"

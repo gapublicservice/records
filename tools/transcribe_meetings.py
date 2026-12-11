@@ -24,22 +24,31 @@ To make it automatic on a Mac:
     python3 transcribe_meetings.py --install
 
 That saves a GitHub key you make (it goes into your Mac's Keychain, never into
-the chat), and sets the Mac to run this every day at 1 PM, 3 PM and 7 PM while it is
-on. Each run fetches the newest copy of this script from the Records
-repository, transcribes any new meeting, and sends each transcript to the
-Records inbox on GitHub, where it is checked and published. A notice pops up
+the chat), and sets the Mac to run this every hour from 11 AM to 8 PM on weekdays,
+when the Commission meets, and at 1 PM, 3 PM and 7 PM on weekends, while it is on.
+Each run fetches the newest copy of this script from the Records repository,
+transcribes any new meeting, and sends each transcript to the Records inbox on GitHub, where it is checked and published. A notice pops up
 when one is sent. Undo it all with --uninstall.
 
 Options:
     --limit 2          do at most this many meetings this run
     --since 2026-10-01 skip meetings before this day
     --model small.en   speech-to-text model (medium.en is more accurate, slower)
+    --redo ID          make one meeting's transcript again and replace the copy on Records
+    --assemblyai-key   save an AssemblyAI key in the Keychain (see below)
     --held             show passages held back from hearing transcripts
     --release ID       put one hearing's held passages back on Records, after reading them
 
 Hearing transcripts hold back any passage near words like "trade secret", "closed
 session" or "clear the room". The held text stays on this computer; Records gets
 "[Passage held for review]" in its place until it is released.
+
+With an AssemblyAI key saved (--assemblyai-key), new committee meetings, sessions,
+forums and special sessions from the last 30 days are sent to AssemblyAI, which
+names speakers (Speaker A, B, ...) and makes far fewer mistakes, in minutes rather
+than hours. Hearings never go to AssemblyAI, so a held passage never leaves this
+computer. If AssemblyAI fails or the credit runs out, the meeting is done here as
+before. The transcript is deleted from AssemblyAI once it is back.
 
 It reads YouTube and the public Records repository on GitHub. Without the key
 it uploads nothing and writes files only in ~/.psc-transcripts and the zips it
@@ -74,6 +83,20 @@ DONE_URL = f"https://api.github.com/repos/{REPO}/contents/data/meetings"
 INBOX_URL = f"https://api.github.com/repos/{REPO}/contents/inbox/transcripts"
 SCRIPT_URL = f"https://raw.githubusercontent.com/{REPO}/main/tools/transcribe_meetings.py"
 KEY_SERVICE, KEY_ACCOUNT = "psc-transcripts-github", "records"
+AAI_SERVICE, AAI_ACCOUNT = "psc-transcripts-assemblyai", "records"
+AAI_URL = "https://api.assemblyai.com"
+AAI_MODEL = "assemblyai-stt-3-7"
+CLOUD_DAYS = 30  # AssemblyAI only takes meetings from the last 30 days, so a backfill never spends credit
+# Names and words the speech-to-text often gets wrong, given to it as hints. Public officials,
+# Commission Staff, companies and program words only: never private parties or their counsel.
+TERMS = ["Georgia Public Service Commission", "Chairman Shaw", "Commissioner McDonald",
+         "Commissioner Hubbard", "Commissioner Johnson", "Commissioner Wise", "Shelia Edwards",
+         "Commissioner Pridemore", "Commissioner Echols", "Reece McAlister", "Sallie Tanner",
+         "Tom Bond", "Rob Trokey", "Ben Deitchman", "John Kaduk", "Nancy Tyer", "Tony Wackerly",
+         "Michelle Thebert", "Irma Ormeno", "Ruth Somuah", "Tonika Starks", "Georgia Power",
+         "Atlanta Gas Light", "Southern Company Gas", "Sequent", "SCANA", "Liberty Utilities",
+         "VoltaGrid", "Plant Vogtle", "Oglethorpe Power", "MEAG", "IRP", "GUFPA", "Rule NISI",
+         "docket", "intervenor", "stipulation", "tariff", "megawatts"]
 LABEL = "org.gapublicservice.psc-transcripts"
 PLIST = Path.home() / "Library" / "LaunchAgents" / f"{LABEL}.plist"
 LOG = HOME / "log.txt"
@@ -355,7 +378,7 @@ def find(since: str, skip: set[str], end: str | None = None, quiet: bool = False
     undated = [v["id"] for v in vids if v.get("id") and not meeting_of(v.get("title") or "")
                and kind_of(v.get("title") or "") == "hearing"]
     days = stream_dates(undated) if undated else {}
-    todo, seen, odd = [], set(), []
+    todo, seen, odd = [], {}, []
     for v in vids:
         title = v.get("title") or ""
         mid = meeting_id(title, days.get(v.get("id")))
@@ -365,11 +388,28 @@ def find(since: str, skip: set[str], end: str | None = None, quiet: bool = False
         if v.get("live_status") in ("is_live", "is_upcoming"):
             continue
         date, kind = mid[:10], mid[11:].split("-")[0]
-        if date < since or mid in skip or mid in seen:
+        if date < since or mid in skip:
             continue
-        seen.add(mid)
-        todo.append({"id": mid, "date": date, "kind": kind, "title": title,
-                     "url": f"https://www.youtube.com/watch?v={v['id']}"})
+        # A meeting can have more than one video with the same title, when a stream stopped
+        # and started again (April 7 and May 5, 2026 each have a one- or two-minute false
+        # start). Take the longest one.
+        item = {"id": mid, "date": date, "kind": kind, "title": title, "length": v.get("duration") or 0,
+                "url": f"https://www.youtube.com/watch?v={v['id']}", "others": []}
+        if mid in seen:
+            have = seen[mid]
+            if item["length"] > have["length"]:
+                item["others"] = have["others"] + [have["url"]]
+                todo[todo.index(have)] = item
+                seen[mid] = item
+            else:
+                have["others"].append(item["url"])
+            continue
+        seen[mid] = item
+        todo.append(item)
+    for t in todo:
+        if t["others"] and not quiet:
+            say(f"{t['id']} has {len(t['others']) + 1} videos with that title; using the longest "
+                f"({clock(t['length'])}). The others: " + ", ".join(t["others"]))
     if odd and end == "5000" and not quiet:
         say(f"{len(odd)} video(s) on the channel don't look like a meeting or hearing by title "
             "and were skipped. A few of them:")
@@ -453,7 +493,128 @@ def hold(segs: list[dict]) -> tuple[list[dict], list[dict]]:
     return out, runs
 
 
-def do_one(m: dict, model, model_name: str) -> None:
+def collapse_loops(segs: list[dict]) -> list[dict]:
+    """Speech-to-text sometimes gets stuck and writes one line over and over ("Yeah." 18
+    times, one a second). Keep the first of a run of identical lines when the run is six or
+    more, or three or more of a line four words or longer. A real vote's "Aye." repeats at
+    most five times, so it stays."""
+    out, i = [], 0
+    while i < len(segs):
+        key = segs[i]["text"].strip().lower()
+        j = i
+        while j + 1 < len(segs) and segs[j + 1]["text"].strip().lower() == key:
+            j += 1
+        n = j - i + 1
+        if n >= 6 or (n >= 3 and len(key.split()) >= 4):
+            out.append(segs[i])
+        else:
+            out.extend(segs[i:j + 1])
+        i = j + 1
+    return out
+
+
+def local_segments(audio: Path, model, dur: float) -> tuple[list[dict], str]:
+    """(lines, language) from the speech-to-text model on this computer."""
+    opts = dict(vad_filter=True, beam_size=5, condition_on_previous_text=False)
+    try:
+        segments, info = model.transcribe(decode(audio), hotwords=", ".join(TERMS), **opts)
+    except TypeError:  # an older faster-whisper without hotwords
+        segments, info = model.transcribe(decode(audio), **opts)
+    segs, last = [], -300.0
+    for s in segments:
+        if s.text.strip():
+            segs.append({"start": round(s.start, 1), "end": round(s.end, 1), "text": s.text.strip()})
+        if s.start - last >= 300:
+            last = s.start
+            say(f"  {clock(s.start)} of {clock(dur)}")
+    return segs, info.language
+
+
+class CloudFailed(Exception):
+    """AssemblyAI didn't make the transcript. The meeting is done on this computer instead."""
+
+
+def aai(method: str, path: str, key: str, body=None, raw=None, size: int = 0) -> dict:
+    headers = {"authorization": key, "User-Agent": "psc-transcripts"}
+    data = None
+    if raw is not None:
+        data, headers["Content-Type"], headers["Content-Length"] = raw, "application/octet-stream", str(size)
+    elif body is not None:
+        data, headers["Content-Type"] = json.dumps(body).encode(), "application/json"
+    req = urllib.request.Request(AAI_URL + path, method=method, data=data, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=600, context=_ctx()) as r:
+            txt = r.read()
+            return json.loads(txt) if txt else {}
+    except urllib.error.HTTPError as err:
+        try:
+            msg = json.load(err).get("error") or ""
+        except Exception:
+            msg = ""
+        raise CloudFailed(f"AssemblyAI said {err.code} {msg}".strip())
+    except (urllib.error.URLError, OSError, ValueError) as err:
+        raise CloudFailed(f"couldn't reach AssemblyAI ({err})")
+
+
+def split_utterance(u: dict) -> list[dict]:
+    """One speaker's turn as lines of about a sentence, at most 30 seconds each."""
+    who = str(u.get("speaker") or "")
+    words = u.get("words") or []
+    if not words:
+        return [{"start": round(u["start"] / 1000, 1), "end": round(u["end"] / 1000, 1),
+                 "text": (u.get("text") or "").strip(), "speaker": who}]
+    out, cur = [], []
+    for w in words:
+        cur.append(w)
+        long = (w["end"] - cur[0]["start"]) / 1000
+        if (w["text"].endswith((".", "?", "!")) and long >= 6) or long >= 30:
+            out.append(cur)
+            cur = []
+    if cur:
+        out.append(cur)
+    return [{"start": round(c[0]["start"] / 1000, 1), "end": round(c[-1]["end"] / 1000, 1),
+             "text": " ".join(w["text"] for w in c).strip(), "speaker": who} for c in out]
+
+
+def cloud_segments(audio: Path, key: str) -> list[dict]:
+    """Lines with speaker letters from AssemblyAI. Raises CloudFailed."""
+    import time
+    say("Sending the sound to AssemblyAI.")
+    with audio.open("rb") as f:
+        url = aai("POST", "/v2/upload", key, raw=f, size=audio.stat().st_size).get("upload_url")
+    if not url:
+        raise CloudFailed("AssemblyAI didn't take the upload")
+    job = aai("POST", "/v2/transcript", key, body={
+        "audio_url": url, "speech_models": [AAI_MODEL], "speaker_labels": True,
+        "keyterms_prompt": TERMS})
+    tid = job.get("id")
+    if not tid:
+        raise CloudFailed("AssemblyAI didn't start the transcript")
+    try:
+        start = time.time()
+        while True:
+            time.sleep(10)
+            r = aai("GET", f"/v2/transcript/{tid}", key)
+            if r.get("status") == "completed":
+                break
+            if r.get("status") == "error":
+                raise CloudFailed(f"AssemblyAI said: {r.get('error') or 'error'}")
+            if time.time() - start > 3 * 3600:
+                raise CloudFailed("AssemblyAI took more than three hours")
+        segs = [s for u in (r.get("utterances") or []) for s in split_utterance(u) if s["text"]]
+        if not segs:
+            raise CloudFailed("AssemblyAI sent back no text")
+        say(f"AssemblyAI finished: {len(segs)} lines, "
+            f"{len({s['speaker'] for s in segs})} speaker(s).")
+        return segs
+    finally:
+        try:  # don't leave a copy of the transcript with AssemblyAI
+            aai("DELETE", f"/v2/transcript/{tid}", key)
+        except CloudFailed:
+            say("(Couldn't delete the transcript from AssemblyAI; it may stay there.)")
+
+
+def do_one(m: dict, model, model_name: str, cloud_key: str | None = None) -> None:
     with tempfile.TemporaryDirectory(prefix="psc-audio-") as tmp:
         work = Path(tmp)
         say(f"Downloading the sound of {m['title']}.")
@@ -471,19 +632,21 @@ def do_one(m: dict, model, model_name: str) -> None:
                 "source_page": info.get("webpage_url") or m["url"], "title": info.get("title"),
                 "duration": info.get("duration"), "audio_file": audio.name,
                 "audio_sha256": sha256(audio), "pulled": now(), "made_with": "tools/transcribe_meetings.py"}
-        say(f"Transcribing {clock(dur)} of sound. It prints a time mark every few minutes.")
-        segments, lang = model.transcribe(decode(audio), vad_filter=True, beam_size=5)
-        segs, last = [], -300.0
-        for s in segments:
-            if s.text.strip():
-                segs.append({"start": round(s.start, 1), "end": round(s.end, 1), "text": s.text.strip()})
-            if s.start - last >= 300:
-                last = s.start
-                say(f"  {clock(s.start)} of {clock(dur)}")
+        segs, made_by, lang = None, f"faster-whisper {model_name}", "en"
+        if cloud_key and m["kind"] != "hearing":  # a hearing's sound never leaves this computer
+            try:
+                segs, made_by = cloud_segments(audio, cloud_key), f"AssemblyAI {AAI_MODEL}"
+            except CloudFailed as err:
+                say(f"{err}. Doing it on this computer instead.")
+                notify(f"AssemblyAI failed for {m['id']} ({err}); doing it on this Mac.")
+        if segs is None:
+            say(f"Transcribing {clock(dur)} of sound. It prints a time mark every few minutes.")
+            segs, lang = local_segments(audio, model(), dur)
+        segs = collapse_loops(segs)
         held = []
         if m["kind"] == "hearing":
             segs, held = hold(segs)
-        rec = {"id": m["id"], "model": f"faster-whisper {model_name}", "language": lang.language,
+        rec = {"id": m["id"], "model": made_by, "language": lang,
                "made": now(), "note": NOTE, "segments": segs}
         d = OUT / m["id"]
         d.mkdir(parents=True, exist_ok=True)
@@ -539,11 +702,12 @@ def zip_bytes(mid: str) -> bytes:
     return buf.getvalue()
 
 
-def send(mid: str, key: str, release: bool = False) -> bool:
+def send(mid: str, key: str, release: bool = False, what: str = "") -> bool:
     """Put one meeting's zip in the Records inbox. True if it is there. A release zip
-    replaces the transcript Records already has (used to put held passages back)."""
+    replaces the transcript Records already has (used to put held passages back, and
+    for --redo)."""
     name = f"{mid}.release.zip" if release else f"{mid}.zip"
-    what = "Released passages for" if release else "Transcript"
+    what = what or ("Released passages for" if release else "Transcript")
     code, body = gh("PUT", f"{INBOX_URL}/{name}", key,
                     {"message": f"{what} {mid} from Paul's computer (unofficial)",
                      "content": base64.b64encode(zip_bytes(mid)).decode()})
@@ -595,9 +759,7 @@ PLIST_TEXT = """<?xml version="1.0" encoding="UTF-8"?>
   <key>ProgramArguments</key><array><string>/bin/bash</string><string>{runner}</string></array>
   <key>StartCalendarInterval</key>
   <array>
-    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>0</integer></dict>
-    <dict><key>Hour</key><integer>15</integer><key>Minute</key><integer>0</integer></dict>
-    <dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>0</integer></dict>
+{times}
   </array>
   <key>StandardOutPath</key><string>{log}</string>
   <key>StandardErrorPath</key><string>{log}</string>
@@ -606,6 +768,63 @@ PLIST_TEXT = """<?xml version="1.0" encoding="UTF-8"?>
 </dict>
 </plist>
 """
+
+
+# Every hour from 11 AM to 8 PM Monday to Friday, when the Commission meets, so a
+# meeting is picked up soon after its video is posted; 1 PM, 3 PM and 7 PM on weekends.
+# A run that finds nothing new takes a few seconds.
+SCHEDULE = [(day, hour) for day in range(1, 6) for hour in range(11, 21)] + \
+           [(day, hour) for day in (0, 6) for hour in (13, 15, 19)]
+WHEN = "every hour from 11 AM to 8 PM on weekdays and at 1 PM, 3 PM and 7 PM on weekends"
+
+
+def plist_times() -> str:
+    return "\n".join(f"    <dict><key>Weekday</key><integer>{d}</integer><key>Hour</key><integer>{h}</integer>"
+                     f"<key>Minute</key><integer>0</integer></dict>" for d, h in SCHEDULE)
+
+
+def aai_key() -> str | None:
+    """The AssemblyAI key saved by --assemblyai-key (or PSC_ASSEMBLYAI_KEY)."""
+    if os.environ.get("PSC_ASSEMBLYAI_KEY"):
+        return os.environ["PSC_ASSEMBLYAI_KEY"].strip()
+    if sys.platform != "darwin":
+        return None
+    r = subprocess.run(["/usr/bin/security", "find-generic-password", "-s", AAI_SERVICE, "-a", AAI_ACCOUNT, "-w"],
+                       capture_output=True, text=True)
+    return r.stdout.strip() or None
+
+
+def aai_works(key: str) -> bool:
+    try:
+        aai("GET", "/v2/transcript?limit=1", key)
+        return True
+    except CloudFailed as err:
+        say(f"({err})")
+        return False
+
+
+def save_aai_key() -> int:
+    if sys.platform != "darwin":
+        sys.exit("--assemblyai-key saves into a Mac's Keychain. Elsewhere, set PSC_ASSEMBLYAI_KEY.")
+    say("""
+Save your AssemblyAI key on this Mac.
+
+  1. Sign in at https://www.assemblyai.com/dashboard and copy your API key.
+  2. Never paste it in the chat. When the next line asks for "password data",
+     paste it here instead (nothing shows as you paste), press Return, and paste
+     it again if asked. It is saved in your Mac's Keychain.
+""")
+    subprocess.run(["/usr/bin/security", "add-generic-password", "-U", "-s", AAI_SERVICE,
+                    "-a", AAI_ACCOUNT, "-w"])
+    key = aai_key()
+    if not key:
+        sys.exit("The key wasn't saved. Run this again with --assemblyai-key.")
+    if not aai_works(key):
+        sys.exit("AssemblyAI didn't accept that key. Copy it again from the dashboard and run "
+                 "this again with --assemblyai-key.")
+    say("The key works. From the next run, new meetings (not hearings) go to AssemblyAI. "
+        "To stop that: security delete-generic-password -s " + AAI_SERVICE)
+    return 0
 
 
 def install() -> int:
@@ -639,21 +858,21 @@ if asked. It is saved in your Mac's Keychain.
             sys.exit(f"GitHub didn't accept that key for {REPO} (it said {code}). Check steps 3 to 5, "
                      "then run this again with --install.")
         say("The key works.")
-    say("Step 2 of 2: setting the Mac to run this every day at 1 PM, 3 PM and 7 PM.")
+    say(f"Step 2 of 2: setting the Mac to run this {WHEN}.")
     HOME.mkdir(parents=True, exist_ok=True)
     shutil.copy(Path(__file__).resolve(), HOME / "transcribe_meetings.py")
     runner = HOME / "run.sh"
     runner.write_text(RUNNER.format(url=SCRIPT_URL, py=env_python()))
     runner.chmod(0o755)
     PLIST.parent.mkdir(parents=True, exist_ok=True)
-    PLIST.write_text(PLIST_TEXT.format(label=LABEL, runner=runner, log=LOG))
+    PLIST.write_text(PLIST_TEXT.format(label=LABEL, runner=runner, log=LOG, times=plist_times()))
     uid = str(os.getuid())
     subprocess.run(["/bin/launchctl", "bootout", f"gui/{uid}", str(PLIST)], capture_output=True)
     r = subprocess.run(["/bin/launchctl", "bootstrap", f"gui/{uid}", str(PLIST)], capture_output=True, text=True)
     if r.returncode != 0:
         sys.exit(f"The Mac didn't take the schedule: {r.stderr.strip()}. Paste this in the chat.")
     say(f"""
-All set. Every day at 1 PM, 3 PM and 7 PM, while this Mac is on and awake, it checks
+All set. {WHEN[0].upper() + WHEN[1:]}, while this Mac is on and awake, it checks
 for new meetings and sends their transcripts to Records. If the Mac is asleep
 then, it runs when it wakes. What it did is written to {LOG}.
 To stop it: python3 ~/.psc-transcripts/transcribe_meetings.py --uninstall""")
@@ -717,6 +936,25 @@ def release(mid: str) -> int:
     return 1
 
 
+def redo(mid: str, key: str | None, model, model_name: str, cloud_for) -> int:
+    """Make one meeting's transcript again from its longest video and send it to Records in
+    place of the copy there (for a meeting first done from a short false-start video)."""
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}-[a-z0-9-]+", mid):
+        say(f"{mid} isn't a meeting id like 2026-04-07-session.")
+        return 1
+    m = next((t for t in find(mid[:10], set()) if t["id"] == mid), None)
+    if not m:
+        say(f"Couldn't find a video for {mid} on the channel.")
+        return 1
+    say(f"Making {mid} again from {m['url']} ({clock(m['length'])}).")
+    do_one(m, model, model_name, cloud_for(m))
+    if not key:
+        z = pack([mid], f"psc-transcript-{mid}.zip")
+        say(f"No saved GitHub key, so it wasn't sent. The zip is here: {z}")
+        return 1
+    return 0 if send(mid, key, release=True, what="Redone transcript of") else 1
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--since", default="2026-07-01")
@@ -726,6 +964,8 @@ def main() -> int:
     ap.add_argument("--uninstall", action="store_true", help="stop running it automatically")
     ap.add_argument("--held", action="store_true", help="show passages held back from hearing transcripts")
     ap.add_argument("--release", metavar="ID", help="put one meeting's held passages back on Records")
+    ap.add_argument("--redo", metavar="ID", help="make one meeting's transcript again and replace it on Records")
+    ap.add_argument("--assemblyai-key", action="store_true", help="save an AssemblyAI key in the Keychain")
     ap.add_argument("--auto", action="store_true", help=argparse.SUPPRESS)
     a = ap.parse_args()
     if a.uninstall:
@@ -734,13 +974,15 @@ def main() -> int:
         return show_held()
     if a.release:
         return release(a.release.strip())
+    if a.assemblyai_key:
+        return save_aai_key()
     if not in_env() or not os.environ.get("PSC_TRANSCRIPTS_READY"):
         setup()
         return 0
     if a.install:
         install()
         say("\nStarting the first run now. Leave this window open, or close it and the "
-            "1 PM, 3 PM or 7 PM run will pick up where it stopped.\n")
+            "next scheduled run will pick up where it stopped.\n")
     import fcntl
     HOME.mkdir(parents=True, exist_ok=True)
     lock = open(HOME / "run.lock", "w")
@@ -751,6 +993,23 @@ def main() -> int:
         return 0
     OUT.mkdir(parents=True, exist_ok=True)
     key = github_key()
+    cloud = aai_key()
+    cloud_from = (dt.date.today() - dt.timedelta(days=CLOUD_DAYS)).isoformat()
+    loaded = {}
+
+    def model():
+        if "m" not in loaded:
+            from faster_whisper import WhisperModel
+            say("Loading the speech-to-text model (the first time, this downloads it).")
+            loaded["m"] = WhisperModel(a.model, device="cpu", compute_type="int8")
+        return loaded["m"]
+
+    def cloud_for(m: dict) -> str | None:
+        """AssemblyAI only for a meeting that isn't a hearing, from the last 30 days."""
+        return cloud if cloud and m["kind"] != "hearing" and m["date"] >= cloud_from else None
+
+    if a.redo:
+        return redo(a.redo.strip(), key, model, a.model, cloud_for)
     have = on_records()
     made_here = {p.parent.name for p in OUT.glob("*/transcript.json")}
     sent: list[str] = []
@@ -775,15 +1034,12 @@ def main() -> int:
                                  stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             except OSError:
                 pass
-        from faster_whisper import WhisperModel
-        say("Loading the speech-to-text model (the first time, this downloads it).")
-        model = WhisperModel(a.model, device="cpu", compute_type="int8")
         fails, tried, done_n = 0, set(), 0
         while todo:
             m = todo[0]
             tried.add(m["id"])
             try:
-                do_one(m, model, a.model)
+                do_one(m, model, a.model, cloud_for(m))
                 if key and send(m["id"], key):
                     sent.append(m["id"])
                     notify(f"Transcript of {m['title']} sent to Records.")
