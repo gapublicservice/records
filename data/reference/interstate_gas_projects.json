@@ -14,6 +14,10 @@
   "ferc_list": {
    "label": "FERC, approved major pipeline projects, 2015 to present",
    "url": "https://ferc.gov/industries-data/natural-gas/approved-major-pipeline-projects-2015-present"
+  },
+  "sse_ea": {
+   "label": "FERC notice of the environmental assessment for the Southeast Supply Enhancement Project (docket CP25-10-000), Federal Register, Nov. 25, 2025 (names Compressor Station 120 in Henry County and 125 in Walton County)",
+   "url": "https://public-inspection.federalregister.gov/2025-20914.pdf"
   }
  },
  "projects": [
@@ -60,15 +64,19 @@
    "owner": "Transcontinental Gas Pipe Line (Transco)",
    "kind": "Interstate gas pipeline",
    "size": "Expansion of the Transco system; FERC docket CP25-10",
-   "counties": [],
+   "counties": [
+    "Henry",
+    "Walton"
+   ],
    "planned_year": null,
    "current_year": 2027,
    "status": "Approved by FERC January 29, 2026; in service November 2027, per FERC's list",
    "sources": [
-    "ferc_list"
+    "ferc_list",
+    "sse_ea"
    ],
    "checked": "one source",
-   "check_note": "FERC's list of approved projects; Georgia county locations not yet read from the application."
+   "check_note": "FERC's list of approved projects; the Georgia counties are from FERC's environmental assessment notice."
   }
  ]
 }

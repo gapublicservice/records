@@ -318,13 +318,14 @@ def map_html(lists: list[dict], e=html.escape, reg: dict | None = None) -> str:
                       + (f' {plants_off} plant{"s" if plants_off != 1 else ""} with no location in EIA\'s list {"are" if plants_off != 1 else "is"} left off.' if plants_off else ""))
     toggles = (f'<label><input type="checkbox" data-layer="plant" checked> Power plants ({len(pls)})</label>'
                f'<label><input type="checkbox" data-layer="proj" checked> Power lines and gas projects ({len(ps)})</label>') if pls else ""
-    plant_key = ('<span><i class="kp"></i>Plant built since 2020</span><span><i class="kp planned"></i>Plant planned</span>'
-                 '<span><i class="kp retired"></i>Plant retired since 2020</span>') if pls else ""
+    plant_key = ('<span><i class="kp"></i>Built since 2020</span><span><i class="kp planned"></i>Planned</span>'
+                 '<span><i class="kp retired"></i>Retired since 2020</span>') if pls else ""
     return f"""<h2 id="map">Map of {"power plants, " if pls else ""}transmission lines and gas projects</h2>
 <p>{len(ps)} projects on the map: {len(ps) - gas_n} power lines and substations, {gas_n} gas pipelines and plants. Hover over a pin, or tap it on a phone, to see the project, and the counties its source names are shaded. A pin sits in one of those counties; it does not mark a street address or the line's route.{off}{plant_line}</p>
 <div class="rm" id="rm">
 {'<div class="rm-show mono">' + toggles + '</div>' if toggles else ""}
-<div class="rm-key mono"><span><i class="kc"></i>Power line or substation</span><span><i class="kd"></i>Gas pipeline or plant</span><span><i class="kc"></i>Confirmed by a second source ({n["confirmed"]})</span><span><i class="kc half"></i>Partly confirmed ({n["partly"]})</span><span><i class="kc open"></i>One source so far ({n["one source"]})</span>{plant_key}</div>
+<div class="rm-key mono"><b>Projects</b><span><i class="kc"></i>Power line or substation</span><span><i class="kd"></i>Gas pipeline or plant</span><span><i class="kc"></i>Confirmed by a second source ({n["confirmed"]})</span><span><i class="kc half"></i>Partly confirmed ({n["partly"]})</span><span><i class="kc open"></i>One source so far ({n["one source"]})</span></div>
+{'<div class="rm-key mono"><b>Power plants</b>' + plant_key + '</div>' if plant_key else ""}
 <div class="rm-wrap"><svg viewBox="{vb}" role="group" aria-label="Map of Georgia's counties with a mark for each power plant and project">
 <g class="cty">{county_paths}</g><path class="brd" d="{geo["borders"]}"/>
 <g class="pins">{"".join(pmarks)}{"".join(marks)}</g></svg>
@@ -335,6 +336,7 @@ def map_html(lists: list[dict], e=html.escape, reg: dict | None = None) -> str:
 .rm{{margin:20px 0 28px}}
 .rm-key{{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;margin:0 0 10px;color:var(--muted)}}
 .rm-key span{{display:inline-flex;align-items:center;gap:6px}}
+.rm-key b{{font-weight:600;color:var(--ink);min-width:7.5em}}
 .rm-key i{{display:inline-block;width:11px;height:11px;border:1.5px solid var(--ink);background:var(--amber)}}
 .rm-key i.kc{{border-radius:50%}} .rm-key i.kd{{transform:rotate(45deg);width:9px;height:9px}}
 .rm-key i.half{{background:linear-gradient(0deg,var(--amber) 50%,var(--paper) 50%)}} .rm-key i.open{{background:var(--paper)}}

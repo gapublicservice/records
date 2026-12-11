@@ -1,6 +1,6 @@
 {
  "order": 3,
- "about": "Atlanta Gas Light's large pipeline (system reinforcement) and LNG projects, as AGL describes them in its 2025-2034 Integrated Capacity and Delivery Plan at the Georgia Public Service Commission (docket 43820). Counties are listed only where AGL's public filing names them. Costs per project are redacted in the public filing and are left out. Read by hand from the filings below; check them before quoting.",
+ "about": "Atlanta Gas Light's large pipeline (system reinforcement) and LNG projects, as AGL describes them in its 2025-2034 Integrated Capacity and Delivery Plan at the Georgia Public Service Commission (docket 43820). Counties are listed only where AGL's public filing or its project notices name them. Costs per project are redacted in the public filing and are left out. Read by hand from the filings below; check them before quoting.",
  "sources": {
   "mfr": {
    "label": "AGL petition for its 2025-2034 plan, Minimum Filing Requirements (project locations)",
@@ -41,6 +41,14 @@
   "vdt": {
    "label": "Valdosta Daily Times, LNG facility planned in Valdosta-Lowndes County, Feb. 13, 2026",
    "url": "https://valdostadailytimes.com/2026/02/13/liquefied-natural-gas-facility-planned-to-support-manufacturing-growth-in-valdosta-lowndes-county/"
+  },
+  "vrt_faq": {
+   "label": "Atlanta Gas Light, Villa Rica to Temple Pressure Improvement Project construction FAQs, May 2026 (names Carroll County)",
+   "url": "https://www.atlantagaslight.com/content/dam/southern-co-gas/agl/docs/work-in-your-neighborhood/villa-rica-to-temple-construction-faqs-may2026.pdf"
+  },
+  "ttb_faq": {
+   "label": "Atlanta Gas Light, Temple to Bremen Pressure Improvement Project construction FAQs, June 2026 (names Carroll and Haralson counties)",
+   "url": "https://www.atlantagaslight.com/content/dam/southern-co-gas/agl/docs/work-in-your-neighborhood/temple-to-bremen-construction-faqs-june2026.pdf"
   }
  },
  "docket": 43820,
@@ -110,12 +118,15 @@
    "name": "Villa Rica to Temple",
    "kind": "Gas pipeline",
    "size": "5.4 miles of 8-inch steel",
-   "counties": [],
+   "counties": [
+    "Carroll"
+   ],
    "planned_year": 2029,
    "current_year": 2027,
    "status": "Moved up; AGL expects completion in 2027",
    "sources": [
-    "update"
+    "update",
+    "vrt_faq"
    ],
    "owner": "Atlanta Gas Light",
    "checked": "one source",
@@ -125,12 +136,16 @@
    "name": "Temple to Bremen",
    "kind": "Gas pipeline",
    "size": "6.3 miles of 8-inch steel",
-   "counties": [],
+   "counties": [
+    "Carroll",
+    "Haralson"
+   ],
    "planned_year": 2031,
    "current_year": 2027,
    "status": "Moved up; AGL expects completion in 2027",
    "sources": [
-    "update"
+    "update",
+    "ttb_faq"
    ],
    "owner": "Atlanta Gas Light",
    "checked": "one source",
