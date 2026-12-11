@@ -24,6 +24,28 @@ class CalendarTest(unittest.TestCase):
         volta = [e for e in ev if 57243 in e["dockets"]][0]
         self.assertIn("&", volta["title"])
 
+    def test_grid(self):
+        grid = """
+<td class="has"><span>5</span><ul><li><span>9:30 am</span>
+<a href="/agendas-calendars/commission-calendar/administrative-session-1-5-2027/">Administrative Session 1-5-2027</a></li></ul></td>
+<td><span>14</span><ul><li><span>9:30 am</span><a href="/agendas-calendars/commission-calendar/facilities-protection-telecommunication-energy-and-administrative-affairs-committees-1-14-2027/">Facilities Protection/Telecommunication/Energy And Administrative Affairs Committees 1-14-2027</a></li></ul></td>
+<td><ul><li><span>10:00 am</span><a href="/agendas-calendars/commission-calendar/docket-57171-hearing/">Docket 57171 hearing</a></li></ul></td>
+<a href="/agendas-calendars/commission-calendar/administrative-session-12-15-2026/">Admin Dec</a>
+"""
+        ev = calendar.parse_grid(grid, 2027, 1)
+        self.assertEqual([(e["date"], e["time"], e["kind"]) for e in ev],
+                         [("2027-01-05", "9:30 AM", "session"), ("2027-01-14", "9:30 AM", "committee")])
+        merged = calendar.merge(calendar.parse(PAGE), ev)
+        self.assertEqual(len(merged), 5)
+        again = calendar.merge(merged, ev)
+        self.assertEqual(len(again), 5)
+        listed_dec = calendar.parse_grid(grid.replace("2027", "2026"), 2026, 12)
+        self.assertEqual(len(calendar.merge(calendar.parse(PAGE), listed_dec)), 3)
+
+    def test_next_months(self):
+        import datetime as dt
+        self.assertEqual(calendar.next_months(dt.date(2026, 12, 11)), [(2027, 1), (2027, 2)])
+
     def test_upcoming_hearings_only(self):
         ev = calendar.parse(PAGE)
         self.assertEqual([e["dockets"] for e in calendar.upcoming(ev, "2026-11-20")], [[57243]])

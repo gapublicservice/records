@@ -5,6 +5,11 @@
 The calendar page at psc.ga.gov lists every event as a link whose address ends
 in ?date=<unix time>. We keep the title, the Eastern date and time, the kind of
 event and any docket numbers in the title, in data/index/calendar.json.
+
+That list stops at the end of the current month. Later meetings show only in
+the month grid (?c=1&m=MM&y=YYYY), as links with no ?date=; for the next two
+months we read the grid and take the date from the end of the event's address
+(administrative-session-1-5-2027) and the time from the grid.
 """
 
 from __future__ import annotations
@@ -31,6 +36,12 @@ _LINK = re.compile(
     r'<a\b[^>]*href="((?:https://psc\.ga\.gov)?/agendas-calendars/commission-calendar/'
     r'([a-z0-9.\-]+)/\?date=(\d{9,11}))"[^>]*>(.*?)</a>', re.S | re.I)
 _DOCKET = re.compile(r"(?<!\d)(\d{5})(?!\d)")
+_GRID_LINK = re.compile(
+    r'<a\b[^>]*href="((?:https://psc\.ga\.gov)?/agendas-calendars/commission-calendar/'
+    r'([a-z0-9.\-]+)/)"[^>]*>(.*?)</a>', re.S | re.I)
+_SLUG_DATE = re.compile(r"-(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})$")
+_TIME = re.compile(r"(\d{1,2}):(\d{2})\s*([ap])\.?m", re.I)
+MONTHS_AHEAD = 2
 
 
 def kind_of(title: str) -> str:
@@ -87,17 +98,83 @@ def parse(page: str) -> list[dict]:
     return sorted(out, key=lambda r: (r["date"], r["time"], r["title"]))
 
 
+def month_url(year: int, month: int) -> str:
+    return f"{CALENDAR_URL}?c=1&m={month:02d}&y={year}"
+
+
+def next_months(today: dt.date, n: int = MONTHS_AHEAD) -> list[tuple[int, int]]:
+    out, y, m = [], today.year, today.month
+    for _ in range(n):
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+        out.append((y, m))
+    return out
+
+
+def parse_grid(page: str, year: int, month: int) -> list[dict]:
+    """Events in one month's grid: links with no ?date=, dated by their address."""
+    events: dict[str, dict] = {}
+    for m in _GRID_LINK.finditer(page):
+        href, slug, text = m.groups()
+        d = _SLUG_DATE.search(slug)
+        if not d:
+            continue
+        mo, day, yr = int(d.group(1)), int(d.group(2)), int(d.group(3))
+        yr = yr + 2000 if yr < 100 else yr
+        if (yr, mo) != (year, month):
+            continue
+        try:
+            date = dt.date(yr, mo, day)
+        except ValueError:
+            continue
+        url = href if href.startswith("http") else BASE + href
+        if url in events:
+            continue
+        before = _clean(page[max(0, m.start() - 400):m.start()])
+        times = _TIME.findall(before)
+        time = ""
+        if times:
+            h, mi, ap = times[-1]
+            time = f"{int(h)}:{mi} {'AM' if ap.lower() == 'a' else 'PM'}"
+        text = _clean(text)
+        events[url] = {"url": url, "date": date.isoformat(), "time": time,
+                       "title": text if len(text) > 8 else title_from_slug(slug)}
+    out = []
+    for rec in events.values():
+        rec["kind"] = kind_of(rec["title"] + " " + rec["url"])
+        rec["dockets"] = sorted({int(x) for x in _DOCKET.findall(rec["title"] + " " + rec["url"])
+                                 if 10000 <= int(x) <= 99999})
+        out.append(rec)
+    return out
+
+
+def merge(listed: list[dict], grid: list[dict]) -> list[dict]:
+    """Add grid events whose page isn't already in the list (same address without ?date=)."""
+    have = {e["url"].split("?", 1)[0] for e in listed}
+    added = [e for e in grid if e["url"].split("?", 1)[0] not in have]
+    return sorted(listed + added, key=lambda r: (r["date"], r["time"], r["title"]))
+
+
 def upcoming(events: list[dict], today: str, kinds=("hearing", "docket"), limit: int = 12) -> list[dict]:
     return [e for e in events if e["date"] >= today and e["kind"] in kinds][:limit]
 
 
 def main(argv=None) -> int:
     argparse.ArgumentParser(description=__doc__).parse_args(argv)
-    page = Fetcher().get(CALENDAR_URL).decode("utf-8", "replace")
+    fetcher = Fetcher()
+    page = fetcher.get(CALENDAR_URL).decode("utf-8", "replace")
     events = parse(page)
     if not events:
         print("No events found on the calendar page; keeping the last copy.")
         return 0
+    for year, month in next_months(dt.datetime.now(EASTERN).date()):
+        try:
+            grid = parse_grid(fetcher.get(month_url(year, month)).decode("utf-8", "replace"), year, month)
+        except Exception as exc:  # a missing month view shouldn't lose the main list
+            print(f"could not read the {year}-{month:02d} grid: {exc}")
+            continue
+        before = len(events)
+        events = merge(events, grid)
+        print(f"{year}-{month:02d} grid: {len(grid)} events, {len(events) - before} new")
     save_json(OUT, {"source": CALENDAR_URL,
                     "checked": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                     "events": events})
