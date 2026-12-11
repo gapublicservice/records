@@ -959,8 +959,9 @@ def _cal_row(ev: dict, agendas: dict, known: set, add: bool, meet_day: dict | No
             f'<td>{link}{(" " + dk) if dk else ""}</td><td>{ag}</td>' + (f'<td class="cal-add">{adds}</td>' if add else "") + '</tr>')
 
 
-def upcoming_json(allev: list[dict], agendas: dict, today: str, known: set, checked: str | None, n: int = 5) -> dict:
-    """The next few meetings, for the "Upcoming meetings" block on the main site's home page."""
+def upcoming_json(allev: list[dict], agendas: dict, today: str, known: set, checked: str | None, n: int = 12) -> dict:
+    """The next meetings (up to 12), for the "Upcoming meetings" block on the main site's home page,
+    which shows as many as fit beside the center column."""
     out = []
     for ev in [x for x in allev if x["date"] >= today][:n]:
         uid = ics.uid_for(ev)
