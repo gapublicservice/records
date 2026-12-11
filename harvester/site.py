@@ -915,7 +915,8 @@ def agenda_notes_html(ev: dict, dockets: dict, meet_day: dict | None, up: str = 
 
     rows = []
     for it in n.get("items") or []:
-        label = " ".join(x for x in (e(it.get("item") or ""), " ".join(dk(d) for d in it.get("dockets") or [])) if x)
+        name = " ".join(x for x in (it.get("committee") or "", it.get("item") or "") if x)
+        label = " ".join(x for x in (e(name), " ".join(dk(d) for d in it.get("dockets") or [])) if x)
         head = f'<h3>{label}{" " if label else ""}{e(it.get("title") or "")}</h3>'
         outcome = (f'<p class="an-out"><b>Outcome:</b> {tmark(it.get("outcome_t"))}{e(it["outcome"])}</p>'
                    if it.get("outcome") else "")
