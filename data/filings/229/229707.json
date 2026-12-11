@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110838,
+      "bytes": 58251,
+      "fetched": "2026-12-11T09:42:38+00:00",
+      "name": "Phase 2 All Source Capacity RFP - Docket No. 56368 - Transmittal Letter of Fourteenth Revised Bid Team List.docx",
+      "sha256": "390e105e29007f11bdaee7d0be215bb9c0eba7dcf850f7d71240c27df89e777e",
+      "text": "docx",
+      "text_file": "data/text/229/229707/110838.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229707/110838"
+    },
+    {
+      "attachment_id": 110839,
+      "bytes": 326896,
+      "fetched": "2026-12-11T09:42:40+00:00",
+      "name": "Phase 2 All Source Capacity RFP - Docket No. 56368 - Transmittal Letter of Fourteenth Revised Bid Team List.pdf",
+      "sha256": "cce6d871b61f430aebfd6dc7e9ec0ac75e57f979b49cbe2585a4ebc3247fcdf5",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229707/110839.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229707/110839"
+    }
+  ],
+  "company": "Southern Power Company",
+  "description": "Phase 2 All Source Capacity RFP, Docket No. 56368 Southern Power Company – Fourteenth Revised Bid Team List",
+  "dockets": [
+    56368
+  ],
+  "document_id": 229707,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-11",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229707"
+}

@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110836,
+      "bytes": 52321,
+      "fetched": "2026-12-11T09:42:35+00:00",
+      "name": "CARES 2027 US RFP - Transmittal Letter of First Revised Bid Team List.docx",
+      "sha256": "1e0df9f84b454974bafc385cbf2fc6390282cc1526a93608c960191248d8889f",
+      "text": "docx",
+      "text_file": "data/text/229/229706/110836.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229706/110836"
+    },
+    {
+      "attachment_id": 110837,
+      "bytes": 320667,
+      "fetched": "2026-12-11T09:42:37+00:00",
+      "name": "CARES 2027 US RFP - Transmittal Letter of First Revised Bid Team List.pdf",
+      "sha256": "02ef1b7600da77d6d48fcaababc5d6e3983d412e3243611c8ee1b6ecc2713c1f",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229706/110837.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229706/110837"
+    }
+  ],
+  "company": "Southern Power Company",
+  "description": "CARES 2027 US RFP, Docket No. 57454 Southern Power Company – First Revised Bid Team List",
+  "dockets": [
+    57454
+  ],
+  "document_id": 229706,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-11",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229706"
+}

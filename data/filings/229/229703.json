@@ -1,0 +1,48 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110831,
+      "bytes": 224074,
+      "fetched": "2026-12-11T09:42:14+00:00",
+      "name": "PUBLIC DISCLOSURE Attachment A.pdf",
+      "sha256": "ed99aa44d78c6de6738a953d6542b8458f681ea036e678fdd118b2f6defb5f8f",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229703/110831.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229703/110831"
+    },
+    {
+      "attachment_id": 110832,
+      "bytes": 213409,
+      "fetched": "2026-12-11T09:42:15+00:00",
+      "name": "DN 56177 and DN 16193 Order Adopting Stipulation between Staff and AGL.docx",
+      "sha256": "0635c698b01f239cf6068a01cbe6973e22482db49b8f5153652718f652dcdf4a",
+      "text": "docx",
+      "text_file": "data/text/229/229703/110832.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229703/110832"
+    },
+    {
+      "attachment_id": 110833,
+      "bytes": 3768667,
+      "fetched": "2026-12-11T09:42:30+00:00",
+      "name": "229703.pdf",
+      "sha256": "78796040bf23b36c5dec2812d123833c3f4d9f36024fd2d9c8bf7fd19a66ae52",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "data/text/229/229703/110833.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229703/110833"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER ADOPTING STIPULATION",
+  "dockets": [
+    16193,
+    56177
+  ],
+  "document_id": 229703,
+  "filed_date": "2026-12-10",
+  "harvested": "2026-12-11",
+  "received_date": "2026-12-10",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229703"
+}
