@@ -14,6 +14,10 @@ on:
         description: "Publish (otherwise only list what would happen)"
         type: boolean
         default: false
+      update:
+        description: "Edit an existing readout in place (needs SLUG.before.html staged)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,4 +36,5 @@ jobs:
           GHOST_ADMIN_KEY: ${{ secrets.GHOST_ADMIN_KEY }}
           SLUGS: ${{ inputs.slugs }}
           APPLY: ${{ inputs.apply && '--apply' || '' }}
-        run: python -m alerts.readout_post $APPLY $SLUGS
+          UPDATE: ${{ inputs.update && '--update' || '' }}
+        run: python -m alerts.readout_post $UPDATE $APPLY $SLUGS

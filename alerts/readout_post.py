@@ -12,6 +12,13 @@ that already has a post on Ghost is skipped.
 
 After a publish, record the copy with ghost_guard.py record SLUG and remove the
 draft from ghost_drafts/.
+
+  python -m alerts.readout_post --update [--apply] SLUG   # edit a live readout in place
+
+--update is only for a change Paul has said yes to. It needs ghost_drafts/SLUG.before.html,
+the copy as last saved: if the live card differs from it (someone edited the post), it
+stops. Otherwise it replaces the card and the excerpt and keeps everything else. A
+published post stays published and nothing is emailed.
 """
 from __future__ import annotations
 
@@ -81,7 +88,38 @@ def run(slugs: list[str], apply: bool, g=None) -> int:
     return 1 if bad else 0
 
 
+def update(slugs: list[str], apply: bool, g=None) -> int:
+    if g is None:
+        from alerts.ghost import Ghost
+        g = Ghost()
+    meta = json.loads((DRAFTS / "posts.json").read_text())
+    bad = 0
+    for slug in slugs:
+        m, path, before = meta.get(slug), DRAFTS / f"{slug}.html", DRAFTS / f"{slug}.before.html"
+        if not m or not path.exists() or not before.exists():
+            print(f"FAIL {slug}: needs a staged draft, a posts.json entry and {slug}.before.html"); bad += 1; continue
+        found = g.call("GET", "/posts/", filter=f"slug:{slug}+status:published", formats="lexical", limit=1)["posts"]
+        if not found:
+            print(f"FAIL {slug}: no published post with this slug"); bad += 1; continue
+        post = found[0]
+        if norm(html_cards(post.get("lexical") or "")) != norm(before.read_text()):
+            print(f"STOP {slug}: the live post differs from the copy we last saved; not changed"); bad += 1; continue
+        html = path.read_text()
+        if not apply:
+            print(f"DRY {slug}: would replace the card ({len(html)} chars) and excerpt, keep it published, no email")
+            continue
+        g.call("PUT", f"/posts/{post['id']}/", {"posts": [{"lexical": lexical(html),
+               "custom_excerpt": m["excerpt"], "updated_at": post["updated_at"]}]})
+        live = g.call("GET", f"/posts/{post['id']}/", formats="lexical")["posts"][0]
+        same = norm(html_cards(live.get("lexical") or "")) == norm(html) and live.get("custom_excerpt") == m["excerpt"]
+        print(f"{'OK' if same else 'CHECK'} {slug}: updated, {live['status']}, {live.get('url')}, "
+              f"email {'none' if not live.get('email') else 'SENT'}, card {'matches' if same else 'DIFFERS'}")
+        bad += 0 if same and live["status"] == "published" else 1
+    return 1 if bad else 0
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     apply = "--apply" in args
-    sys.exit(run([a for a in args if a != "--apply"], apply))
+    slugs = [a for a in args if a not in ("--apply", "--update")]
+    sys.exit(update(slugs, apply) if "--update" in args else run(slugs, apply))
