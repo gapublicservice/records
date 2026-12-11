@@ -1,0 +1,2474 @@
+{
+  "id": "2026-12-09-hearing-57243",
+  "language": "en",
+  "made": "2026-12-11T18:33:52Z",
+  "model": "faster-whisper small.en",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "segments": [
+    {
+      "end": 27.2,
+      "start": 2.4,
+      "text": "Okay, we're going to resume the open door session, the hearing, and now we are getting"
+    },
+    {
+      "end": 31.3,
+      "start": 27.2,
+      "text": "to closing arguments."
+    },
+    {
+      "end": 50.4,
+      "start": 31.3,
+      "text": "So the interveners, the Georgia Power and COP, Georgia EMC and Georgia Power have waived"
+    },
+    {
+      "end": 52.3,
+      "start": 50.4,
+      "text": "to closing."
+    },
+    {
+      "end": 60.5,
+      "start": 52.3,
+      "text": "So we're just going to do petitioners, then respondents, staff, and then petitioners if"
+    },
+    {
+      "end": 67.7,
+      "start": 60.5,
+      "text": "you want to reserve any time for rebuttal, 10 minutes total."
+    },
+    {
+      "end": 71.5,
+      "start": 67.7,
+      "text": "Do you wish, Ms. Whitfield, do you want to reserve any time?"
+    },
+    {
+      "end": 76.7,
+      "start": 71.5,
+      "text": "I'll reserve a minute."
+    },
+    {
+      "end": 77.7,
+      "start": 76.7,
+      "text": "One minute."
+    },
+    {
+      "end": 78.7,
+      "start": 77.7,
+      "text": "Got it."
+    },
+    {
+      "end": 80.5,
+      "start": 78.7,
+      "text": "So we'll have a nine minutes."
+    },
+    {
+      "end": 90.6,
+      "start": 80.5,
+      "text": "Do you think you can put a timer on?"
+    },
+    {
+      "end": 99.3,
+      "start": 90.6,
+      "text": "I have some slides, too, Mr. Sherry is able to share them."
+    },
+    {
+      "end": 100.3,
+      "start": 99.3,
+      "text": "Okay."
+    },
+    {
+      "end": 104.0,
+      "start": 100.3,
+      "text": "All right, then with the slides, we may not have a timer for you."
+    },
+    {
+      "end": 109.1,
+      "start": 104.0,
+      "text": "Oh, well, I could use if you want to maybe set your own timer."
+    },
+    {
+      "end": 121.7,
+      "start": 109.1,
+      "text": "Yeah."
+    },
+    {
+      "end": 126.0,
+      "start": 121.7,
+      "text": "Okay."
+    },
+    {
+      "end": 127.0,
+      "start": 126.0,
+      "text": "Okay."
+    },
+    {
+      "end": 131.7,
+      "start": 127.0,
+      "text": "Maybe get when you're ready."
+    },
+    {
+      "end": 132.7,
+      "start": 131.7,
+      "text": "Thank you."
+    },
+    {
+      "end": 137.9,
+      "start": 133.4,
+      "text": "Mr. Hearing Officer for today and for hearing the evidence in this case."
+    },
+    {
+      "end": 143.8,
+      "start": 137.9,
+      "text": "I'm not going to address standing again because we argued that this morning, and there was"
+    },
+    {
+      "end": 151.5,
+      "start": 143.8,
+      "text": "ample evidence introduced into the record today supporting our claims to that end."
+    },
+    {
+      "end": 158.2,
+      "start": 151.5,
+      "text": "I do want to, however, address the law, and I'll start with the Cogeneration Act."
+    },
+    {
+      "end": 162.9,
+      "start": 158.2,
+      "text": "So we talked a lot about the Territorial Act, but we haven't talked about the Cogeneration"
+    },
+    {
+      "end": 166.9,
+      "start": 162.9,
+      "text": "Act component of our petition very much in the legal briefing."
+    },
+    {
+      "end": 173.7,
+      "start": 166.9,
+      "text": "However, we do have claims that both the Cogeneration Act and the Territorial Act are violated."
+    },
+    {
+      "end": 179.5,
+      "start": 173.7,
+      "text": "With respect to the Cogeneration Act, it offers a jurisdictional safe harbor from"
+    },
+    {
+      "end": 184.5,
+      "start": 179.5,
+      "text": "the Territorial Act, and the language for that is here on the slide that any person"
+    },
+    {
+      "end": 189.7,
+      "start": 184.5,
+      "text": "may operate a Cogeneration facility without being subject to the jurisdiction or regulation"
+    },
+    {
+      "end": 196.3,
+      "start": 189.7,
+      "text": "of the commission if such person uses all of the energy produced at the facility."
+    },
+    {
+      "end": 202.0,
+      "start": 196.3,
+      "text": "But in addition to that safe harbor, which has not been met in this case, there's also"
+    },
+    {
+      "end": 209.8,
+      "start": 202.0,
+      "text": "a prohibition, and that says that the electric energy shall not be sold to any other person"
+    },
+    {
+      "end": 212.8,
+      "start": 209.8,
+      "text": "except to an electric supplier."
+    },
+    {
+      "end": 217.6,
+      "start": 212.8,
+      "text": "There's no dispute that server farm is not an electric supplier, and we submit that the"
+    },
+    {
+      "end": 225.0,
+      "start": 217.6,
+      "text": "evidence demonstrates that the electric energy is being sold from voltigrade to server farm."
+    },
+    {
+      "end": 228.8,
+      "start": 225.0,
+      "text": "Thus, that prohibition is violated."
+    },
+    {
+      "end": 234.4,
+      "start": 228.8,
+      "text": "With respect to whether server farm is a cogeneration facility, that has been admitted in this"
+    },
+    {
+      "end": 240.8,
+      "start": 234.4,
+      "text": "case specifically in the response to Staff PIA 1-20."
+    },
+    {
+      "end": 247.5,
+      "start": 240.8,
+      "text": "And so the question here is whether the commission has the authority to enforce this prohibition."
+    },
+    {
+      "end": 252.9,
+      "start": 247.5,
+      "text": "If so, boltigrade is in violation, and that's the close."
+    },
+    {
+      "end": 256.1,
+      "start": 252.9,
+      "text": "We also, however, have the Territorial Act, of course, which we've talked about quite"
+    },
+    {
+      "end": 258.0,
+      "start": 256.1,
+      "text": "a bit."
+    },
+    {
+      "end": 261.6,
+      "start": 258.0,
+      "text": "And as you know, there's a number of different elements here."
+    },
+    {
+      "end": 263.3,
+      "start": 261.6,
+      "text": "Who is electric supplier?"
+    },
+    {
+      "end": 268.6,
+      "start": 263.3,
+      "text": "But also, are they furnishing retail electric service?"
+    },
+    {
+      "end": 275.2,
+      "start": 268.6,
+      "text": "Service is defined in the Territorial Act to mean retail electric service, which means"
+    },
+    {
+      "end": 281.2,
+      "start": 275.2,
+      "text": "temporary or construction service, as well as permanent service, excluding wholesale and"
+    },
+    {
+      "end": 282.7,
+      "start": 281.2,
+      "text": "sales for resale."
+    },
+    {
+      "end": 287.5,
+      "start": 282.7,
+      "text": "We'd submit that this test is readily met."
+    },
+    {
+      "end": 292.0,
+      "start": 287.5,
+      "text": "Retail service is also informed by other information that we have provided in our legal"
+    },
+    {
+      "end": 297.2,
+      "start": 292.0,
+      "text": "briefing to the hearing officer."
+    },
+    {
+      "end": 303.7,
+      "start": 297.2,
+      "text": "The real question I think that is up for the hearing officer's consideration is whether"
+    },
+    {
+      "end": 308.3,
+      "start": 303.7,
+      "text": "boltigrade is subject to regulation by the Public Service Commission."
+    },
+    {
+      "end": 313.2,
+      "start": 308.3,
+      "text": "And for that, as I mentioned this morning, we start with the Constitution, which provides"
+    },
+    {
+      "end": 316.1,
+      "start": 313.2,
+      "text": "for the regulation of utilities."
+    },
+    {
+      "end": 322.9,
+      "start": 316.1,
+      "text": "And then we move to the jurisdictional provisions of Section 20 and 21, but specifically Section"
+    },
+    {
+      "end": 330.4,
+      "start": 322.9,
+      "text": "20, which provides that general supervision of gas or electric, light, and power companies."
+    },
+    {
+      "end": 336.7,
+      "start": 330.4,
+      "text": "There are other regulation authorizations included as part of this statute, but as I"
+    },
+    {
+      "end": 343.0,
+      "start": 336.7,
+      "text": "mentioned this morning, we recognize that this general authorization is not without limits."
+    },
+    {
+      "end": 348.8,
+      "start": 343.0,
+      "text": "And that is how we ultimately need to compile the test of what test is to be applied here."
+    },
+    {
+      "end": 354.9,
+      "start": 348.8,
+      "text": "And unfortunately, there isn't one clear standardized test, but what is clear is that it is a mixed"
+    },
+    {
+      "end": 357.3,
+      "start": 354.9,
+      "text": "question of facts and law."
+    },
+    {
+      "end": 364.0,
+      "start": 357.3,
+      "text": "And we have used and relied on the test in opinion 69-27 from the Attorney General, but"
+    },
+    {
+      "end": 366.4,
+      "start": 364.0,
+      "text": "there are a number of others as well."
+    },
+    {
+      "end": 371.6,
+      "start": 366.4,
+      "text": "Every test that we have seen in the law and have briefed, we believe are met here."
+    },
+    {
+      "end": 377.1,
+      "start": 371.6,
+      "text": "So one of the elements raised by that Attorney General opinion is what is the extent of"
+    },
+    {
+      "end": 378.9,
+      "start": 377.1,
+      "text": "the service?"
+    },
+    {
+      "end": 384.6,
+      "start": 378.9,
+      "text": "Today you heard Mr. Trokey talk about the amount of power involved being huge, enough"
+    },
+    {
+      "end": 390.7,
+      "start": 384.6,
+      "text": "to roughly serve, I believe he said around 20,000 to 60,000 residential customers, if"
+    },
+    {
+      "end": 395.9,
+      "start": 390.7,
+      "text": "that is the kind of service that we're providing."
+    },
+    {
+      "end": 401.8,
+      "start": 395.9,
+      "text": "You heard Mr. Jewell testify that in order to supply the gas needed for this power plant,"
+    },
+    {
+      "end": 406.7,
+      "start": 401.8,
+      "text": "they had to get a permit from Georgia Department of Transportation, they had to drill under"
+    },
+    {
+      "end": 412.7,
+      "start": 406.7,
+      "text": "a highway, and they had to get an easement where they laid gas pipeline to the facility."
+    },
+    {
+      "end": 417.6,
+      "start": 412.7,
+      "text": "You also heard him testify how the available capacity wasn't enough, and they had to make"
+    },
+    {
+      "end": 424.0,
+      "start": 417.6,
+      "text": "alterations to the city of Covington's gas arrangements in order to meet the supply."
+    },
+    {
+      "end": 433.4,
+      "start": 424.0,
+      "text": "And to the extent that, and Mr. Atchley further testified that no one at Volgogrid can provide"
+    },
+    {
+      "end": 437.2,
+      "start": 433.4,
+      "text": "an end date for when they will be providing power."
+    },
+    {
+      "end": 441.3,
+      "start": 437.2,
+      "text": "So there's been a lot of characterization of this as temporary."
+    },
+    {
+      "end": 446.9,
+      "start": 441.7,
+      "text": "But you heard Mr. Atchley today read the definition for temporary provided by Volgogrid"
+    },
+    {
+      "end": 451.7,
+      "start": 446.9,
+      "text": "and explain that that was not in fact the case of this facility, and that there is no"
+    },
+    {
+      "end": 458.7,
+      "start": 451.7,
+      "text": "end date, and there is no agreement."
+    },
+    {
+      "end": 465.6,
+      "start": 458.7,
+      "text": "Also, the hearing officer will want to consider whether Volgogrid is holding itself out,"
+    },
+    {
+      "end": 468.5,
+      "start": 465.6,
+      "text": "is ready to serve the public generally."
+    },
+    {
+      "end": 473.8,
+      "start": 468.5,
+      "text": "And we submit that there is ample evidence in the record that they are doing just that,"
+    },
+    {
+      "end": 478.5,
+      "start": 473.8,
+      "text": "but specifically the data center public."
+    },
+    {
+      "end": 491.5,
+      "start": 478.5,
+      "text": "With respect to Mr. Atchley's testimony regarding what Volgogrid is doing to recruit additional customers,"
+    },
+    {
+      "end": 495.9,
+      "start": 491.5,
+      "text": "you heard today that that testimony is his knowledge."
+    },
+    {
+      "end": 499.5,
+      "start": 495.9,
+      "text": "But he's in operations, not sales and marketing."
+    },
+    {
+      "end": 506.2,
+      "start": 499.5,
+      "text": "And he took no meaningful effort to determine whether that is the position of Volgogrid."
+    },
+    {
+      "end": 517.4,
+      "start": 506.2,
+      "text": "What he did testify to is that Volgogrid doesn't have a policy of not serving customers in Georgia, does not."
+    },
+    {
+      "end": 525.2,
+      "start": 517.4,
+      "text": "You also have numerous exhibits before you that demonstrate that Volgogrid is marketing extensively"
+    },
+    {
+      "end": 536.9,
+      "start": 525.2,
+      "text": "its power generation services, including attending a data center conference in Atlanta in 2025."
+    },
+    {
+      "end": 541.0,
+      "start": 536.9,
+      "text": "Furthermore, Volgogrid has conducted itself as a public utility."
+    },
+    {
+      "end": 550.2,
+      "start": 541.0,
+      "text": "Its clients are holding themselves out as using power from a utility."
+    },
+    {
+      "end": 562.2,
+      "start": 550.2,
+      "text": "They classify Volgogrid's power services as utility power."
+    },
+    {
+      "end": 572.9,
+      "start": 562.2,
+      "text": "And in petitions, Exhibit 22-2, you will see that when their sales and marketing director is asked,"
+    },
+    {
+      "end": 579.8,
+      "start": 572.9,
+      "text": "if their sales and marketing director says that it's probably true that in 27, 28, and 29,"
+    },
+    {
+      "end": 585.1,
+      "start": 579.8,
+      "text": "we'll build more power than any other utility in North America."
+    },
+    {
+      "end": 592.3,
+      "start": 585.1,
+      "text": "And in response, the questioner says, well, then you'll pretty much become a utility,"
+    },
+    {
+      "end": 600.6,
+      "start": 592.3,
+      "text": "to which he says, yep, I'm paraphrasing, of course."
+    },
+    {
+      "end": 606.7,
+      "start": 600.6,
+      "text": "And finally, Volgogrid's service is also affected with a public interest."
+    },
+    {
+      "end": 611.4,
+      "start": 606.7,
+      "text": "I won't attempt tonight to run down all the ways in which that is the case."
+    },
+    {
+      "end": 619.3,
+      "start": 611.4,
+      "text": "But Mr. Trokey's testimony to you today provided one element of that as a petitioner,"
+    },
+    {
+      "end": 624.7,
+      "start": 619.3,
+      "text": "in addition to, I'm sure, many other pieces that we will help provide to you in closing briefing."
+    },
+    {
+      "end": 631.3,
+      "start": 624.7,
+      "text": "But with that, I will reserve the remainder of my time."
+    },
+    {
+      "end": 634.4,
+      "start": 631.3,
+      "text": "Thank you, Ms. Whitfield."
+    },
+    {
+      "end": 645.9,
+      "start": 634.4,
+      "text": "Okay. Mr. Galloway, we're going to put a timer on the clock for you."
+    },
+    {
+      "end": 655.0,
+      "start": 645.9,
+      "text": "I hadn't started an argument at the PSC with the words, good evening and a while."
+    },
+    {
+      "end": 658.6,
+      "start": 655.0,
+      "text": "Then you haven't been helping us with the IRP."
+    },
+    {
+      "end": 664.9,
+      "start": 658.6,
+      "text": "Oh, we were here one night till they turned the air conditioner off around 2013 or 2016 IRP."
+    },
+    {
+      "end": 666.5,
+      "start": 664.9,
+      "text": "I'm the one usually here that way."
+    },
+    {
+      "end": 668.1,
+      "start": 666.5,
+      "text": "Oh, is that right?"
+    },
+    {
+      "end": 669.1,
+      "start": 668.1,
+      "text": "Okay."
+    },
+    {
+      "end": 678.9,
+      "start": 669.1,
+      "text": "Ever, do you think you'll be able to do a 10-minute timer?"
+    },
+    {
+      "end": 680.9,
+      "start": 678.9,
+      "text": "If not, it's available."
+    },
+    {
+      "end": 686.7,
+      "start": 680.9,
+      "text": "Okay."
+    },
+    {
+      "end": 690.3,
+      "start": 686.7,
+      "text": "I can set a timer."
+    },
+    {
+      "end": 691.3,
+      "start": 690.3,
+      "text": "All right."
+    },
+    {
+      "end": 692.3,
+      "start": 691.3,
+      "text": "Appreciate it."
+    },
+    {
+      "end": 695.3,
+      "start": 692.3,
+      "text": "We'll rig it up so I get more time."
+    },
+    {
+      "end": 696.3,
+      "start": 695.3,
+      "text": "Yeah."
+    },
+    {
+      "end": 699.2,
+      "start": 696.3,
+      "text": "No, I've been checking over here."
+    },
+    {
+      "end": 701.2,
+      "start": 699.2,
+      "text": "I'll trust both of y'all."
+    },
+    {
+      "end": 702.2,
+      "start": 701.2,
+      "text": "Okay."
+    },
+    {
+      "end": 707.5,
+      "start": 702.2,
+      "text": "I need to finish out two legalities."
+    },
+    {
+      "end": 714.6,
+      "start": 707.5,
+      "text": "Number one, I just want for the record to reflect that we objected to the denial of"
+    },
+    {
+      "end": 719.7,
+      "start": 714.6,
+      "text": "the motion to dismiss and we objected to the admission of all the exhibits on the basis"
+    },
+    {
+      "end": 720.7,
+      "start": 719.7,
+      "text": "of a set earlier."
+    },
+    {
+      "end": 728.5,
+      "start": 720.7,
+      "text": "I just want to put that in the record and repeat it."
+    },
+    {
+      "end": 732.8,
+      "start": 728.5,
+      "text": "When I first walked into this commission in 1988, it was for a new service."
+    },
+    {
+      "end": 738.8,
+      "start": 732.8,
+      "text": "It was a new service that was available coming out of a monopoly that had been deregulated"
+    },
+    {
+      "end": 741.4,
+      "start": 738.9,
+      "text": "by the FCC."
+    },
+    {
+      "end": 746.7,
+      "start": 741.4,
+      "text": "Since that time, I have had the opportunity to deal with a number of new services."
+    },
+    {
+      "end": 753.2,
+      "start": 746.7,
+      "text": "What happens, our little firm in Griffin gets them started and then they become fancy and"
+    },
+    {
+      "end": 760.9,
+      "start": 753.2,
+      "text": "they leave us to go to our real law firm in town, but we get them started."
+    },
+    {
+      "end": 766.2,
+      "start": 760.9,
+      "text": "What you're dealing with now is a new service that did not exist."
+    },
+    {
+      "end": 773.2,
+      "start": 766.2,
+      "text": "She was not there seven or eight years ago, and it is being put to use in order to fill"
+    },
+    {
+      "end": 775.2,
+      "start": 773.2,
+      "text": "a void."
+    },
+    {
+      "end": 778.7,
+      "start": 775.2,
+      "text": "When you represent entrepreneurs, that's what they do."
+    },
+    {
+      "end": 784.6,
+      "start": 778.7,
+      "text": "They find out a way to fill a void."
+    },
+    {
+      "end": 791.6,
+      "start": 784.6,
+      "text": "When that service occurs, then you have to assess how it fits into your regulatory structure."
+    },
+    {
+      "end": 799.6,
+      "start": 792.6,
+      "text": "From my experience, unfavorable regulatory policy will not put a competitive service out"
+    },
+    {
+      "end": 803.6,
+      "start": 799.6,
+      "text": "of business that's been developed."
+    },
+    {
+      "end": 809.6,
+      "start": 803.6,
+      "text": "The only thing that will do it is technological change itself that renders the entire service"
+    },
+    {
+      "end": 811.6,
+      "start": 809.6,
+      "text": "obsolete."
+    },
+    {
+      "end": 818.6,
+      "start": 811.6,
+      "text": "Now, I wanted to address something to Mr. Carter."
+    },
+    {
+      "end": 823.6,
+      "start": 818.6,
+      "text": "He said they need to figure it out if it's going to be legal before they come in."
+    },
+    {
+      "end": 830.6,
+      "start": 823.6,
+      "text": "There's a problem with that in this case because this is also in an area where we have"
+    },
+    {
+      "end": 832.6,
+      "start": 830.6,
+      "text": "few, if any, definitions."
+    },
+    {
+      "end": 836.6,
+      "start": 832.6,
+      "text": "We have no precedent regarding this service in the context of either the Territorial Act"
+    },
+    {
+      "end": 841.0,
+      "start": 836.6,
+      "text": "nor under the context of the Co-Gen Act."
+    },
+    {
+      "end": 849.0,
+      "start": 841.0,
+      "text": "To hear Ms. Whitfield discuss it, she makes it sound like the co-generator is Voltergrid."
+    },
+    {
+      "end": 859.7,
+      "start": 850.0,
+      "text": "No, the co-generator here, the person who would have the right to co-generate is Serverfar."
+    },
+    {
+      "end": 861.7,
+      "start": 859.7,
+      "text": "So, they come in."
+    },
+    {
+      "end": 866.7,
+      "start": 861.7,
+      "text": "You have a circumstance where the state provides incentives for all of these data centers."
+    },
+    {
+      "end": 870.7,
+      "start": 866.7,
+      "text": "Georgia Power cannot provide power to them within a timely manner with dates that are"
+    },
+    {
+      "end": 879.7,
+      "start": 870.7,
+      "text": "extending out into 2030, 3132, and temporary generation occurs."
+    },
+    {
+      "end": 884.7,
+      "start": 879.7,
+      "text": "To come in to fill the void between the data center that's going to have to sit there"
+    },
+    {
+      "end": 891.7,
+      "start": 884.7,
+      "text": "and do nothing for three or four years until power is available, and that will eliminate"
+    },
+    {
+      "end": 894.7,
+      "start": 891.7,
+      "text": "probably that business."
+    },
+    {
+      "end": 900.2,
+      "start": 894.7,
+      "text": "The key is temporary co-generation."
+    },
+    {
+      "end": 905.2,
+      "start": 900.2,
+      "text": "We argued the single customer argument for the very reason that this should be co-generation,"
+    },
+    {
+      "end": 909.2,
+      "start": 905.2,
+      "text": "but I don't know how you define it, and I don't know what the parameters are at the"
+    },
+    {
+      "end": 912.2,
+      "start": 909.2,
+      "text": "Commission for it."
+    },
+    {
+      "end": 917.2,
+      "start": 912.2,
+      "text": "And are we prepared to negatively impact the ability of a customer of any size dealing"
+    },
+    {
+      "end": 922.2,
+      "start": 917.2,
+      "text": "with self-generation to make a decision about their own generation by limiting their ability"
+    },
+    {
+      "end": 930.2,
+      "start": 922.2,
+      "text": "to contract for professional services of third parties with the expertise to provide it?"
+    },
+    {
+      "end": 936.2,
+      "start": 930.2,
+      "text": "That actually is what happened in solar years ago because for somebody to deploy rooftop"
+    },
+    {
+      "end": 942.2,
+      "start": 936.2,
+      "text": "as Ms. Wade and as Ms. Vincent described this morning, the requirements would not allow"
+    },
+    {
+      "end": 950.2,
+      "start": 942.2,
+      "text": "a third party to even finance it in order to get it on the roof."
+    },
+    {
+      "end": 955.2,
+      "start": 950.2,
+      "text": "And it took three years through the legislature, they probably won't believe this,"
+    },
+    {
+      "end": 960.2,
+      "start": 955.2,
+      "text": "but we represented solar, presented the first testimony on behalf of solar generation."
+    },
+    {
+      "end": 964.2,
+      "start": 960.2,
+      "text": "We represented them from 2008 to 2021."
+    },
+    {
+      "end": 971.2,
+      "start": 964.2,
+      "text": "It took three years of legislation to get that in to allow third party financing"
+    },
+    {
+      "end": 975.2,
+      "start": 971.2,
+      "text": "and third party maintenance on rooftop."
+    },
+    {
+      "end": 986.5,
+      "start": 975.2,
+      "text": "Now, the bottom line to this is, Voltergrid is being put through what is a disciplinary function"
+    },
+    {
+      "end": 993.5,
+      "start": 986.5,
+      "text": "when we don't have definitions to describe sufficiently whether what can be done is co-generation"
+    },
+    {
+      "end": 997.5,
+      "start": 993.5,
+      "text": "and what the parameters of that temporary power are."
+    },
+    {
+      "end": 1003.5,
+      "start": 997.5,
+      "text": "I actually heard Mr. Trokey today talk about the harm to Georgia power with stranded assets."
+    },
+    {
+      "end": 1008.5,
+      "start": 1003.5,
+      "text": "I don't know how temporary power strands an asset when it's subject to the contract"
+    },
+    {
+      "end": 1011.5,
+      "start": 1008.5,
+      "text": "that they've got in order to provide the service."
+    },
+    {
+      "end": 1024.5,
+      "start": 1011.5,
+      "text": "I am very concerned that depending upon how this goes,"
+    },
+    {
+      "end": 1031.9,
+      "start": 1024.5,
+      "text": "I would urge the hearing officer to move cautiously."
+    },
+    {
+      "end": 1036.9,
+      "start": 1031.9,
+      "text": "And I was taken by what Mr. Trokey said he did not make a determination"
+    },
+    {
+      "end": 1039.9,
+      "start": 1036.9,
+      "text": "as to whether a violation had occurred."
+    },
+    {
+      "end": 1048.9,
+      "start": 1039.9,
+      "text": "And he left that open because we are now dealing with what is a competitive service"
+    },
+    {
+      "end": 1058.1,
+      "start": 1048.9,
+      "text": "and this will be ongoing as this process continues."
+    },
+    {
+      "end": 1064.1,
+      "start": 1058.1,
+      "text": "Now, my opinion is that this should be identified"
+    },
+    {
+      "end": 1071.1,
+      "start": 1064.1,
+      "text": "and the parameters for the service and criteria for the service determine under the Cogen statute."
+    },
+    {
+      "end": 1074.1,
+      "start": 1071.1,
+      "text": "And that's the appropriate place for it."
+    },
+    {
+      "end": 1080.1,
+      "start": 1074.1,
+      "text": "It is not taking one particular company"
+    },
+    {
+      "end": 1086.1,
+      "start": 1080.1,
+      "text": "and then making a decision on what constitutes a violation of the Territorial Act,"
+    },
+    {
+      "end": 1089.1,
+      "start": 1086.1,
+      "text": "which will then spread."
+    },
+    {
+      "end": 1094.1,
+      "start": 1089.1,
+      "text": "And under the law of unintended consequences,"
+    },
+    {
+      "end": 1099.1,
+      "start": 1094.1,
+      "text": "the real winners of this may be the monopoly electric suppliers"
+    },
+    {
+      "end": 1104.1,
+      "start": 1099.1,
+      "text": "and the elimination of what is available for self generation,"
+    },
+    {
+      "end": 1108.1,
+      "start": 1104.1,
+      "text": "which I believe is a fundamental right of the people who are property owners."
+    },
+    {
+      "end": 1115.2,
+      "start": 1108.1,
+      "text": "What we need to do is report this to the commission."
+    },
+    {
+      "end": 1117.2,
+      "start": 1115.2,
+      "text": "You will have done your job."
+    },
+    {
+      "end": 1123.2,
+      "start": 1117.2,
+      "text": "We will have done our job to argue this as a precedent to the generic docket"
+    },
+    {
+      "end": 1127.2,
+      "start": 1123.2,
+      "text": "that they have proposed investigation going forward."
+    },
+    {
+      "end": 1134.2,
+      "start": 1127.2,
+      "text": "And that removes us from the isolation of one company and one contract."
+    },
+    {
+      "end": 1141.2,
+      "start": 1134.2,
+      "text": "Because let me assure you, in dealing with self generation,"
+    },
+    {
+      "end": 1146.2,
+      "start": 1141.2,
+      "text": "there are any number of potential contractual remedies and parameters"
+    },
+    {
+      "end": 1150.2,
+      "start": 1146.2,
+      "text": "that either keep you in Cogen or move you out of it."
+    },
+    {
+      "end": 1152.2,
+      "start": 1150.2,
+      "text": "And we don't know where that line is."
+    },
+    {
+      "end": 1157.5,
+      "start": 1152.2,
+      "text": "And I've said that from the beginning."
+    },
+    {
+      "end": 1161.5,
+      "start": 1157.5,
+      "text": "To the Sustainable Newton folks,"
+    },
+    {
+      "end": 1169.4,
+      "start": 1161.5,
+      "text": "I fought for 10 years through about four IRPs"
+    },
+    {
+      "end": 1173.4,
+      "start": 1169.4,
+      "text": "on behalf of all solar generation and rooftop solar."
+    },
+    {
+      "end": 1183.1,
+      "start": 1173.4,
+      "text": "It will ultimately require either a legislative change from the legislature"
+    },
+    {
+      "end": 1186.1,
+      "start": 1183.1,
+      "text": "or a change in policy directed to Georgia Power"
+    },
+    {
+      "end": 1192.5,
+      "start": 1186.1,
+      "text": "as a regulated company coming from this commission."
+    },
+    {
+      "end": 1196.5,
+      "start": 1192.5,
+      "text": "But we are bound by those laws until they are changed."
+    },
+    {
+      "end": 1204.5,
+      "start": 1196.5,
+      "text": "And I acknowledge that it puts particularly rooftop generation at a disadvantage."
+    },
+    {
+      "end": 1210.5,
+      "start": 1204.5,
+      "text": "We came close in 2019 to being able to equalize that somewhat."
+    },
+    {
+      "end": 1218.8,
+      "start": 1210.5,
+      "text": "And then there was action to redo the decision of the 2019 IRP."
+    },
+    {
+      "end": 1223.8,
+      "start": 1218.8,
+      "text": "The review of one project and what is developing as a competitive service"
+    },
+    {
+      "end": 1229.5,
+      "start": 1223.8,
+      "text": "and making policy on that basis alone does not make good policy"
+    },
+    {
+      "end": 1232.5,
+      "start": 1229.5,
+      "text": "for how this should be handled."
+    },
+    {
+      "end": 1235.5,
+      "start": 1232.5,
+      "text": "And I would ask you to exercise restraint here,"
+    },
+    {
+      "end": 1238.5,
+      "start": 1235.5,
+      "text": "document what we've been through,"
+    },
+    {
+      "end": 1242.5,
+      "start": 1238.5,
+      "text": "and allow this to move to the generic docket where these decisions"
+    },
+    {
+      "end": 1247.5,
+      "start": 1242.5,
+      "text": "and parameters for how this can be handled is appropriate."
+    },
+    {
+      "end": 1251.5,
+      "start": 1247.5,
+      "text": "The need for bridge power is not going to go away."
+    },
+    {
+      "end": 1254.5,
+      "start": 1251.5,
+      "text": "The technology for bridge power is not going to go away."
+    },
+    {
+      "end": 1259.5,
+      "start": 1254.5,
+      "text": "It's never going to be renewable unless major changes develop"
+    },
+    {
+      "end": 1263.9,
+      "start": 1259.5,
+      "text": "with regard to the efficiency of solar panels."
+    },
+    {
+      "end": 1269.9,
+      "start": 1263.9,
+      "text": "And we can develop with more input than pertaining to one company policies"
+    },
+    {
+      "end": 1287.0,
+      "start": 1269.9,
+      "text": "and requirements better than we can do in this case."
+    },
+    {
+      "end": 1290.0,
+      "start": 1287.0,
+      "text": "Public service advocacy staff."
+    },
+    {
+      "end": 1292.0,
+      "start": 1290.0,
+      "text": "Good evening, Mr. Hearing Officer."
+    },
+    {
+      "end": 1293.0,
+      "start": 1292.0,
+      "text": "Good evening."
+    },
+    {
+      "end": 1300.0,
+      "start": 1293.0,
+      "text": "Staff agrees with the parties in this case that there is no"
+    },
+    {
+      "end": 1306.0,
+      "start": 1301.0,
+      "text": "controlling precedent over what constitutes a public utility service"
+    },
+    {
+      "end": 1311.0,
+      "start": 1306.0,
+      "text": "either for the general jurisdiction of the commission"
+    },
+    {
+      "end": 1314.0,
+      "start": 1311.0,
+      "text": "and then under the territorial act."
+    },
+    {
+      "end": 1318.0,
+      "start": 1314.0,
+      "text": "The staff recognizes the attorney general opinions"
+    },
+    {
+      "end": 1321.0,
+      "start": 1318.0,
+      "text": "cited by attorney Whitfield,"
+    },
+    {
+      "end": 1327.0,
+      "start": 1321.0,
+      "text": "opinion 69-27 and 72-84,"
+    },
+    {
+      "end": 1330.0,
+      "start": 1327.0,
+      "text": "which both state that there is no Georgia authority"
+    },
+    {
+      "end": 1333.0,
+      "start": 1330.0,
+      "text": "for precise application of the service to the public"
+    },
+    {
+      "end": 1336.0,
+      "start": 1333.0,
+      "text": "as contemplated under the code."
+    },
+    {
+      "end": 1341.0,
+      "start": 1336.0,
+      "text": "Therefore, it is necessary to examine the facts of each individual case."
+    },
+    {
+      "end": 1346.0,
+      "start": 1341.0,
+      "text": "The opinions then go on to offer some illustrative factors,"
+    },
+    {
+      "end": 1348.0,
+      "start": 1346.0,
+      "text": "such as the extent of the service,"
+    },
+    {
+      "end": 1351.0,
+      "start": 1348.0,
+      "text": "whether the operation holds itself out as ready to serve the public"
+    },
+    {
+      "end": 1356.0,
+      "start": 1351.0,
+      "text": "generally, and whether in other ways the business"
+    },
+    {
+      "end": 1360.0,
+      "start": 1356.0,
+      "text": "has conducted itself as a public utility."
+    },
+    {
+      "end": 1363.0,
+      "start": 1360.0,
+      "text": "Having considered all the evidence that we've heard at this hearing"
+    },
+    {
+      "end": 1365.0,
+      "start": 1363.0,
+      "text": "and the pre-filed testimony,"
+    },
+    {
+      "end": 1369.0,
+      "start": 1365.0,
+      "text": "staff is of the opinion that Voltergrid is in fact a public utility"
+    },
+    {
+      "end": 1373.0,
+      "start": 1369.0,
+      "text": "for the purposes of both the commission's general jurisdiction"
+    },
+    {
+      "end": 1378.0,
+      "start": 1373.0,
+      "text": "and therefore the territorial act."
+    },
+    {
+      "end": 1383.0,
+      "start": 1378.0,
+      "text": "Referring to Mr. Trokey's testimony, there is,"
+    },
+    {
+      "end": 1385.0,
+      "start": 1383.0,
+      "text": "as Mr. Trokey put it,"
+    },
+    {
+      "end": 1388.0,
+      "start": 1385.0,
+      "text": "server farm is a huge electric user."
+    },
+    {
+      "end": 1391.0,
+      "start": 1388.0,
+      "text": "The amount of capacity that has been requested"
+    },
+    {
+      "end": 1393.0,
+      "start": 1391.0,
+      "text": "by server farm from Voltergrid"
+    },
+    {
+      "end": 1396.0,
+      "start": 1393.0,
+      "text": "could serve tens of thousands of residences"
+    },
+    {
+      "end": 1398.0,
+      "start": 1396.0,
+      "text": "here in the state of Georgia."
+    },
+    {
+      "end": 1401.0,
+      "start": 1398.0,
+      "text": "It is not just one customer in the same way"
+    },
+    {
+      "end": 1404.0,
+      "start": 1401.0,
+      "text": "that a small business or a residence would be a customer."
+    },
+    {
+      "end": 1409.0,
+      "start": 1404.0,
+      "text": "It has significant impacts on the regulatory ability"
+    },
+    {
+      "end": 1412.0,
+      "start": 1409.0,
+      "text": "of this commission and the public utilities"
+    },
+    {
+      "end": 1414.0,
+      "start": 1412.0,
+      "text": "to serve the public."
+    },
+    {
+      "end": 1416.0,
+      "start": 1414.0,
+      "text": "As Mr. Trokey also testified,"
+    },
+    {
+      "end": 1419.0,
+      "start": 1416.0,
+      "text": "there's a significant risk of stranded assets"
+    },
+    {
+      "end": 1423.0,
+      "start": 1419.0,
+      "text": "to the public utility, in this case Georgia Power Company."
+    },
+    {
+      "end": 1428.0,
+      "start": 1423.0,
+      "text": "Mr. Trokey also testified that there are complications"
+    },
+    {
+      "end": 1432.0,
+      "start": 1428.0,
+      "text": "that come from allowing such unregulated providers."
+    },
+    {
+      "end": 1435.0,
+      "start": 1432.0,
+      "text": "He testified that unregulated electric service providers"
+    },
+    {
+      "end": 1437.0,
+      "start": 1435.0,
+      "text": "would not be required to submit"
+    },
+    {
+      "end": 1439.0,
+      "start": 1437.0,
+      "text": "any information to the commission as the amount of load"
+    },
+    {
+      "end": 1441.0,
+      "start": 1439.0,
+      "text": "for which they plan to provide service,"
+    },
+    {
+      "end": 1443.0,
+      "start": 1441.0,
+      "text": "how the energy to meet such load will be generated"
+    },
+    {
+      "end": 1445.0,
+      "start": 1443.0,
+      "text": "or transmitted or timetables"
+    },
+    {
+      "end": 1447.0,
+      "start": 1445.0,
+      "text": "for commencing or terminating such service."
+    },
+    {
+      "end": 1450.0,
+      "start": 1447.0,
+      "text": "This lack of transparency would make it difficult"
+    },
+    {
+      "end": 1452.0,
+      "start": 1450.0,
+      "text": "for both public utilities"
+    },
+    {
+      "end": 1454.0,
+      "start": 1452.0,
+      "text": "and the commission to conduct forecasting,"
+    },
+    {
+      "end": 1457.0,
+      "start": 1454.0,
+      "text": "which is the foundation of its integrated resource planning"
+    },
+    {
+      "end": 1459.0,
+      "start": 1457.0,
+      "text": "responsibilities."
+    },
+    {
+      "end": 1462.0,
+      "start": 1459.0,
+      "text": "And I think as far as timetables for commencing service,"
+    },
+    {
+      "end": 1465.0,
+      "start": 1462.0,
+      "text": "that's particularly clear in this case"
+    },
+    {
+      "end": 1468.0,
+      "start": 1465.0,
+      "text": "where we have a public utility"
+    },
+    {
+      "end": 1470.0,
+      "start": 1468.0,
+      "text": "which has committed to serve this customer"
+    },
+    {
+      "end": 1472.0,
+      "start": 1470.0,
+      "text": "beginning in July of next year."
+    },
+    {
+      "end": 1474.0,
+      "start": 1472.0,
+      "text": "And we have a contract"
+    },
+    {
+      "end": 1478.0,
+      "start": 1474.0,
+      "text": "with a private unregulated energy provider"
+    },
+    {
+      "end": 1482.0,
+      "start": 1478.0,
+      "text": "that could last, that is under its contract terms"
+    },
+    {
+      "end": 1484.0,
+      "start": 1482.0,
+      "text": "is set to last for five years,"
+    },
+    {
+      "end": 1486.0,
+      "start": 1484.0,
+      "text": "but could last even longer,"
+    },
+    {
+      "end": 1488.0,
+      "start": 1486.0,
+      "text": "could last 10 or 15 years."
+    },
+    {
+      "end": 1490.0,
+      "start": 1488.0,
+      "text": "Mr. Atchley, as he testified,"
+    },
+    {
+      "end": 1493.0,
+      "start": 1490.0,
+      "text": "was unable to provide a timetable"
+    },
+    {
+      "end": 1496.0,
+      "start": 1493.0,
+      "text": "for how that transition will occur"
+    },
+    {
+      "end": 1498.0,
+      "start": 1496.0,
+      "text": "or when that transition will occur."
+    },
+    {
+      "end": 1501.0,
+      "start": 1498.0,
+      "text": "It generally holds itself out to the public"
+    },
+    {
+      "end": 1503.0,
+      "start": 1501.0,
+      "text": "as being available"
+    },
+    {
+      "end": 1506.0,
+      "start": 1503.0,
+      "text": "to serve other large load of customers."
+    },
+    {
+      "end": 1509.0,
+      "start": 1506.0,
+      "text": "And this has a significant regulatory impact."
+    },
+    {
+      "end": 1513.0,
+      "start": 1509.0,
+      "text": "The purposes of the Territorial Act"
+    },
+    {
+      "end": 1517.0,
+      "start": 1513.0,
+      "text": "as shown in OCGA 46-3,"
+    },
+    {
+      "end": 1520.0,
+      "start": 1517.0,
+      "text": "I'm sorry, with the wrong one,"
+    },
+    {
+      "end": 1526.0,
+      "start": 1520.0,
+      "text": "46-3-2 states that the public interest requires,"
+    },
+    {
+      "end": 1528.0,
+      "start": 1526.0,
+      "text": "and I'm reading from the Territorial Act,"
+    },
+    {
+      "end": 1530.0,
+      "start": 1528.0,
+      "text": "it is declared to be the policy in the state of Georgia"
+    },
+    {
+      "end": 1532.0,
+      "start": 1530.0,
+      "text": "that in order to ensure the most efficient, economical,"
+    },
+    {
+      "end": 1536.0,
+      "start": 1532.0,
+      "text": "and orderly rendering of retail electric service in the state"
+    },
+    {
+      "end": 1538.0,
+      "start": 1536.0,
+      "text": "is the purpose of the statute."
+    },
+    {
+      "end": 1541.0,
+      "start": 1538.0,
+      "text": "And allowing unregulated providers for Valtter Group"
+    },
+    {
+      "end": 1544.0,
+      "start": 1541.0,
+      "text": "to provide these massive amounts of electricity"
+    },
+    {
+      "end": 1546.0,
+      "start": 1544.0,
+      "text": "will interfere with the orderly,"
+    },
+    {
+      "end": 1549.0,
+      "start": 1546.0,
+      "text": "efficient, and economical provision of electric service."
+    },
+    {
+      "end": 1553.8,
+      "start": 1549.0,
+      "text": "Thank you."
+    },
+    {
+      "end": 1557.5,
+      "start": 1553.8,
+      "text": "Thank you, Mr. Pollack."
+    },
+    {
+      "end": 1560.3,
+      "start": 1557.5,
+      "text": "Thank you,"
+    },
+    {
+      "end": 1562.3,
+      "start": 1560.3,
+      "text": "and I'll just go back to the field."
+    },
+    {
+      "end": 1563.3,
+      "start": 1562.3,
+      "text": "Brief reply."
+    },
+    {
+      "end": 1565.3,
+      "start": 1563.3,
+      "text": "Briefly."
+    },
+    {
+      "end": 1568.3,
+      "start": 1565.3,
+      "text": "Mr. Hearing officer from Valtter Grids Council,"
+    },
+    {
+      "end": 1570.3,
+      "start": 1568.3,
+      "text": "you heard lengthy policy arguments"
+    },
+    {
+      "end": 1572.3,
+      "start": 1570.3,
+      "text": "about what the law should be."
+    },
+    {
+      "end": 1575.3,
+      "start": 1572.3,
+      "text": "But we're here asking you to provide the law"
+    },
+    {
+      "end": 1577.3,
+      "start": 1575.3,
+      "text": "as it is today."
+    },
+    {
+      "end": 1580.3,
+      "start": 1577.3,
+      "text": "And Valtter Grids Council even acknowledged"
+    },
+    {
+      "end": 1583.3,
+      "start": 1580.3,
+      "text": "that we are all, including Valtter Grid,"
+    },
+    {
+      "end": 1586.3,
+      "start": 1583.3,
+      "text": "bound by those laws until they are changed."
+    },
+    {
+      "end": 1589.3,
+      "start": 1586.3,
+      "text": "And so we're here to emphasize restraint,"
+    },
+    {
+      "end": 1592.3,
+      "start": 1589.3,
+      "text": "which presumably would mean, in this case,"
+    },
+    {
+      "end": 1596.3,
+      "start": 1592.3,
+      "text": "not to apply the law, but instead to wait."
+    },
+    {
+      "end": 1601.3,
+      "start": 1596.3,
+      "text": "But again, there is no free pass for energy suppliers"
+    },
+    {
+      "end": 1604.3,
+      "start": 1601.3,
+      "text": "or energy companies that are violating the law."
+    },
+    {
+      "end": 1606.3,
+      "start": 1604.3,
+      "text": "Because in the meantime,"
+    },
+    {
+      "end": 1610.3,
+      "start": 1606.3,
+      "text": "we have petitioners here who have described to you"
+    },
+    {
+      "end": 1613.3,
+      "start": 1610.3,
+      "text": "the impact on them and their community,"
+    },
+    {
+      "end": 1615.3,
+      "start": 1613.3,
+      "text": "and their interests must be considered."
+    },
+    {
+      "end": 1618.3,
+      "start": 1615.3,
+      "text": "And we really appreciate your time and consideration"
+    },
+    {
+      "end": 1620.3,
+      "start": 1618.3,
+      "text": "of this matter."
+    },
+    {
+      "end": 1623.3,
+      "start": 1620.3,
+      "text": "And we do, at the appropriate time,"
+    },
+    {
+      "end": 1626.3,
+      "start": 1623.3,
+      "text": "have some housekeeping members."
+    },
+    {
+      "end": 1628.3,
+      "start": 1626.3,
+      "text": "Okay."
+    },
+    {
+      "end": 1639.1,
+      "start": 1628.3,
+      "text": "Yeah."
+    },
+    {
+      "end": 1642.1,
+      "start": 1639.1,
+      "text": "I will say this about the additional docket."
+    },
+    {
+      "end": 1645.1,
+      "start": 1642.1,
+      "text": "That is going to be primarily a policy docket"
+    },
+    {
+      "end": 1647.1,
+      "start": 1645.1,
+      "text": "decided by the commissioners."
+    },
+    {
+      "end": 1651.1,
+      "start": 1647.1,
+      "text": "So this is a"
+    },
+    {
+      "end": 1655.1,
+      "start": 1651.1,
+      "text": "examination of the issues raised by the petition"
+    },
+    {
+      "end": 1658.1,
+      "start": 1655.1,
+      "text": "on that facts related to this case,"
+    },
+    {
+      "end": 1664.1,
+      "start": 1658.1,
+      "text": "this customer or this entity."
+    },
+    {
+      "end": 1672.2,
+      "start": 1664.1,
+      "text": "And my decision will follow that."
+    },
+    {
+      "end": 1674.2,
+      "start": 1672.2,
+      "text": "Yeah. Okay."
+    },
+    {
+      "end": 1677.2,
+      "start": 1674.2,
+      "text": "Let's go to the housekeeping."
+    },
+    {
+      "end": 1680.2,
+      "start": 1678.2,
+      "text": "The first thing I would get to is,"
+    },
+    {
+      "end": 1682.2,
+      "start": 1680.2,
+      "text": "and I already discussed this with the interveners,"
+    },
+    {
+      "end": 1686.2,
+      "start": 1682.2,
+      "text": "is the brief extension of the deadline."
+    },
+    {
+      "end": 1688.2,
+      "start": 1686.2,
+      "text": "I would recommend a decision."
+    },
+    {
+      "end": 1690.2,
+      "start": 1688.2,
+      "text": "I am aiming for January 15th,"
+    },
+    {
+      "end": 1692.2,
+      "start": 1690.2,
+      "text": "which is a Friday."
+    },
+    {
+      "end": 1696.2,
+      "start": 1692.2,
+      "text": "And I would appreciate it if the post hearing briefs"
+    },
+    {
+      "end": 1699.2,
+      "start": 1696.2,
+      "text": "were filed by the previous Fridays."
+    },
+    {
+      "end": 1702.2,
+      "start": 1699.2,
+      "text": "That'd be January 8th."
+    },
+    {
+      "end": 1708.2,
+      "start": 1702.2,
+      "text": "So that gives everyone a solid month"
+    },
+    {
+      "end": 1709.2,
+      "start": 1708.2,
+      "text": "of time."
+    },
+    {
+      "end": 1711.2,
+      "start": 1709.2,
+      "text": "And I would appreciate it."
+    },
+    {
+      "end": 1717.3,
+      "start": 1711.2,
+      "text": "I would appreciate it."
+    },
+    {
+      "end": 1718.3,
+      "start": 1717.3,
+      "text": "I would appreciate it."
+    },
+    {
+      "end": 1721.3,
+      "start": 1718.3,
+      "text": "In the holiday season to be working on these things."
+    },
+    {
+      "end": 1723.3,
+      "start": 1721.3,
+      "text": "Also in like, as I said,"
+    },
+    {
+      "end": 1729.3,
+      "start": 1723.3,
+      "text": "I'm going to be doing a recommended decision in this case."
+    },
+    {
+      "end": 1732.3,
+      "start": 1729.3,
+      "text": "This doesn't make a big substantive difference than the usual."
+    },
+    {
+      "end": 1736.3,
+      "start": 1732.3,
+      "text": "Initial decision."
+    },
+    {
+      "end": 1739.3,
+      "start": 1736.3,
+      "text": "It just doesn't put into 30 day automatic in."
+    },
+    {
+      "end": 1748.3,
+      "start": 1739.3,
+      "text": "It's not."
+    },
+    {
+      "end": 1750.3,
+      "start": 1748.3,
+      "text": "It doesn't have commission effect after 30 days."
+    },
+    {
+      "end": 1752.3,
+      "start": 1750.3,
+      "text": "I'm pretty sure the commission is going to be taking this up within"
+    },
+    {
+      "end": 1753.3,
+      "start": 1752.3,
+      "text": "30 days of the."
+    },
+    {
+      "end": 1755.3,
+      "start": 1753.3,
+      "text": "Of my recommended decision."
+    },
+    {
+      "end": 1757.3,
+      "start": 1755.3,
+      "text": "But regardless, I expects."
+    },
+    {
+      "end": 1762.8,
+      "start": 1757.3,
+      "text": "I'll always expect appeals to the commissioners anyway."
+    },
+    {
+      "end": 1765.8,
+      "start": 1762.8,
+      "text": "Is there any other housekeeping issues you wanted to get to?"
+    },
+    {
+      "end": 1767.8,
+      "start": 1766.8,
+      "text": "Okay."
+    },
+    {
+      "end": 1768.8,
+      "start": 1767.8,
+      "text": "Okay."
+    },
+    {
+      "end": 1769.8,
+      "start": 1768.8,
+      "text": "Okay."
+    },
+    {
+      "end": 1772.8,
+      "start": 1769.8,
+      "text": "Five exhibits, which we did not use with witnesses,"
+    },
+    {
+      "end": 1776.8,
+      "start": 1772.8,
+      "text": "but we would like to introduce into the record for your consideration."
+    },
+    {
+      "end": 1780.8,
+      "start": 1776.8,
+      "text": "Four of them."
+    },
+    {
+      "end": 1783.8,
+      "start": 1780.8,
+      "text": "Did not have objections from Volta grid when we provided them."
+    },
+    {
+      "end": 1787.8,
+      "start": 1783.8,
+      "text": "Ahead of time. And the fifth."
+    },
+    {
+      "end": 1791.8,
+      "start": 1787.8,
+      "text": "Provides context to Mr Kim's stipulation."
+    },
+    {
+      "end": 1794.8,
+      "start": 1791.8,
+      "text": "It's the document about which he is stipulating the George power"
+    },
+    {
+      "end": 1796.8,
+      "start": 1795.8,
+      "text": "document."
+    },
+    {
+      "end": 1798.8,
+      "start": 1796.8,
+      "text": "It's the document about which Mr Kim's stipulation."
+    },
+    {
+      "end": 1800.8,
+      "start": 1798.8,
+      "text": "Refers."
+    },
+    {
+      "end": 1802.8,
+      "start": 1800.8,
+      "text": "Petitioners exhibit to 25."
+    },
+    {
+      "end": 1804.8,
+      "start": 1802.8,
+      "text": "4749."
+    },
+    {
+      "end": 1808.2,
+      "start": 1804.8,
+      "text": "And 55."
+    },
+    {
+      "end": 1809.2,
+      "start": 1808.2,
+      "text": "Five."
+    },
+    {
+      "end": 1815.2,
+      "start": 1809.2,
+      "text": "Okay."
+    },
+    {
+      "end": 1818.2,
+      "start": 1815.2,
+      "text": "Which he said 55 was number 55 is the one that contains the"
+    },
+    {
+      "end": 1819.2,
+      "start": 1818.2,
+      "text": "stipulation."
+    },
+    {
+      "end": 1821.2,
+      "start": 1819.2,
+      "text": "No, 55 is not the stipulation itself."
+    },
+    {
+      "end": 1823.2,
+      "start": 1821.2,
+      "text": "55 is the document."
+    },
+    {
+      "end": 1826.2,
+      "start": 1823.2,
+      "text": "It's the document about which Mr Kim's stipulation is."
+    },
+    {
+      "end": 1830.2,
+      "start": 1826.2,
+      "text": "It's the document about which Mr Kim's stipulation refers."
+    },
+    {
+      "end": 1833.2,
+      "start": 1830.2,
+      "text": "And I do not believe that we attached it directly to Mr."
+    },
+    {
+      "end": 1835.9,
+      "start": 1833.2,
+      "text": "Kim's."
+    },
+    {
+      "end": 1836.9,
+      "start": 1835.9,
+      "text": "Stimulation."
+    },
+    {
+      "end": 1841.9,
+      "start": 1836.9,
+      "text": "It is."
+    },
+    {
+      "end": 1845.9,
+      "start": 1841.9,
+      "text": "Georgia powers written responses to SPF PIA 44."
+    },
+    {
+      "end": 1849.2,
+      "start": 1845.9,
+      "text": "In a different docket."
+    },
+    {
+      "end": 1855.1,
+      "start": 1849.2,
+      "text": "So it's not in this docket."
+    },
+    {
+      "end": 1857.1,
+      "start": 1855.1,
+      "text": "I think I'm from seeing that one."
+    },
+    {
+      "end": 1859.1,
+      "start": 1858.1,
+      "text": "Okay."
+    },
+    {
+      "end": 1860.1,
+      "start": 1859.1,
+      "text": "Thank you."
+    },
+    {
+      "end": 1861.1,
+      "start": 1860.1,
+      "text": "Well, thank you."
+    },
+    {
+      "end": 1862.1,
+      "start": 1861.1,
+      "text": "Well, thank you."
+    },
+    {
+      "end": 1863.1,
+      "start": 1862.1,
+      "text": "Well, thank you."
+    },
+    {
+      "end": 1864.1,
+      "start": 1863.1,
+      "text": "Well, thank you."
+    },
+    {
+      "end": 1865.1,
+      "start": 1864.1,
+      "text": "Well, thank you."
+    },
+    {
+      "end": 1871.8,
+      "start": 1865.1,
+      "text": "Are you guys aware of those specific exhibits?"
+    },
+    {
+      "end": 1874.8,
+      "start": 1871.8,
+      "text": "Anything related to the stipulations."
+    },
+    {
+      "end": 1876.8,
+      "start": 1874.8,
+      "text": "We would have no objection to."
+    },
+    {
+      "end": 1879.8,
+      "start": 1876.8,
+      "text": "One thing I'm told is that."
+    },
+    {
+      "end": 1880.8,
+      "start": 1879.8,
+      "text": "This is comments."
+    },
+    {
+      "end": 1882.8,
+      "start": 1880.8,
+      "text": "Of Mr. Carter."
+    },
+    {
+      "end": 1884.8,
+      "start": 1882.8,
+      "text": "On the air permit."
+    },
+    {
+      "end": 1885.8,
+      "start": 1884.8,
+      "text": "It's."
+    },
+    {
+      "end": 1887.8,
+      "start": 1885.8,
+      "text": "I thought you said P five."
+    },
+    {
+      "end": 1888.8,
+      "start": 1887.8,
+      "text": "It's."
+    },
+    {
+      "end": 1889.8,
+      "start": 1888.8,
+      "text": "Oh, the application."
+    },
+    {
+      "end": 1891.8,
+      "start": 1889.8,
+      "text": "Yeah."
+    },
+    {
+      "end": 1894.8,
+      "start": 1891.8,
+      "text": "We would have, we would object to that for the same reason we've done"
+    },
+    {
+      "end": 1898.8,
+      "start": 1894.8,
+      "text": "before the air permits are not relevant to the."
+    },
+    {
+      "end": 1902.8,
+      "start": 1898.8,
+      "text": "Relevant to the resolution of the territorial act."
+    },
+    {
+      "end": 1903.8,
+      "start": 1902.8,
+      "text": "At issue."
+    },
+    {
+      "end": 1919.5,
+      "start": 1903.8,
+      "text": "Give me one moment. I want to look at the."
+    },
+    {
+      "end": 1934.0,
+      "start": 1919.5,
+      "text": "The petitioners chart here."
+    },
+    {
+      "end": 1936.0,
+      "start": 1934.0,
+      "text": "To make it clear. I'm just told that two of the exhibits are the"
+    },
+    {
+      "end": 1938.0,
+      "start": 1936.0,
+      "text": "emails from Southern company."
+    },
+    {
+      "end": 1941.0,
+      "start": 1939.0,
+      "text": "Okay."
+    },
+    {
+      "end": 1942.0,
+      "start": 1941.0,
+      "text": "Okay."
+    },
+    {
+      "end": 1943.0,
+      "start": 1942.0,
+      "text": "We've already objected to those."
+    },
+    {
+      "end": 1945.0,
+      "start": 1943.0,
+      "text": "I'm going to ask that objection."
+    },
+    {
+      "end": 1947.0,
+      "start": 1945.0,
+      "text": "Yes."
+    },
+    {
+      "end": 1949.0,
+      "start": 1947.0,
+      "text": "Those objectives have been noted."
+    },
+    {
+      "end": 1951.0,
+      "start": 1949.0,
+      "text": "But also those."
+    },
+    {
+      "end": 1953.0,
+      "start": 1951.0,
+      "text": "The witnesses have commented on the."
+    },
+    {
+      "end": 1959.0,
+      "start": 1953.0,
+      "text": "As well."
+    },
+    {
+      "end": 1966.2,
+      "start": 1959.0,
+      "text": "How is P two different from P eight."
+    },
+    {
+      "end": 1967.2,
+      "start": 1966.2,
+      "text": "Which is the actual permit."
+    },
+    {
+      "end": 1970.2,
+      "start": 1967.2,
+      "text": "Well."
+    },
+    {
+      "end": 1974.2,
+      "start": 1971.2,
+      "text": "The P two is an exhibit attached to our petition."
+    },
+    {
+      "end": 1976.2,
+      "start": 1974.2,
+      "text": "And that includes voltage grids,"
+    },
+    {
+      "end": 1979.2,
+      "start": 1976.2,
+      "text": "direct statements about what they're seeking as opposed to EPDs."
+    },
+    {
+      "end": 1983.2,
+      "start": 1979.2,
+      "text": "Findings and conclusions in the final permit."
+    },
+    {
+      "end": 1988.2,
+      "start": 1983.2,
+      "text": "P two was an exhibit attached to our petition as well."
+    },
+    {
+      "end": 1991.2,
+      "start": 1988.2,
+      "text": "So presumably it could be considered in any event in, you know,"
+    },
+    {
+      "end": 1992.2,
+      "start": 1991.2,
+      "text": "in that."
+    },
+    {
+      "end": 1994.2,
+      "start": 1992.2,
+      "text": "Way."
+    },
+    {
+      "end": 2000.4,
+      "start": 1994.2,
+      "text": "But we thought it would be cleaner to introduce it."
+    },
+    {
+      "end": 2001.4,
+      "start": 2000.4,
+      "text": "In this."
+    },
+    {
+      "end": 2003.4,
+      "start": 2001.4,
+      "text": "Manner."
+    },
+    {
+      "end": 2005.4,
+      "start": 2003.4,
+      "text": "I don't know if extensively, but."
+    },
+    {
+      "end": 2007.4,
+      "start": 2005.4,
+      "text": "Some."
+    },
+    {
+      "end": 2013.9,
+      "start": 2007.4,
+      "text": "In our briefing. So it's."
+    },
+    {
+      "end": 2016.9,
+      "start": 2013.9,
+      "text": "I'm just going to, I'm going to give it the same treatment."
+    },
+    {
+      "end": 2019.9,
+      "start": 2016.9,
+      "text": "Can be as part of the record subject."
+    },
+    {
+      "end": 2021.9,
+      "start": 2019.9,
+      "text": "So it's voltage grids objections."
+    },
+    {
+      "end": 2022.9,
+      "start": 2021.9,
+      "text": "Sure."
+    },
+    {
+      "end": 2023.9,
+      "start": 2022.9,
+      "text": "About relevancy."
+    },
+    {
+      "end": 2025.9,
+      "start": 2023.9,
+      "text": "As being part of a different agency."
+    },
+    {
+      "end": 2028.9,
+      "start": 2025.9,
+      "text": "Sure. Thank you. And so."
+    },
+    {
+      "end": 2032.9,
+      "start": 2029.9,
+      "text": "With that, just to clarify for the record,"
+    },
+    {
+      "end": 2036.9,
+      "start": 2032.9,
+      "text": "you seek to move in petitioners exhibit two, 25, 47,"
+    },
+    {
+      "end": 2039.9,
+      "start": 2036.9,
+      "text": "49 and 55."
+    },
+    {
+      "end": 2044.4,
+      "start": 2039.9,
+      "text": "So honored. Thank you."
+    },
+    {
+      "end": 2045.4,
+      "start": 2044.4,
+      "text": "Okay."
+    },
+    {
+      "end": 2049.4,
+      "start": 2045.4,
+      "text": "No other housekeeping issues."
+    },
+    {
+      "end": 2050.4,
+      "start": 2049.4,
+      "text": "Um,"
+    },
+    {
+      "end": 2053.4,
+      "start": 2050.4,
+      "text": "Is any other."
+    },
+    {
+      "end": 2055.4,
+      "start": 2054.4,
+      "text": "Thank you."
+    },
+    {
+      "end": 2056.4,
+      "start": 2055.4,
+      "text": "Thank you."
+    },
+    {
+      "end": 2057.4,
+      "start": 2056.4,
+      "text": "Thank you."
+    },
+    {
+      "end": 2058.4,
+      "start": 2057.4,
+      "text": "Thank you."
+    },
+    {
+      "end": 2059.4,
+      "start": 2058.4,
+      "text": "Thank you."
+    },
+    {
+      "end": 2060.4,
+      "start": 2059.4,
+      "text": "Any other motions."
+    },
+    {
+      "end": 2062.4,
+      "start": 2060.4,
+      "text": "Or anything else to add to the record?"
+    },
+    {
+      "end": 2064.4,
+      "start": 2062.4,
+      "text": "I'm going to close the record."
+    },
+    {
+      "end": 2066.4,
+      "start": 2064.4,
+      "text": "And adjourn the hearing. Thank you everyone."
+    }
+  ]
+}
