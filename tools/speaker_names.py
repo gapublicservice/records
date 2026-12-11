@@ -83,6 +83,10 @@ _ITEM_START = re.compile(r"^\W*(?:(?:Good )?(?:morning|afternoon)[^.!?]{0,30}[.!
 _HANDOFF = re.compile(rf"[.!?]\s+(?:(?:All right|Okay),?\s+)?[Tt]hank you,?\s+(?:{_TITLE}\s+)?{_NAME}\.\s+\S"
                       r"|[.!?]\s+Good (?:morning|afternoon),? Commissioners\b")
 _AGENDA_PRESENTER = re.compile(r"^([CR])-(\d{1,2})\..*\(([A-Z][a-zA-Z.', -]+)\)\s*$", re.S)
+# Words that mean a heard "name" is an office or an organization, not a person.
+NOT_PEOPLE = {"Georgia", "Power", "Hearing", "Officer", "City", "Council", "Chair", "Vice", "Company", "County",
+              "Staff", "Commission", "Unit", "Department", "Committee", "Public", "Service", "Electric", "Gas",
+              "EMC", "Light", "Atlanta", "Southern", "Energy", "Advocacy", "Interest", "Attorney", "General"}
 NOT_NAMES = {"Commissioners", "Commission", "Staff", "Chairman", "Everyone", "Good", "Morning", "All",
              "Okay", "Item", "Docket", "Questions", "Yes", "No", "Thank", "Sorry"}
 
@@ -183,7 +187,7 @@ class Roster:
                 if len(close) == 1:
                     return close[0], "surname"
             return None, ""
-        if len(rest) >= 2:
+        if len(rest) >= 2 and not set(rest) & NOT_PEOPLE:
             return name, "as heard"
         return None, ""
 
@@ -272,7 +276,7 @@ def name_turns(tr: dict, date: str, agendas: dict | None = None) -> list[dict]:
     last_by_letter: dict[str, tuple[str, float, str]] = {}
     for i, t in enumerate(turns):
         v = votes[i]
-        rec = {"start": t["start"], "end": t["end"], "letter": t["letter"], "lines": t["lines"],
+        rec = {"start": t["start"], "end": t["end"], "letter": t["letter"], "lines": t["lines"], "fresh": t["fresh"],
                "name": None, "role": None, "confidence": "unsure", "why": [], "text": t["text"]}
         if t["fresh"]:
             last_by_letter.pop(t["letter"], None)  # a new person starts under this letter
@@ -318,6 +322,43 @@ def name_turns(tr: dict, date: str, agendas: dict | None = None) -> list[dict]:
         if rec["name"] and rec["confidence"] in ("high", "medium"):
             last_by_letter[t["letter"]] = (rec["name"], t["end"], rec["role"])
         out.append(rec)
+    return _by_voice(out)
+
+
+def _by_voice(out: list[dict]) -> list[dict]:
+    """Where every named turn under one letter agrees on the name, the letter is that voice.
+
+    In most meetings AssemblyAI gives each voice its own letter, so a name found once
+    holds for the letter's other turns. A letter whose turns point to different people
+    holds more than one voice and is left turn by turn."""
+    found: dict[str, dict[str, list[str]]] = {}
+    marks: dict[str, list[float]] = {}  # when each letter was named by a clue
+    for t in out:
+        if t["name"] and t["confidence"] in ("high", "medium") and " or " not in t["name"]:
+            found.setdefault(t["letter"], {}).setdefault(t["name"], []).append(t["confidence"])
+            marks.setdefault(t["letter"], []).append(t["start"])
+    voice = {}
+    for letter, names in found.items():
+        if len(names) == 1:
+            (name, confs), = names.items()
+            strength = "medium" if ("high" in confs or len(confs) >= 2) else "low"
+            voice[letter] = (name, strength, len(confs))
+    roles = {t["name"]: t["role"] for t in out if t["name"]}
+    for t in out:
+        v = voice.get(t["letter"])
+        if not v or "more than one voice under this letter" in t["why"]:
+            continue
+        name, strength, n = v
+        # Letters still get reused for other people in a long meeting (checked by ear on
+        # Nov 12: a lawyer under a Staff analyst's letter an hour on), so a name from the
+        # voice alone is only ever "low", and only within 15 minutes of a turn named by a clue.
+        near = any(abs(t["start"] - w) <= 900 for w in marks.get(t["letter"], []))
+        if near and (t["name"] is None or (t["name"] == name and t["confidence"] == "low")):
+            t["name"], t["role"], t["confidence"] = name, roles.get(name), "low"
+            t["why"] = [w for w in t["why"] if w != "carried from the same letter"] + \
+                [f"same voice as {n} named turn{'s' if n > 1 else ''}"]
+    for t in out:
+        t.pop("fresh", None)
     return out
 
 

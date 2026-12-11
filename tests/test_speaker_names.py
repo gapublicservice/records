@@ -72,8 +72,32 @@ class SpeakerNames(unittest.TestCase):
             ("A", "Thank you."),
             ("B", "Good afternoon, Commissioners. I've attended these hearings for years."),
         ]), "2026-12-10", {})
-        self.assertEqual((named[2]["name"], named[2]["confidence"]), ("Maritza Rivera", "low"))
-        self.assertEqual(named[4]["name"], None)
+        self.assertEqual(named[2]["name"], "Maritza Rivera")
+        # a new greeting under the same letter may be someone else: never more than low
+        self.assertEqual(named[4]["confidence"], "low")
+
+    def test_offices_are_not_people(self):
+        named = sn.name_turns(_tr([("A", "Good morning. This is Hearing Officer speaking."),
+                                   ("B", "Good morning. This is Georgia Power on the line.")]), "2026-12-10", {})
+        self.assertEqual([t["name"] for t in named], [None, None])
+
+    def test_one_voice_named_across_the_meeting(self):
+        named = sn.name_turns(_tr([
+            ("A", "Thank you. Commissioner Johnson."),
+            ("D", "Thank you, Mr. Chairman. I have a question about the loan."),
+            ("A", "Go ahead."),
+            ("D", "What is the interest rate?"),
+            ("B", "It is fixed."),
+            ("D", "Okay."),
+        ]), "2026-12-10", {})
+        self.assertEqual([(t["name"], t["confidence"]) for t in named if t["letter"] == "D"],
+                         [("Alicia M. Johnson", "medium"), ("Alicia M. Johnson", "low"), ("Alicia M. Johnson", "low")])
+
+    def test_voice_alone_never_reaches_far(self):
+        tr = _tr([("A", "Commissioner Johnson."), ("D", "Thank you. A question."), ("A", "Yes.")])
+        tr["segments"].append({"start": 2000, "end": 2005, "text": "That is false.", "speaker": "D"})
+        named = sn.name_turns(tr, "2026-12-10", {})
+        self.assertEqual((named[-1]["name"], named[-1]["confidence"]), (None, "unsure"))
 
 
 if __name__ == "__main__":
