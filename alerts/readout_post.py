@@ -23,6 +23,9 @@ from alerts.drift import html_cards, norm
 
 DRAFTS = pathlib.Path(__file__).resolve().parent.parent / "ghost_drafts"
 MODEL = "committee-meeting-oct-1-2026"   # an earlier Meetings post, for tag and image
+# A staged entry may say "tag": "Sessions" for a session write-up; it then copies
+# the tag (and feature image, if any) from an earlier Sessions post.
+MODELS = {"Meetings": MODEL, "Sessions": "administrative-session-nov-17-2026"}
 
 
 def lexical(html: str) -> str:
@@ -36,15 +39,24 @@ def run(slugs: list[str], apply: bool, g=None) -> int:
         from alerts.ghost import Ghost
         g = Ghost()
     meta = json.loads((DRAFTS / "posts.json").read_text())
-    model = g.call("GET", f"/posts/slug/{MODEL}/", include="tags")["posts"][0]
-    tags = [{"id": t["id"]} for t in model.get("tags") or [] if t.get("name") == "Meetings"]
-    if not tags or not model.get("feature_image"):
-        raise SystemExit(f"STOP: {MODEL} has no Meetings tag or feature image to copy")
+    models = {}
+    def model_for(tag):
+        if tag not in models:
+            model = g.call("GET", f"/posts/slug/{MODELS[tag]}/", include="tags")["posts"][0]
+            tags = [{"id": t["id"]} for t in model.get("tags") or [] if t.get("name") == tag]
+            if not tags or (tag == "Meetings" and not model.get("feature_image")):
+                raise SystemExit(f"STOP: {MODELS[tag]} has no {tag} tag or feature image to copy")
+            models[tag] = (model, tags)
+        return models[tag]
     bad = 0
     for slug in slugs:
         m, path = meta.get(slug), DRAFTS / f"{slug}.html"
         if not m or not path.exists():
             print(f"FAIL {slug}: no staged draft"); bad += 1; continue
+        tag = m.get("tag", "Meetings")
+        if tag not in MODELS:
+            print(f"FAIL {slug}: unknown tag {tag}"); bad += 1; continue
+        model, tags = model_for(tag)
         found = g.call("GET", "/posts/", filter=f"slug:{slug}+status:[published,draft,scheduled]", limit=1)["posts"]
         if found:
             print(f"SKIP {slug}: a post with this slug is already on Ghost ({found[0]['status']}); not overwritten")
@@ -53,12 +65,12 @@ def run(slugs: list[str], apply: bool, g=None) -> int:
         post = {"title": m["title"], "slug": slug, "custom_excerpt": m["excerpt"],
                 "lexical": lexical(html), "status": "published",
                 "published_at": f"{m['date']}T22:00:00.000Z", "visibility": "public",
-                "tags": tags, "feature_image": model["feature_image"],
+                "tags": tags, "feature_image": model.get("feature_image"),
                 "feature_image_alt": model.get("feature_image_alt"),
                 "feature_image_caption": model.get("feature_image_caption")}
         if not apply:
-            print(f"DRY {slug}: would publish '{m['title']}' dated {m['date']}, tag Meetings, "
-                  f"{len(html)} chars, no email")
+            print(f"DRY {slug}: would publish '{m['title']}' dated {m['date']}, tag {tag}, "
+                  f"{len(html)} chars, no email, feature image {'copied' if model.get('feature_image') else 'none'}")
             continue
         out = g.call("POST", "/posts/", {"posts": [post]})["posts"][0]
         live = g.call("GET", f"/posts/{out['id']}/", formats="lexical")["posts"][0]
