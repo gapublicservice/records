@@ -1,8 +1,9 @@
 name: Midday check
 
 # Looks for new filings at about noon Eastern, so the wire and the record
-# catch same-day filings. It only walks forward for new filing numbers and
-# retags; meetings, agendas and docket titles wait for the nightly run.
+# catch same-day filings. It walks forward for new filing numbers, rereads
+# the Commission calendar (so newly listed meetings show up the same day)
+# and retags; agendas and docket titles wait for the nightly run.
 # Filings found here are logged to data/midday and folded into the next
 # morning's log, so docket alerts still go out once, with the 3 AM run.
 on:
@@ -29,6 +30,9 @@ jobs:
       - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils antiword catdoc unrtf tesseract-ocr
       - name: Look for new filings
         run: python -m harvester.run nightly --midday --max-minutes 30
+      - name: Read hearing and session dates from the Commission calendar
+        if: always()
+        run: python -m harvester.calendar
       - name: Tag units, committees, places and disagreements
         if: always()
         run: python -m harvester.tags
