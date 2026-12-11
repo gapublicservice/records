@@ -1,663 +1,178 @@
 {
   "id": "2026-02-18-session",
   "language": "en",
-  "made": "2026-12-01T04:02:30Z",
-  "model": "faster-whisper small.en",
+  "made": "2026-12-11T22:10:25Z",
+  "model": "AssemblyAI assemblyai-stt-3-7",
   "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
   "segments": [
     {
-      "end": 15.5,
-      "start": 0.0,
-      "text": "Q and we'll begin our administrative session."
-    },
-    {
       "end": 18.8,
-      "start": 15.5,
-      "text": "All right, welcome to the commission this morning."
+      "start": 0.0,
+      "text": "queue, and we'll begin our administrative session. All right, welcome to the commission this morning."
     },
     {
-      "end": 22.8,
+      "end": 29.9,
       "start": 18.8,
-      "text": "Thank you for being here."
+      "text": "Thank you for being here. This is the Wednesday, February 18th, 2026, administrative session of the Georgia Public Service Commission."
     },
     {
-      "end": 26.0,
-      "start": 22.8,
-      "text": "This is the Wednesday, February the 18th,"
-    },
-    {
-      "end": 28.2,
-      "start": 26.0,
-      "text": "2026 administrative session"
-    },
-    {
-      "end": 30.5,
-      "start": 28.2,
-      "text": "of the Georgia Public Service Commission."
-    },
-    {
-      "end": 33.8,
+      "end": 41.0,
       "start": 30.5,
-      "text": "Turning our attention first to the utility consent agenda."
+      "text": "Turning our attention first to the utility consent agenda. Would any commissioner wish to- like, wish like to- for any item on the consent agenda be held or moved to the regular agenda?"
     },
     {
-      "end": 35.7,
-      "start": 33.8,
-      "text": "Would any commissioner wish to like,"
+      "end": 49.8,
+      "start": 42.8,
+      "text": "Hearing of no such request, all in favor of approving the items on the consent agenda say aye."
     },
     {
-      "end": 38.5,
-      "start": 35.7,
-      "text": "wish like to add for any item on the consent agenda"
+      "end": 56.7,
+      "start": 49.8,
+      "text": "Aye. Any opposed? Aye. All right, the consent agenda passes unanimously."
     },
     {
-      "end": 41.2,
-      "start": 38.5,
-      "text": "be held or moved to the regular agenda?"
+      "end": 66.1,
+      "start": 56.7,
+      "text": "Moving on to the regular agenda. Does any commissioner wish for any item to be held? We'll take up the first item, which is R1."
     },
     {
-      "end": 44.6,
-      "start": 42.1,
-      "text": "Hearing of no such request."
+      "end": 67.1,
+      "start": 66.1,
+      "text": "Doc, thank you."
     },
     {
-      "end": 48.0,
-      "start": 46.3,
-      "text": "All in favor of approving the items"
+      "end": 93.0,
+      "start": 67.5,
+      "text": "Good morning. Uh, item R1 is docket number 56298, Georgia Power Company's application for the certification of capacity from the 2029 to 2031 All Source IRP, and docket number 56310, Georgia Power Company's application for the certification of capacity supplemental resources Consideration of Gipple and South Bay Institute petition for access to trade secret information under an NDA."
     },
     {
-      "end": 50.0,
-      "start": 48.0,
-      "text": "on the consent agenda say aye."
+      "end": 116.3,
+      "start": 93.5,
+      "text": "On February 3rd, 2026, the Commission conducted a limited hearing on the December 16th, 2025 petition on whether the petitioner should be granted access to trade secret designated large load revenue requirement financial work papers used in support of or otherwise relied on for the stipulation between public interest advocacy staff and Georgia Power under an appropriate nondisclosure agreement."
     },
     {
-      "end": 50.8,
-      "start": 50.0,
-      "text": "Aye."
-    },
-    {
-      "end": 51.7,
-      "start": 50.8,
-      "text": "Aye."
-    },
-    {
-      "end": 52.5,
-      "start": 51.7,
-      "text": "Any opposed?"
-    },
-    {
-      "end": 54.0,
-      "start": 52.5,
-      "text": "Aye."
-    },
-    {
-      "end": 56.9,
-      "start": 54.0,
-      "text": "All right, the consent agenda passes unanimously."
-    },
-    {
-      "end": 59.2,
-      "start": 56.9,
-      "text": "Moving on to the regular agenda."
-    },
-    {
-      "end": 61.9,
-      "start": 59.2,
-      "text": "Does any commissioner wish for any item to be held?"
-    },
-    {
-      "end": 66.7,
-      "start": 63.6,
-      "text": "We'll take up the first item, which is our one docket."
-    },
-    {
-      "end": 67.6,
-      "start": 66.7,
-      "text": "Thank you."
-    },
-    {
-      "end": 71.7,
-      "start": 67.6,
-      "text": "Good morning, item R1 is docket number 56298,"
-    },
-    {
-      "end": 73.4,
-      "start": 71.7,
-      "text": "Georgia Power Company's application"
-    },
-    {
-      "end": 75.3,
-      "start": 73.4,
-      "text": "for the certification of capacity"
-    },
-    {
-      "end": 78.9,
-      "start": 75.3,
-      "text": "from the 2029 to 2031 all-stars RFP"
-    },
-    {
-      "end": 83.5,
-      "start": 78.9,
-      "text": "and docket number 56310 Georgia Power Company's application"
-    },
-    {
-      "end": 87.1,
-      "start": 83.5,
-      "text": "for the certification of capacity supplemental resources,"
-    },
-    {
-      "end": 90.3,
-      "start": 87.1,
-      "text": "consideration of GIPL and South Bay Institute petition"
-    },
-    {
-      "end": 93.6,
-      "start": 90.3,
-      "text": "for access to trade secret information under an NDA."
-    },
-    {
-      "end": 95.3,
-      "start": 93.6,
-      "text": "On February 3rd, 2026,"
-    },
-    {
-      "end": 97.3,
-      "start": 95.3,
-      "text": "the commission conducted a limited hearing"
-    },
-    {
-      "end": 100.5,
-      "start": 97.3,
-      "text": "on the December 16th, 2025 petition"
-    },
-    {
-      "end": 102.9,
-      "start": 100.5,
-      "text": "and whether the petitioner should be granted access"
-    },
-    {
-      "end": 106.2,
-      "start": 102.9,
-      "text": "to trade secret designated large load revenue requirement"
-    },
-    {
-      "end": 109.1,
-      "start": 106.2,
-      "text": "financial work papers used in support of"
-    },
-    {
-      "end": 111.5,
-      "start": 109.1,
-      "text": "or otherwise relied on for the stipulation"
-    },
-    {
-      "end": 114.4,
-      "start": 111.5,
-      "text": "between public interest advocacy staff and Georgia Power"
-    },
-    {
-      "end": 116.9,
-      "start": 114.4,
-      "text": "under an appropriate non-disclosure agreement."
-    },
-    {
-      "end": 118.9,
+      "end": 120.8,
       "start": 116.9,
-      "text": "The commission can weigh the evidence presented"
+      "text": "The Commission can weigh the evidence presented to decide how to proceed on this petition."
     },
     {
-      "end": 121.0,
-      "start": 118.9,
-      "text": "to decide how to proceed on this petition."
-    },
-    {
-      "end": 126.8,
+      "end": 131.7,
       "start": 122.2,
-      "text": "Commissioners, any questions on R1?"
+      "text": "Commissioners, any questions on R1? Dr. Deitchman, um, so there's not a staff recommendation on R1, correct?"
     },
     {
-      "end": 130.8,
-      "start": 126.8,
-      "text": "Dr. Neitzman, so there's not a staff recommendation"
-    },
-    {
-      "end": 132.1,
-      "start": 130.8,
-      "text": "on R1, correct?"
-    },
-    {
-      "end": 132.9,
-      "start": 132.1,
+      "end": 132.3,
+      "start": 131.8,
       "text": "Correct."
     },
     {
-      "end": 135.4,
-      "start": 132.9,
-      "text": "Okay, I'll open up the floor,"
+      "end": 139.5,
+      "start": 132.4,
+      "text": "Okay, uh, I'll open up the floor, but I will say I do have a motion at, at the appropriate time."
     },
     {
-      "end": 137.8,
-      "start": 135.4,
-      "text": "but I will say I do have a motion"
+      "end": 155.0,
+      "start": 141.3,
+      "text": "All right. So on R1, consideration of petition for access to trade secret information, I move that the Commission deny Gipple and Southface's motion for access."
     },
     {
-      "end": 139.7,
-      "start": 137.8,
-      "text": "at the appropriate time."
-    },
-    {
-      "end": 146.2,
-      "start": 141.4,
-      "text": "All right, so on R1,"
-    },
-    {
-      "end": 148.3,
-      "start": 146.2,
-      "text": "consideration of petition for access"
-    },
-    {
-      "end": 150.4,
-      "start": 148.3,
-      "text": "to trade secret information,"
-    },
-    {
-      "end": 152.8,
-      "start": 150.4,
-      "text": "I move that the commission deny GIPL"
-    },
-    {
-      "end": 155.2,
-      "start": 152.8,
-      "text": "and South Bay's motion for access."
-    },
-    {
-      "end": 158.1,
+      "end": 167.8,
       "start": 155.2,
-      "text": "The test for this commission to apply"
+      "text": "The test for this Commission to apply is whether the potential for economic harm to Georgia Power outweighs the public benefit derived from allowing Gipple access to such information under an NDA."
     },
     {
-      "end": 160.8,
-      "start": 158.1,
-      "text": "is whether the potential for economic harm"
-    },
-    {
-      "end": 164.0,
-      "start": 160.8,
-      "text": "to Georgia Power outweighs the public benefit derived"
-    },
-    {
-      "end": 168.1,
-      "start": 164.0,
-      "text": "from allowing GIPL access to such information under an NDA."
-    },
-    {
-      "end": 171.1,
+      "end": 178.7,
       "start": 169.3,
-      "text": "We had a hearing on this question"
+      "text": "We had a hearing on this question, and Georgia Power presented a witness panel. The panel gave direct testimony and was crossed by Gipple's attorney and queried by commissioners."
     },
     {
-      "end": 173.7,
-      "start": 171.1,
-      "text": "and Georgia Power presented a witness panel."
+      "end": 195.0,
+      "start": 179.7,
+      "text": "The Georgia Power witness panel testified that while it had provided other trade secret information to Gipple under an NDA in this docket, this particular information was highly confidential, and the risk to the company and its customers from being known was extremely high."
     },
     {
-      "end": 175.4,
-      "start": 173.7,
-      "text": "The panel gave direct testimony"
-    },
-    {
-      "end": 177.5,
-      "start": 175.4,
-      "text": "and was crossed by GIPL's attorney"
-    },
-    {
-      "end": 179.8,
-      "start": 177.5,
-      "text": "and queried by commissioners."
-    },
-    {
-      "end": 182.5,
-      "start": 179.8,
-      "text": "The Georgia Power witness panel testified"
-    },
-    {
-      "end": 185.3,
-      "start": 182.5,
-      "text": "that while it had provided other trade secret information"
-    },
-    {
-      "end": 188.3,
-      "start": 185.3,
-      "text": "to GIPL under an NDA in this docket,"
-    },
-    {
-      "end": 190.9,
-      "start": 188.3,
-      "text": "this particular information was highly confidential"
-    },
-    {
-      "end": 193.3,
-      "start": 190.9,
-      "text": "and the risk to the company and its customers"
-    },
-    {
-      "end": 195.2,
-      "start": 193.3,
-      "text": "from being known was extremely high."
-    },
-    {
-      "end": 198.5,
+      "end": 210.7,
       "start": 196.9,
-      "text": "It is the information they used"
+      "text": "It is the information they use to provide complex pricing offers to potential data centers. The company not only competes for data centers within Georgia and the Southeast, they compete with other companies and other states throughout the country."
     },
     {
-      "end": 201.2,
-      "start": 198.5,
-      "text": "to provide complex pricing offers"
-    },
-    {
-      "end": 203.2,
-      "start": 201.2,
-      "text": "to potential data centers."
-    },
-    {
-      "end": 205.4,
-      "start": 203.2,
-      "text": "The company not only competes for data centers"
-    },
-    {
-      "end": 207.5,
-      "start": 205.4,
-      "text": "within Georgia and the Southeast,"
-    },
-    {
-      "end": 209.0,
-      "start": 207.5,
-      "text": "they compete with other companies"
-    },
-    {
-      "end": 211.4,
-      "start": 209.0,
-      "text": "and other states throughout the country."
-    },
-    {
-      "end": 215.0,
+      "end": 219.7,
       "start": 211.4,
-      "text": "If a competitor knew how Georgia Power priced its contracts,"
+      "text": "If a competitor knew how Georgia Power priced its contracts, they might be able to undercut the company and harm the company and its customers and the state of Georgia."
     },
     {
-      "end": 216.9,
-      "start": 215.0,
-      "text": "they might be able to undercut the company"
-    },
-    {
-      "end": 218.8,
-      "start": 216.9,
-      "text": "and harm the company and its customers"
-    },
-    {
-      "end": 220.1,
-      "start": 218.8,
-      "text": "and the state of Georgia."
-    },
-    {
-      "end": 223.4,
+      "end": 236.6,
       "start": 221.2,
-      "text": "GIPL did not present any witnesses,"
+      "text": "Gibbel did not present any witnesses, but I think everyone would agree generally that intervenors can bring value to our process and that our liberal intervention practices promote the public interest by allowing a diversity of interest and viewpoints to be presented."
     },
     {
-      "end": 225.7,
-      "start": 223.4,
-      "text": "but I think everyone would agree generally"
-    },
-    {
-      "end": 228.2,
-      "start": 225.7,
-      "text": "that interveners can bring value to our process"
-    },
-    {
-      "end": 231.5,
-      "start": 228.2,
-      "text": "and that our liberal intervention practices promote"
-    },
-    {
-      "end": 235.2,
-      "start": 232.3,
-      "text": "the public interest by allowing a diversity of interest"
-    },
-    {
-      "end": 236.8,
-      "start": 235.2,
-      "text": "and viewpoints to be presented."
-    },
-    {
-      "end": 241.0,
+      "end": 248.3,
       "start": 238.2,
-      "text": "But the issue here is how would giving them access"
+      "text": "But the issue here is how would giving them access to this particular information would promote the public interest and whether any benefit would outweigh the potential harm."
     },
     {
-      "end": 243.6,
-      "start": 241.0,
-      "text": "to this particular information"
-    },
-    {
-      "end": 245.4,
-      "start": 243.6,
-      "text": "would promote the public interest"
-    },
-    {
-      "end": 249.3,
-      "start": 245.4,
-      "text": "and whether any benefit would outweigh the potential harm."
-    },
-    {
-      "end": 254.0,
+      "end": 257.4,
       "start": 249.3,
-      "text": "In this instance, Georgia Power did not simply say no"
+      "text": "In this instance, Georgia Power did not simply say no and walk away when Gipple requested access."
     },
     {
-      "end": 258.1,
-      "start": 254.0,
-      "text": "and walk away when GIPL requested access."
+      "end": 266.2,
+      "start": 258.0,
+      "text": "The company's witness panel made it clear that the company attempted to show Gipple as much information as they could. The company provided the revenue."
     },
     {
-      "end": 260.1,
-      "start": 258.1,
-      "text": "The company's witness panel made it clear"
-    },
-    {
-      "end": 262.0,
-      "start": 260.1,
-      "text": "that the company attempted to show GIPL"
-    },
-    {
-      "end": 264.6,
-      "start": 262.0,
-      "text": "as much information as they could."
-    },
-    {
-      "end": 267.0,
-      "start": 264.6,
-      "text": "The company provided the revenue,"
-    },
-    {
-      "end": 269.4,
+      "end": 278.0,
       "start": 267.0,
-      "text": "the company provided the revenue requirement,"
+      "text": "The company provided the revenue requirement. The company met with Gipple and walked him through the model. The company pointed Gipple to other information that Gipple did have access to that supported the numbers."
     },
     {
-      "end": 271.1,
-      "start": 269.4,
-      "text": "the company met with GIPL and walked them"
+      "end": 301.5,
+      "start": 278.8,
+      "text": "Finally, and critically, the company showed that the revenue commitment that the company has made— that is, the guaranteed revenue floor and the 850 per month for 3 years— is higher than the total incremental revenue requirement of the entire certification, a number that Gipple already has access to."
     },
     {
-      "end": 272.7,
-      "start": 271.1,
-      "text": "through the model,"
-    },
-    {
-      "end": 275.1,
-      "start": 272.7,
-      "text": "the company pointed GIPL to other information"
-    },
-    {
-      "end": 278.7,
-      "start": 275.1,
-      "text": "that GIPL did have access to that supported the numbers."
-    },
-    {
-      "end": 280.6,
-      "start": 278.7,
-      "text": "Finally and critically,"
-    },
-    {
-      "end": 283.5,
-      "start": 280.6,
-      "text": "the company showed that the revenue commitment"
-    },
-    {
-      "end": 285.5,
-      "start": 283.5,
-      "text": "that the company has made,"
-    },
-    {
-      "end": 287.9,
-      "start": 285.5,
-      "text": "that is the guaranteed revenue floor"
-    },
-    {
-      "end": 290.8,
-      "start": 287.9,
-      "text": "and the 850 per month for three years"
-    },
-    {
-      "end": 295.8,
-      "start": 290.8,
-      "text": "is higher than the total incremental revenue requirement"
-    },
-    {
-      "end": 297.5,
-      "start": 295.9,
-      "text": "of the entire certification."
-    },
-    {
-      "end": 301.7,
-      "start": 298.4,
-      "text": "A number that GIPL already has access to."
-    },
-    {
-      "end": 305.3,
+      "end": 319.6,
       "start": 302.8,
-      "text": "So we know that far from being harmed,"
+      "text": "So we know that far from being harmed, ratepayers are getting a guaranteed benefit. This commission has made it clear that existing customers will not be bearing any of the cost of the new data centers coming on to Georgia Power system."
     },
     {
-      "end": 308.9,
-      "start": 305.3,
-      "text": "rate payers are getting a guaranteed benefit."
+      "end": 337.7,
+      "start": 320.5,
+      "text": "That is the overarching public interest issue we are dealing with here. That is what the stipulation does, and the information that the company provided to GIPA was sufficient to demonstrate that the stipulation provisions on the revenue floor and the 850 are more than sufficient to ensure that."
     },
     {
-      "end": 312.7,
-      "start": 310.4,
-      "text": "This commission has made it clear"
-    },
-    {
-      "end": 315.7,
-      "start": 312.7,
-      "text": "that existing customers will not be bearing any of the cost"
-    },
-    {
-      "end": 320.6,
-      "start": 316.9,
-      "text": "of the new data centers coming on to Georgia Power System."
-    },
-    {
-      "end": 322.9,
-      "start": 320.6,
-      "text": "That is the overarching public interest issue"
-    },
-    {
-      "end": 324.7,
-      "start": 322.9,
-      "text": "we are dealing with here."
-    },
-    {
-      "end": 327.2,
-      "start": 324.7,
-      "text": "That is what the stipulation does"
-    },
-    {
-      "end": 329.4,
-      "start": 327.2,
-      "text": "and the information that the company provided to GIPL"
-    },
-    {
-      "end": 331.0,
-      "start": 329.4,
-      "text": "is sufficient to demonstrate"
-    },
-    {
-      "end": 334.1,
-      "start": 331.0,
-      "text": "that the stipulation provisions on the revenue floor"
-    },
-    {
-      "end": 338.0,
-      "start": 334.1,
-      "text": "and the 850 are more than sufficient to ensure that."
-    },
-    {
-      "end": 341.8,
+      "end": 341.4,
       "start": 339.3,
       "text": "So that is my motion on R1."
     },
     {
-      "end": 343.2,
-      "start": 341.8,
+      "end": 342.7,
+      "start": 341.6,
       "text": "I second the motion."
     },
     {
-      "end": 344.8,
-      "start": 343.2,
-      "text": "We have a motion and a second."
+      "end": 354.0,
+      "start": 343.1,
+      "text": "We have a motion and a second. Any discussion? All right, hearing none, we will take a vote at this time on Chairman Shaw's motion on R1."
     },
     {
-      "end": 347.8,
-      "start": 344.8,
-      "text": "Any discussion?"
+      "end": 356.7,
+      "start": 354.2,
+      "text": "All in favor of the motion say aye."
     },
     {
-      "end": 349.7,
-      "start": 347.8,
-      "text": "All right, hearing none,"
-    },
-    {
-      "end": 351.1,
-      "start": 349.7,
-      "text": "we will take a vote at this time"
-    },
-    {
-      "end": 354.6,
-      "start": 351.1,
-      "text": "on Chairman Shaw's motion on R1."
-    },
-    {
-      "end": 357.0,
-      "start": 354.6,
-      "text": "All in favor of the motion, say aye."
-    },
-    {
-      "end": 357.9,
-      "start": 357.1,
+      "end": 357.3,
+      "start": 356.7,
       "text": "Aye."
     },
     {
-      "end": 359.1,
-      "start": 357.9,
+      "end": 358.0,
+      "start": 357.4,
       "text": "Aye."
     },
     {
-      "end": 360.9,
-      "start": 359.1,
+      "end": 359.9,
+      "start": 359.0,
       "text": "Any opposed?"
     },
     {
@@ -666,1549 +181,554 @@
       "text": "Nay."
     },
     {
-      "end": 362.6,
-      "start": 361.7,
-      "text": "Nay."
+      "end": 376.2,
+      "start": 362.2,
+      "text": "Okay, thank y'all. The motion passes 3 to 2, with Commissioners Shaw, McDonald, Pridemore voting in the affirmative, Commissioners Johnson and, uh, Hubbard voting, uh, no."
     },
     {
-      "end": 364.1,
-      "start": 362.6,
-      "text": "Okay, thank y'all."
-    },
-    {
-      "end": 368.7,
-      "start": 364.1,
-      "text": "The motion passes three to two with commissioners Shaw,"
-    },
-    {
-      "end": 370.2,
-      "start": 368.7,
-      "text": "McDonald, Pridemore voting"
-    },
-    {
-      "end": 373.3,
-      "start": 370.2,
-      "text": "and the affirmative commissioners Johnson"
-    },
-    {
-      "end": 376.4,
-      "start": 373.3,
-      "text": "and Hubbard voting no."
-    },
-    {
-      "end": 382.5,
-      "start": 378.1,
+      "end": 380.3,
+      "start": 378.0,
       "text": "All right, we'll move on to R2."
     },
     {
-      "end": 383.3,
-      "start": 382.5,
-      "text": "Good morning."
+      "end": 400.9,
+      "start": 382.4,
+      "text": "Good morning. Item R2 is also docket number 56298, Georgia Power Company's application for the certification of capacity from the 2029 to 2031 All Source RFP, and docket number 56310, Georgia Power Company's application for the certification of capacity supplemental resources."
     },
     {
-      "end": 386.7,
-      "start": 383.3,
-      "text": "Item R2 is also a docket number 56298"
-    },
-    {
-      "end": 388.4,
-      "start": 386.7,
-      "text": "Georgia Power Company's application"
-    },
-    {
-      "end": 390.7,
-      "start": 388.4,
-      "text": "for the certification of capacity"
-    },
-    {
-      "end": 394.4,
-      "start": 390.7,
-      "text": "from the 2029 to 2031 all source RFP"
-    },
-    {
-      "end": 397.9,
-      "start": 394.4,
-      "text": "and docket number 56310 Georgia Power Company's application"
-    },
-    {
-      "end": 401.2,
-      "start": 397.9,
-      "text": "for the certification of capacity supplemental resources."
-    },
-    {
-      "end": 403.8,
+      "end": 410.1,
       "start": 401.2,
-      "text": "This is consideration of advisory staff's recommendation"
+      "text": "This is consideration of advisory staff's recommendation for GIPAL, South Basin Institute, Sierra Club, and Southern Alliance for Clean Energy's joint petition for reconsideration."
     },
     {
-      "end": 406.5,
-      "start": 403.8,
-      "text": "for GIPL, South Basin Institute Sierra Club"
+      "end": 426.2,
+      "start": 410.6,
+      "text": "On January 9th, 2026, the joint petitioners filed a joint petition for reconsideration of the December 30th, 2025 Order adopting stipulation and granting Georgia Power's certification of capacity from the All Source RFP and supplemental resources."
     },
     {
-      "end": 409.1,
-      "start": 406.5,
-      "text": "and Southern Alliance for Clean Energy's joint petition"
-    },
-    {
-      "end": 410.7,
-      "start": 409.1,
-      "text": "for reconsideration."
-    },
-    {
-      "end": 412.8,
-      "start": 410.7,
-      "text": "On January 9th, 2026,"
-    },
-    {
-      "end": 415.4,
-      "start": 412.8,
-      "text": "the joint petitioners filed a joint petition"
-    },
-    {
-      "end": 419.1,
-      "start": 415.4,
-      "text": "for reconsideration of the December 30th, 2025 order"
-    },
-    {
-      "end": 422.3,
-      "start": 419.1,
-      "text": "adopting stipulation and granting Georgia Power's"
-    },
-    {
-      "end": 424.9,
-      "start": 422.3,
-      "text": "certification of capacity from the all source RFP"
-    },
-    {
-      "end": 426.7,
-      "start": 424.9,
-      "text": "and supplemental resources."
-    },
-    {
-      "end": 428.6,
+      "end": 438.9,
       "start": 426.7,
-      "text": "Since the commission has determined"
+      "text": "Since the Commission has determined that intervenors should not have access to the information as identified as trade secret from item R1, uh advisory staff recommends that reconsideration should be denied."
     },
     {
-      "end": 430.3,
-      "start": 428.6,
-      "text": "that interveners should not have access"
+      "end": 443.9,
+      "start": 440.9,
+      "text": "All right. Any questions from commissioners on R2?"
     },
     {
-      "end": 433.6,
-      "start": 430.3,
-      "text": "to the information as identified as trade secret"
-    },
-    {
-      "end": 437.3,
-      "start": 433.6,
-      "text": "from item R1, advisory staff recommends"
-    },
-    {
-      "end": 441.2,
-      "start": 437.3,
-      "text": "that reconsideration should be denied."
-    },
-    {
-      "end": 444.1,
-      "start": 441.2,
-      "text": "All right, any questions from commissioners on R2?"
-    },
-    {
-      "end": 446.7,
-      "start": 445.1,
-      "text": "Mr. Chairman, I just want to let you know"
-    },
-    {
-      "end": 448.9,
-      "start": 446.7,
-      "text": "that I do have a motion,"
-    },
-    {
-      "end": 450.6,
-      "start": 448.9,
-      "text": "whether or not we need to take up the motion"
-    },
-    {
-      "end": 451.9,
-      "start": 450.6,
-      "text": "for reconsideration here,"
-    },
-    {
-      "end": 453.8,
-      "start": 451.9,
-      "text": "but I also have one that I'd like to put forward"
-    },
-    {
-      "end": 455.6,
-      "start": 453.8,
-      "text": "after the discussion."
-    },
-    {
-      "end": 456.5,
-      "start": 455.6,
-      "text": "Yes, sir."
-    },
-    {
-      "end": 457.5,
-      "start": 456.5,
-      "text": "Noted."
+      "end": 455.0,
+      "start": 445.2,
+      "text": "Mr. Chairman, I just want to let you know that I do have a motion, um, whether or not we need to take up the motion for reconsideration here, but I also have one that I'd like to put forward after the discussion."
     },
     {
       "end": 462.4,
-      "start": 457.5,
-      "text": "Any other questions or discussion or comments on R2?"
+      "start": 455.8,
+      "text": "Yes, sir, noted. Any other questions or discussion or comments on our two?"
     },
     {
-      "end": 464.2,
-      "start": 463.4,
-      "text": "Okay."
+      "end": 473.4,
+      "start": 463.6,
+      "text": "Okay, well, we have a commissioner with a motion, and this, this is the appropriate time. Commissioner Hubbard, if you'd like to present your motion Um, is there a second for your motion?"
     },
     {
-      "end": 466.9,
-      "start": 464.2,
-      "text": "We have a commissioner with a motion"
+      "end": 474.5,
+      "start": 474.1,
+      "text": "Second."
     },
     {
-      "end": 468.7,
-      "start": 466.9,
-      "text": "and this is the appropriate time."
+      "end": 478.1,
+      "start": 474.7,
+      "text": "Okay, you have a motion and a second. So move— please state your motion."
     },
     {
-      "end": 471.9,
-      "start": 468.7,
-      "text": "Commissioner Hubbard, if you'd like to present your motion,"
+      "end": 508.6,
+      "start": 478.6,
+      "text": "Yeah, thank you, Mr. Chairman. I move to revise the certification order and docket numbers 56298 and 56310 to deny certification of Plant McIntosh Unit 12 and to deny certification for at least 2,622 megawatts of additional resources that are not supported by executed contracts, beginning with Wansley Units 10 and 11 and Bowen Units 7 and 8, and to"
     },
     {
-      "end": 473.9,
-      "start": 471.9,
-      "text": "is there a second for your motion?"
+      "end": 524.6,
+      "start": 508.6,
+      "text": "adopt the load forecast based on executed contracts and modified it- modified by the accuracy improvements identified in staff's testimony, and to revise the certification order to identify the underlying facts and conclusions of law that support the resources to be certified."
     },
     {
-      "end": 476.2,
-      "start": 474.9,
-      "text": "Okay, you have a motion or second."
+      "end": 532.7,
+      "start": 525.6,
+      "text": "And the fact that they are in the public interest, and those resources with insufficient evidence to demonstrate being in the public interest."
     },
     {
-      "end": 478.8,
-      "start": 476.2,
-      "text": "So move, please state your motion."
+      "end": 546.8,
+      "start": 534.1,
+      "text": "And that's the motion. Now, the reason for this motion is that the record is clear. Plant McIntosh Unit 12 is not needed in the year 2031, even under the modeling that the company provided."
     },
     {
-      "end": 480.0,
-      "start": 478.8,
-      "text": "Yeah, thank you, Mr. Chairman."
-    },
-    {
-      "end": 482.4,
-      "start": 480.0,
-      "text": "I move to revise the certification order"
-    },
-    {
-      "end": 485.4,
-      "start": 482.4,
-      "text": "and docket numbers 56298 and 56310"
-    },
-    {
-      "end": 493.4,
-      "start": 489.2,
-      "text": "to deny certification of plant Macintosh Unit 12"
-    },
-    {
-      "end": 498.4,
-      "start": 493.4,
-      "text": "and to deny certification for at least 2,622 megawatts"
-    },
-    {
-      "end": 501.5,
-      "start": 498.4,
-      "text": "of additional resources that are not supported"
-    },
-    {
-      "end": 502.8,
-      "start": 501.5,
-      "text": "by executed contracts,"
-    },
-    {
-      "end": 505.9,
-      "start": 502.8,
-      "text": "beginning with Wandsley Units 10 and 11"
-    },
-    {
-      "end": 508.4,
-      "start": 505.9,
-      "text": "and Bowen Units 7 and 8,"
-    },
-    {
-      "end": 512.1,
-      "start": 508.4,
-      "text": "and to adopt the load forecast based on executed contracts"
-    },
-    {
-      "end": 515.2,
-      "start": 512.1,
-      "text": "and modified by the accuracy improvements"
-    },
-    {
-      "end": 517.6,
-      "start": 515.2,
-      "text": "identified in staff's testimony"
-    },
-    {
-      "end": 519.6,
-      "start": 517.6,
-      "text": "and to revise the certification order"
-    },
-    {
-      "end": 522.4,
-      "start": 519.6,
-      "text": "to identify the underlying facts and conclusions of law"
-    },
-    {
-      "end": 524.8,
-      "start": 522.4,
-      "text": "that support the resources to be certified"
-    },
-    {
-      "end": 527.8,
-      "start": 525.7,
-      "text": "and the fact that they are in the public interest"
-    },
-    {
-      "end": 530.8,
-      "start": 527.8,
-      "text": "and those resources with insufficient evidence"
-    },
-    {
-      "end": 533.0,
-      "start": 530.8,
-      "text": "to demonstrate being in the public interest."
-    },
-    {
-      "end": 535.3,
-      "start": 534.2,
-      "text": "And that's the motion."
-    },
-    {
-      "end": 537.8,
-      "start": 535.3,
-      "text": "Now, the reason for this motion"
-    },
-    {
-      "end": 539.6,
-      "start": 537.8,
-      "text": "is that the record is clear."
-    },
-    {
-      "end": 544.2,
-      "start": 539.6,
-      "text": "Plant Macintosh Unit 12 is not needed in the year 2031,"
-    },
-    {
-      "end": 546.9,
-      "start": 544.2,
-      "text": "even under the modeling that the company provided."
-    },
-    {
-      "end": 551.6,
+      "end": 558.7,
       "start": 546.9,
-      "text": "And Georgia statute requires a finding of need"
-    },
-    {
-      "end": 553.0,
-      "start": 551.6,
-      "text": "and being in the public interest"
-    },
-    {
-      "end": 555.4,
-      "start": 553.0,
-      "text": "at the time that the resources proposed to be used"
-    },
-    {
-      "end": 559.5,
-      "start": 555.4,
-      "text": "and that resource, that finding was not made."
-    },
-    {
-      "end": 563.7,
-      "start": 559.5,
-      "text": "Now, with respect to the 2,622 megawatts,"
+      "text": "And and Georgia statute requires a finding of need. And being in the public interest at the time that the resource is proposed to be used, and that resource- that finding was not made."
     },
     {
       "end": 566.2,
-      "start": 563.7,
-      "text": "that is tied to uncommitted load."
+      "start": 559.4,
+      "text": "Now, with respect to the 2,622 megawatts, that is tied to uncommitted load."
     },
     {
-      "end": 568.5,
+      "end": 588.7,
       "start": 566.2,
-      "text": "We do not have those executed contracts"
+      "text": "We do not have those executed contracts at the time of this motion and filing. And so there's a great risk here that we are not protecting residential and small commercial customers, and so we need uh a a commitment that uh will support the certification of uh at least those 2,622 megawatts."
     },
     {
-      "end": 570.4,
-      "start": 568.5,
-      "text": "at the time of this motion and filing."
-    },
-    {
-      "end": 573.1,
-      "start": 571.7,
-      "text": "And so there's a great risk here"
-    },
-    {
-      "end": 576.7,
-      "start": 573.1,
-      "text": "that we are not protecting residential"
-    },
-    {
-      "end": 578.4,
-      "start": 576.7,
-      "text": "and small commercial customers."
-    },
-    {
-      "end": 582.5,
-      "start": 578.4,
-      "text": "And so we need a commitment"
-    },
-    {
-      "end": 585.1,
-      "start": 582.5,
-      "text": "that will support the certification"
-    },
-    {
-      "end": 589.0,
-      "start": 585.1,
-      "text": "of at least those 2,622 megawatts."
-    },
-    {
-      "end": 590.7,
+      "end": 599.7,
       "start": 589.0,
-      "text": "We also need a load forecast"
+      "text": "We also need a load forecast that is based on uh an accurate assessment of load that is coming, and there were several um very reasonable adjustments that staff made."
     },
     {
-      "end": 594.2,
-      "start": 590.7,
-      "text": "that is based on an accurate assessment"
+      "end": 607.9,
+      "start": 600.9,
+      "text": "All of this to say that there were a number of legal defects in the order, and that's the reason for this motion that I'm presenting here."
     },
     {
-      "end": 595.7,
-      "start": 594.2,
-      "text": "of load that is coming."
-    },
-    {
-      "end": 599.0,
-      "start": 595.7,
-      "text": "And there were several very reasonable adjustments"
-    },
-    {
-      "end": 600.0,
-      "start": 599.0,
-      "text": "that staff made."
-    },
-    {
-      "end": 602.5,
-      "start": 601.0,
-      "text": "All of this to say that there were a number"
-    },
-    {
-      "end": 604.1,
-      "start": 602.5,
-      "text": "of legal defects in the order."
-    },
-    {
-      "end": 606.5,
-      "start": 604.1,
-      "text": "And that's the reason for this motion"
-    },
-    {
-      "end": 608.9,
-      "start": 606.5,
-      "text": "that I'm presenting here."
-    },
-    {
-      "end": 611.2,
+      "end": 615.5,
       "start": 608.9,
-      "text": "This overall reconsideration"
+      "text": "This overall reconsideration and the amendment that I'm providing, I want to just emphasize, is not anti-growth."
     },
     {
-      "end": 612.8,
-      "start": 611.2,
-      "text": "and the amendment that I'm providing,"
+      "end": 627.4,
+      "start": 615.6,
+      "text": "What it is is pro-consumer, it's pro-law, and it's pro-common sense. And I firmly believe that we can support Georgia's future without gambling with the livelihoods of those who are paying the bills today."
     },
     {
-      "end": 615.7,
-      "start": 612.8,
-      "text": "I want to just emphasize is not anti-growth."
-    },
-    {
-      "end": 618.2,
-      "start": 615.7,
-      "text": "What it is is pro-consumer."
-    },
-    {
-      "end": 621.2,
-      "start": 618.2,
-      "text": "It's pro-law and it's pro-common sense."
-    },
-    {
-      "end": 623.9,
-      "start": 621.2,
-      "text": "And I firmly believe that we can support Georgia's future"
-    },
-    {
-      "end": 625.8,
-      "start": 623.9,
-      "text": "without gambling with the livelihoods"
-    },
-    {
-      "end": 628.0,
-      "start": 625.8,
-      "text": "of those who are paying the bills today."
-    },
-    {
-      "end": 629.4,
+      "end": 629.8,
       "start": 628.0,
-      "text": "That's the motion, Chairman."
+      "text": "That's the motion, Chairman. Thank you."
     },
     {
-      "end": 630.2,
-      "start": 629.4,
-      "text": "Thank you."
+      "end": 635.0,
+      "start": 631.0,
+      "text": "Thank you, Commissioner Hubbard. Any, any comments or discussion on the motion?"
     },
     {
-      "end": 632.3,
-      "start": 631.1,
-      "text": "Thank you, Commissioner Hubbard."
+      "end": 647.6,
+      "start": 636.9,
+      "text": "Commissioner, you, uh, you talk about the risk, the revenue risk. Isn't that covered in the guarantees that has been presented in this case?"
     },
     {
-      "end": 635.3,
-      "start": 632.3,
-      "text": "Any comments or discussion on the motion?"
-    },
-    {
-      "end": 641.2,
-      "start": 637.0,
-      "text": "Commissioner, you talk about the risk,"
-    },
-    {
-      "end": 642.4,
-      "start": 641.2,
-      "text": "the revenue risk."
-    },
-    {
-      "end": 645.4,
-      "start": 643.3,
-      "text": "Isn't that covered in the guarantees"
-    },
-    {
-      "end": 647.8,
-      "start": 645.4,
-      "text": "that has been presented in this case?"
-    },
-    {
-      "end": 652.9,
+      "end": 668.2,
       "start": 648.4,
-      "text": "And is it also true that between now and the time"
+      "text": "And is it also true that between now and, and the time that, uh, McIntosh actually is supposedly to come online, that this commission has plenty of opportunity to review the history and and the forward look that we have rather than wait till we actually need it, then try to catch up."
     },
     {
-      "end": 657.1,
-      "start": 652.9,
-      "text": "that McIntosh actually is supposedly to come online,"
+      "end": 679.8,
+      "start": 670.4,
+      "text": "Sure. Well, uh with the the beginning of the certification, that is when the company can begin to spend money and then recover that from customers who will be bearing the risk."
     },
     {
-      "end": 660.1,
-      "start": 657.1,
-      "text": "that this commission has plenty of opportunity"
-    },
-    {
-      "end": 665.0,
-      "start": 660.1,
-      "text": "to review the history and the forward look that we have,"
-    },
-    {
-      "end": 667.2,
-      "start": 665.0,
-      "text": "rather than wait till we actually need it,"
-    },
-    {
-      "end": 668.4,
-      "start": 667.2,
-      "text": "then try to catch up?"
-    },
-    {
-      "end": 673.9,
-      "start": 670.5,
-      "text": "Sure, well, with the beginning of the certification,"
-    },
-    {
-      "end": 676.3,
-      "start": 673.9,
-      "text": "that is when the company can begin to spend money"
-    },
-    {
-      "end": 678.2,
-      "start": 676.3,
-      "text": "and then recover that from customers"
-    },
-    {
-      "end": 680.3,
-      "start": 678.2,
-      "text": "who will be bearing the risk."
-    },
-    {
-      "end": 681.8,
-      "start": 680.3,
-      "text": "And with respect to the revenues,"
-    },
-    {
-      "end": 684.3,
-      "start": 681.8,
-      "text": "we only have a guarantee and it's a loose guarantee,"
-    },
-    {
-      "end": 686.4,
-      "start": 684.3,
-      "text": "in my opinion, for only three years."
-    },
-    {
-      "end": 688.5,
-      "start": 686.4,
-      "text": "However, we're certifying in the case"
-    },
-    {
-      "end": 691.2,
-      "start": 688.5,
-      "text": "of these combined cycle units that I identified"
-    },
-    {
-      "end": 694.0,
-      "start": 691.2,
-      "text": "and in particular, plant McIntosh,"
+      "end": 686.3,
+      "start": 680.1,
+      "text": "And with respect to the revenues, we only have a guarantee, and it's a loose guarantee in my opinion, for only 3 years."
     },
     {
       "end": 697.2,
-      "start": 694.0,
-      "text": "that's a unit that needs to be paid off over 45 years."
+      "start": 686.3,
+      "text": "However, we're certifying in in the case of these combined cycle units that I identified, and in particular Plant McIntosh, that's a unit that needs to be paid off over 45 years."
     },
     {
-      "end": 701.1,
+      "end": 706.2,
       "start": 697.2,
-      "text": "So we have a guarantee of revenues for only three years."
+      "text": "So we have a guarantee of revenues for only 3 years, and we have a an expense, a cost that is uh much, much longer than that."
     },
     {
-      "end": 703.1,
-      "start": 701.1,
-      "text": "And we have an expense,"
-    },
-    {
-      "end": 706.3,
-      "start": 703.1,
-      "text": "a cost that is much, much longer than that."
-    },
-    {
-      "end": 708.6,
-      "start": 706.3,
-      "text": "So I'm not satisfied that there are"
-    },
-    {
-      "end": 712.7,
-      "start": 708.6,
-      "text": "the adequate consumer protections in place."
-    },
-    {
-      "end": 715.6,
-      "start": 713.6,
-      "text": "And if we certify those resources,"
-    },
-    {
-      "end": 718.4,
-      "start": 715.6,
-      "text": "then good money can be spent right now"
-    },
-    {
-      "end": 720.8,
-      "start": 718.4,
-      "text": "for resources that are not in the public interest"
+      "end": 712.4,
+      "start": 706.2,
+      "text": "So I'm not satisfied that there are the the the the the adequate consumer protections in place."
     },
     {
       "end": 723.0,
-      "start": 720.8,
-      "text": "and that haven't shown a legal need."
+      "start": 713.3,
+      "text": "Uh and if we certify those resources, then uh good money can be spent right now for for resources that are not in the public interest, and that haven't shown a legal need."
     },
     {
-      "end": 725.8,
+      "end": 726.7,
       "start": 723.0,
-      "text": "So that's really the basis for the motion"
+      "text": "So that's really the basis for the motion that I put forward."
     },
     {
-      "end": 728.9,
-      "start": 725.8,
-      "text": "that I put forward."
-    },
-    {
-      "end": 730.0,
-      "start": 728.9,
+      "end": 729.8,
+      "start": 728.8,
       "text": "Any other questions?"
     },
     {
-      "end": 733.2,
-      "start": 731.1,
+      "end": 732.3,
+      "start": 731.0,
       "text": "Mr. Chairman, I have a question."
     },
     {
-      "end": 734.0,
-      "start": 733.2,
+      "end": 733.6,
+      "start": 733.1,
       "text": "Go ahead."
     },
     {
-      "end": 737.8,
-      "start": 734.8,
-      "text": "So the motion mentions plants,"
+      "end": 741.4,
+      "start": 734.9,
+      "text": "So the motion mentions plants, the units at Plant Bowen, Plant McIntosh, Plant Wansley."
     },
     {
-      "end": 741.6,
-      "start": 737.8,
-      "text": "the units of plant Bowen, plant McIntosh, plant Lonsley."
-    },
-    {
-      "end": 745.0,
+      "end": 744.9,
       "start": 743.0,
       "text": "Are those all natural gas units?"
     },
     {
-      "end": 748.7,
-      "start": 747.6,
-      "text": "They happen to be,"
+      "end": 752.8,
+      "start": 747.3,
+      "text": "Uh, they happen to be. They also happen to be among the most costly resources that are in this certification."
     },
     {
-      "end": 751.5,
-      "start": 748.7,
-      "text": "they also happen to be among the most costly resources"
-    },
-    {
-      "end": 753.9,
-      "start": 751.5,
-      "text": "that are in this certification."
-    },
-    {
-      "end": 756.1,
+      "end": 755.9,
       "start": 753.9,
       "text": "But they're all natural gas, correct?"
     },
     {
-      "end": 759.6,
-      "start": 757.3,
-      "text": "The only thing in the certification is natural gas"
+      "end": 761.0,
+      "start": 757.0,
+      "text": "Uh, the only thing in the certification is natural gas and battery energy storage."
     },
     {
-      "end": 761.2,
-      "start": 759.6,
-      "text": "and battery energy storage."
-    },
-    {
-      "end": 763.8,
+      "end": 768.7,
       "start": 762.1,
-      "text": "But those are natural gas."
+      "text": "But those are natural gas. You're not recommending any of the battery storage projects to be removed, correct?"
     },
     {
-      "end": 766.8,
-      "start": 763.8,
-      "text": "You're not recommending any of the battery storage projects"
-    },
-    {
-      "end": 769.8,
-      "start": 766.8,
-      "text": "to be removed, correct?"
-    },
-    {
-      "end": 773.4,
+      "end": 778.3,
       "start": 769.8,
-      "text": "I'm recommending that at least certainly plant McIntosh"
+      "text": "I'm recommending that at least, uh, certainly Plant McIntosh, and then at least 2,622 megawatts, starting with the most costly resources."
     },
     {
-      "end": 776.5,
-      "start": 773.4,
-      "text": "and then at least 2,622 megawatts"
+      "end": 780.7,
+      "start": 778.5,
+      "text": "Which are the combined cycle resources."
     },
     {
-      "end": 778.6,
-      "start": 776.5,
-      "text": "starting with the most costly resources"
+      "end": 786.5,
+      "start": 782.7,
+      "text": "Does your motion remove any battery energy storage projects?"
     },
     {
-      "end": 782.8,
-      "start": 778.6,
-      "text": "which are the combined cycle resources."
-    },
-    {
-      "end": 784.2,
-      "start": 782.8,
-      "text": "Does your motion remove"
-    },
-    {
-      "end": 789.7,
-      "start": 784.2,
-      "text": "any battery energy storage projects?"
-    },
-    {
-      "end": 791.1,
+      "end": 791.0,
       "start": 789.7,
       "text": "Not specifically, no."
     },
     {
-      "end": 796.0,
-      "start": 792.2,
+      "end": 793.2,
+      "start": 792.1,
       "text": "Thank you, Mr. Chairman."
     },
     {
-      "end": 801.0,
+      "end": 810.8,
       "start": 796.0,
-      "text": "Staff legal, since there is a question or a challenge"
+      "text": "Staff, uh, legal, since there is a question or a challenge to the legality of this public interest staff company stipulation, and, and this particular motion addressed that."
     },
     {
-      "end": 805.6,
-      "start": 801.4,
-      "text": "to the legality of this public interest staff"
+      "end": 818.3,
+      "start": 810.8,
+      "text": "I would just like for legal to- if you don't- if you could, to just weigh in on that, uh, challenge."
     },
     {
-      "end": 806.9,
-      "start": 805.6,
-      "text": "and company stipulation"
-    },
-    {
-      "end": 810.7,
-      "start": 808.2,
-      "text": "and this particular motion addressed that."
-    },
-    {
-      "end": 813.3,
-      "start": 810.7,
-      "text": "I would just like for legal,"
-    },
-    {
-      "end": 832.8,
-      "start": 814.6,
-      "text": "if you could, to just weigh in on that challenge."
-    },
-    {
-      "end": 834.8,
+      "end": 835.0,
       "start": 832.8,
-      "text": "Sorry, put you on the spot."
+      "text": "Sorry to put you on the spot, but there's-"
     },
     {
-      "end": 839.5,
-      "start": 836.6,
-      "text": "As I discussed at the committee meetings last week's"
+      "end": 843.5,
+      "start": 835.9,
+      "text": "um, as I discussed at the committee meetings last week, uh, PIA staff feels that the order uh is legally sufficient."
     },
     {
-      "end": 843.7,
-      "start": 839.5,
-      "text": "PIA staff feels that the order is legally sufficient."
+      "end": 854.9,
+      "start": 844.0,
+      "text": "Um, it is not required under Georgia law that uh all the facts supporting the order be uh specifically laid out in the order."
     },
     {
-      "end": 846.7,
-      "start": 844.5,
-      "text": "It is not required under Georgia law"
+      "end": 881.1,
+      "start": 856.5,
+      "text": "Uh, and there is case law on the subject. I'm going back to, uh, I believe it's the 1990 case of, uh, Georgia Power versus Georgia Public Service Commission, where the Georgia Supreme Court discussed that, as I, as I said, that, you know, all the facts need not be supported."
     },
     {
-      "end": 851.6,
-      "start": 846.7,
-      "text": "that all the facts supporting the order"
+      "end": 893.4,
+      "start": 881.4,
+      "text": "Um, also, the the key issue under the statute is whether, um, you know, the the the resources that are being certified will provide an economical and reliable source of energy."
     },
     {
-      "end": 855.1,
-      "start": 851.6,
-      "text": "be specifically laid out in the order."
+      "end": 910.3,
+      "start": 893.9,
+      "text": "Uh, given the stipulation and uh the guarantees that the company has made, we believe that uh the the fundamental standard has been met, that these resources with the guarantees uh will provide that reliable and economical source of energy."
     },
     {
-      "end": 859.5,
-      "start": 856.9,
-      "text": "And there is case law on the subject."
-    },
-    {
-      "end": 862.6,
-      "start": 861.1,
-      "text": "I'm going back to,"
-    },
-    {
-      "end": 870.0,
-      "start": 863.6,
-      "text": "I believe it's the 1990 case of Georgia Power"
-    },
-    {
-      "end": 872.6,
-      "start": 870.5,
-      "text": "versus Georgia Public Service Commission"
-    },
-    {
-      "end": 877.2,
-      "start": 872.6,
-      "text": "where the Georgia Supreme Court discussed that,"
-    },
-    {
-      "end": 881.7,
-      "start": 877.2,
-      "text": "as I said, that all the facts need not be supported."
-    },
-    {
-      "end": 885.8,
-      "start": 881.7,
-      "text": "Also, the key issue under the statute is whether"
-    },
-    {
-      "end": 890.4,
-      "start": 888.6,
-      "text": "the resources that are being certified"
-    },
-    {
-      "end": 893.6,
-      "start": 890.4,
-      "text": "will provide an economical and reliable source of energy."
-    },
-    {
-      "end": 898.0,
-      "start": 894.1,
-      "text": "Given the stipulation and the guarantees"
-    },
-    {
-      "end": 899.3,
-      "start": 898.0,
-      "text": "that the company has made,"
-    },
-    {
-      "end": 903.9,
-      "start": 899.3,
-      "text": "we believe that the fundamental standard has been met"
-    },
-    {
-      "end": 907.1,
-      "start": 903.9,
-      "text": "that these resources with the guarantees"
-    },
-    {
-      "end": 910.4,
-      "start": 907.1,
-      "text": "will provide that reliable and economical source of energy."
-    },
-    {
-      "end": 911.6,
+      "end": 910.8,
       "start": 910.4,
       "text": "Thank you."
     },
     {
-      "end": 918.8,
+      "end": 913.8,
       "start": 911.6,
       "text": "How does the statute define need?"
     },
     {
-      "end": 919.6,
-      "start": 918.8,
+      "end": 919.7,
+      "start": 918.6,
       "text": "I'm sorry, Commissioner."
     },
     {
-      "end": 923.0,
-      "start": 919.6,
-      "text": "How does the statute define need?"
+      "end": 930.7,
+      "start": 919.7,
+      "text": "How does the statute define need? Should we not only- we should be certifying, uh, the need of current actual customers."
     },
     {
-      "end": 924.1,
-      "start": 923.0,
-      "text": "Should we not only,"
-    },
-    {
-      "end": 927.9,
-      "start": 924.1,
-      "text": "we should be certifying the need"
-    },
-    {
-      "end": 930.9,
-      "start": 927.9,
-      "text": "of current actual customers."
-    },
-    {
-      "end": 934.8,
+      "end": 938.8,
       "start": 930.9,
-      "text": "Need doesn't mean that a utility can,"
+      "text": "Need doesn't mean that a utility can, um, you know, what they would like to have for economic development."
     },
     {
-      "end": 939.1,
-      "start": 936.4,
-      "text": "what they would like to have for economic development."
-    },
-    {
-      "end": 943.0,
+      "end": 943.6,
       "start": 939.1,
-      "text": "It means no obligation to serve actual customers."
+      "text": "It means no obligation to serve actual customers. Is that correct?"
     },
     {
-      "end": 944.7,
-      "start": 943.0,
-      "text": "Is that correct?"
-    },
-    {
-      "end": 946.9,
-      "start": 944.7,
-      "text": "There are a couple of statutes, Commissioner."
-    },
-    {
-      "end": 950.5,
-      "start": 946.9,
-      "text": "I'm looking here at 46-3A-4,"
-    },
-    {
-      "end": 954.1,
-      "start": 950.5,
-      "text": "which I believe is the starting point"
-    },
-    {
-      "end": 956.5,
-      "start": 954.1,
-      "text": "for any sort of legal analysis,"
-    },
-    {
-      "end": 961.5,
-      "start": 956.5,
-      "text": "which states that the commission shall grant a certificate"
-    },
-    {
-      "end": 967.6,
-      "start": 963.0,
-      "text": "when it is required by public convenience and necessity,"
-    },
-    {
-      "end": 972.2,
-      "start": 967.6,
-      "text": "which provides a broad standard for the commission to act"
-    },
-    {
-      "end": 974.8,
-      "start": 972.2,
-      "text": "in determining when that need is."
-    },
-    {
-      "end": 978.9,
-      "start": 974.8,
-      "text": "Also, given the fact that this was a certification request"
-    },
-    {
-      "end": 983.9,
-      "start": 978.9,
-      "text": "for specific years between 2029 and 2031,"
-    },
-    {
-      "end": 988.7,
-      "start": 986.2,
-      "text": "it is clear from the commission's order"
-    },
-    {
-      "end": 992.1,
-      "start": 988.7,
-      "text": "that there will be a need between that period"
+      "end": 973.9,
+      "start": 944.5,
+      "text": "There are a couple statutes, uh, Commissioner. I'm looking here at, uh, 46-3A-4, which I believe is the, the starting point for any sort of legal analysis, uh, which states that, uh, you know, this— the Commission shall grant a certificate, uh, when it is required by quote, public convenience and necessity, uh, which provides a broad standard for the Commission to act in determining when that need is."
     },
     {
       "end": 994.0,
-      "start": 992.1,
-      "text": "that will be met by those resources."
+      "start": 974.3,
+      "text": "Um, also, given the fact that this was a certification request for specific years between uh 2029 and 2031, um, it it is clear from the Commission's order that there will be a need between that period that will be met by those resources."
     },
     {
-      "end": 996.4,
+      "end": 996.1,
       "start": 994.0,
       "text": "So it does meet the statute in that regard."
     },
     {
-      "end": 999.1,
+      "end": 996.6,
       "start": 996.4,
       "text": "Okay."
     },
     {
-      "end": 999.9,
+      "end": 999.4,
       "start": 999.1,
       "text": "Thank you."
     },
     {
-      "end": 1000.8,
-      "start": 999.9,
+      "end": 1000.2,
+      "start": 999.5,
       "text": "Thank you."
     },
     {
-      "end": 1003.3,
-      "start": 1000.8,
-      "text": "And I have a question as well for staff."
+      "end": 1008.9,
+      "start": 1000.7,
+      "text": "And uh I have a question as well for staff. Um does the- so we're focused on the years 2029 through 2031."
     },
     {
-      "end": 1009.1,
-      "start": 1005.5,
-      "text": "So we're focused on the years 2029 through 2031."
-    },
-    {
-      "end": 1011.6,
-      "start": 1010.1,
-      "text": "Where is the risk?"
-    },
-    {
-      "end": 1014.8,
-      "start": 1011.6,
-      "text": "Who holds the risk if we certify these resources"
-    },
-    {
-      "end": 1016.6,
-      "start": 1014.8,
-      "text": "to meet that need in those three years"
-    },
-    {
-      "end": 1020.1,
-      "start": 1016.6,
-      "text": "and the load does not materialize as suggested"
-    },
-    {
-      "end": 1023.8,
-      "start": 1020.1,
-      "text": "and forecasted by the company?"
-    },
-    {
-      "end": 1027.0,
-      "start": 1023.8,
-      "text": "I think, Commissioner, that the stipulation is very clear"
-    },
-    {
-      "end": 1030.0,
-      "start": 1027.0,
-      "text": "that Georgia Power Company bears that risk"
+      "end": 1021.8,
+      "start": 1010.4,
+      "text": "Where is the risk? Who holds the risk if we certify these resources to meet that need in those 3 years and the load does not materialize as suggested and forecasted by the company?"
     },
     {
       "end": 1033.5,
-      "start": 1030.0,
-      "text": "within those need years between 2029 and 2031."
+      "start": 1023.7,
+      "text": "I think, Commissioner, that the stipulation is very clear that Georgia Power Company bears that risk within those need years between 2029 and 2031."
     },
     {
-      "end": 1037.7,
-      "start": 1035.3,
-      "text": "And outside of those years, though,"
+      "end": 1044.1,
+      "start": 1035.2,
+      "text": "And outside of those years, though, we don't have- the staff doesn't have an opinion on those, those years outside of 2029, 2030, and 2031."
     },
     {
-      "end": 1040.3,
-      "start": 1037.8,
-      "text": "we don't have, the staff doesn't have an opinion"
+      "end": 1052.2,
+      "start": 1045.7,
+      "text": "Uh, the the staff does not believe that the uh company's forecast is entirely unreasonable."
     },
     {
-      "end": 1044.2,
-      "start": 1040.3,
-      "text": "on those years outside of 2029, 2030, and 2031."
+      "end": 1066.5,
+      "start": 1052.7,
+      "text": "Uh, we do believe that load will materialize during that period afterwards, although, um, you know, any load forecast is gonna be certain uh subject to a fair amount of uncertainty, and these are somewhat uncertain times."
     },
     {
-      "end": 1048.1,
-      "start": 1046.4,
-      "text": "The staff does not believe"
-    },
-    {
-      "end": 1052.9,
-      "start": 1048.1,
-      "text": "that the company's forecast is entirely unreasonable."
-    },
-    {
-      "end": 1055.5,
-      "start": 1052.9,
-      "text": "We do believe that load will materialize"
-    },
-    {
-      "end": 1057.6,
-      "start": 1055.5,
-      "text": "during that period afterwards."
-    },
-    {
-      "end": 1060.5,
-      "start": 1057.6,
-      "text": "Although, you know, any load forecast"
-    },
-    {
-      "end": 1064.5,
-      "start": 1060.5,
-      "text": "is gonna be subject to a fair amount of uncertainty."
-    },
-    {
-      "end": 1066.6,
-      "start": 1064.5,
-      "text": "And these are somewhat uncertain times,"
-    },
-    {
-      "end": 1071.5,
+      "end": 1071.3,
       "start": 1066.6,
-      "text": "but the guarantee is for the 2029 to 2031 period."
+      "text": "But uh the guarantee is for the 2029 to 2031 period."
     },
     {
-      "end": 1075.0,
+      "end": 1083.7,
       "start": 1072.5,
-      "text": "I would add there's a substantial amount of risk"
+      "text": "I would add there's a substantial amount of risk in that load forecast. I toured a data center just 2 weeks ago that was built 7 years ago and has not achieved two-thirds of its capacity."
     },
     {
-      "end": 1076.3,
-      "start": 1075.0,
-      "text": "in that load forecast."
+      "end": 1089.8,
+      "start": 1084.5,
+      "text": "So there is a real risk that uh we're certifying resources for load that may not arrive."
     },
     {
-      "end": 1079.2,
-      "start": 1076.3,
-      "text": "I toured a data center just two weeks ago"
+      "end": 1098.5,
+      "start": 1090.3,
+      "text": "That is a concern, Commissioner, and staff is dedicated towards continuing to monitor how that load materializes."
     },
     {
-      "end": 1080.7,
-      "start": 1079.2,
-      "text": "that was built seven years ago"
+      "end": 1106.7,
+      "start": 1098.9,
+      "text": "Through the quarterly large load uh reports that Georgia Power has committed to provide in the last IRP."
     },
     {
-      "end": 1084.6,
-      "start": 1080.7,
-      "text": "and has not achieved two thirds of its capacity."
+      "end": 1115.9,
+      "start": 1107.1,
+      "text": "Uh and there are additional statutes which allow the Commission to continue to review uh whether those resources are needed."
     },
     {
-      "end": 1088.1,
-      "start": 1084.6,
-      "text": "So there is a real risk that we're certifying resources"
+      "end": 1138.9,
+      "start": 1116.2,
+      "text": "And also the company has committed uh to continually evaluate whether the resources were needed and has identified a number of uh contingency measures that they can take uh, going forward, uh, and they have an economic and business interest in maintaining, uh, that, that level of surveillance to make sure that the resources are needed."
     },
     {
-      "end": 1090.4,
-      "start": 1088.1,
-      "text": "for load that may not arrive."
-    },
-    {
-      "end": 1092.3,
-      "start": 1090.4,
-      "text": "That is a concern, Commissioner,"
-    },
-    {
-      "end": 1096.5,
-      "start": 1092.3,
-      "text": "and staff is dedicated towards continuing to monitor"
-    },
-    {
-      "end": 1098.8,
-      "start": 1096.5,
-      "text": "how that load materializes"
-    },
-    {
-      "end": 1102.3,
-      "start": 1098.8,
-      "text": "through the quarterly large load reports"
-    },
-    {
-      "end": 1107.0,
-      "start": 1102.3,
-      "text": "that Georgia Power has committed to provide in the last IRP."
-    },
-    {
-      "end": 1109.2,
-      "start": 1107.0,
-      "text": "And there are additional statutes"
-    },
-    {
-      "end": 1113.9,
-      "start": 1109.2,
-      "text": "which allow the commission to continue to review"
-    },
-    {
-      "end": 1116.1,
-      "start": 1113.9,
-      "text": "whether those resources are needed."
-    },
-    {
-      "end": 1119.0,
-      "start": 1116.1,
-      "text": "And also the company has committed"
-    },
-    {
-      "end": 1121.2,
-      "start": 1119.0,
-      "text": "to continually evaluate"
-    },
-    {
-      "end": 1122.7,
-      "start": 1121.2,
-      "text": "whether the resources were needed"
-    },
-    {
-      "end": 1126.6,
-      "start": 1122.7,
-      "text": "and has identified a number of contingency measures"
-    },
-    {
-      "end": 1129.8,
-      "start": 1126.6,
-      "text": "that they can take going forward"
-    },
-    {
-      "end": 1132.3,
-      "start": 1129.8,
-      "text": "and they have an economic and business interest"
-    },
-    {
-      "end": 1136.6,
-      "start": 1132.3,
-      "text": "in maintaining that level of surveillance"
-    },
-    {
-      "end": 1140.7,
-      "start": 1136.6,
-      "text": "to make sure that the resources are needed."
-    },
-    {
-      "end": 1141.5,
+      "end": 1141.1,
       "start": 1140.7,
       "text": "Thank you."
     },
     {
-      "end": 1144.9,
+      "end": 1145.5,
       "start": 1142.5,
-      "text": "All right, any other questions?"
+      "text": "All right, any other questions? Thank you, sir."
     },
     {
-      "end": 1145.7,
-      "start": 1144.9,
-      "text": "Thank you, sir."
-    },
-    {
-      "end": 1146.6,
-      "start": 1145.7,
+      "end": 1146.2,
+      "start": 1145.5,
       "text": "Thank you."
     },
     {
-      "end": 1148.6,
+      "end": 1154.8,
       "start": 1147.8,
-      "text": "All right."
+      "text": "All right, um, first we'll take up a vote on Commissioner Hubbard's motion on R2."
     },
     {
-      "end": 1154.0,
-      "start": 1149.6,
-      "text": "First, we'll take up a vote on Commissioner Hubbard's motion"
+      "end": 1163.5,
+      "start": 1155.4,
+      "text": "Uh, his- so at this time, you've heard we've got a motion and a second on from Commissioner Hubbard's motion."
     },
     {
-      "end": 1154.9,
-      "start": 1154.0,
-      "text": "on R2."
+      "end": 1168.7,
+      "start": 1163.8,
+      "text": "All in favor of Commissioner Hubbard's motion on R2, say aye."
     },
     {
-      "end": 1160.4,
-      "start": 1157.3,
-      "text": "So at this time, you've heard we've got a motion"
-    },
-    {
-      "end": 1163.9,
-      "start": 1160.4,
-      "text": "and a second from Commissioner Hubbard's motion."
-    },
-    {
-      "end": 1167.7,
-      "start": 1163.9,
-      "text": "All in favor of Commissioner Hubbard's motion on R2,"
-    },
-    {
-      "end": 1169.1,
-      "start": 1167.7,
-      "text": "say aye."
-    },
-    {
-      "end": 1169.9,
-      "start": 1169.1,
+      "end": 1169.5,
+      "start": 1169.2,
       "text": "Aye."
     },
     {
-      "end": 1171.3,
-      "start": 1169.9,
+      "end": 1170.4,
+      "start": 1169.6,
       "text": "Aye."
     },
     {
-      "end": 1172.5,
-      "start": 1171.3,
+      "end": 1172.3,
+      "start": 1171.2,
       "text": "Any opposed?"
     },
     {
-      "end": 1173.3,
+      "end": 1172.9,
       "start": 1172.5,
       "text": "No."
     },
     {
-      "end": 1174.1,
-      "start": 1173.3,
+      "end": 1173.5,
+      "start": 1172.9,
       "text": "Nay."
     },
     {
-      "end": 1175.1,
-      "start": 1174.1,
+      "end": 1174.0,
+      "start": 1173.5,
       "text": "No."
     },
     {
-      "end": 1176.4,
-      "start": 1175.1,
-      "text": "All right."
+      "end": 1190.6,
+      "start": 1175.2,
+      "text": "All right, the motion fails, uh, to pass on a vote of 3 to 2, with Commissioners- with Commissioner Hubbard and Johnson voting aye, and Commissioners Shaw, McDonald, and Pridemore voting no."
     },
     {
-      "end": 1181.4,
-      "start": 1176.4,
-      "text": "The motion fails to pass on a vote of three to two"
+      "end": 1198.2,
+      "start": 1190.6,
+      "text": "So the motion fails to pass. Okay, we'll move on to the question at hand on R2. You've heard staff's recommendation on R2."
     },
     {
-      "end": 1184.9,
-      "start": 1181.8,
-      "text": "with commissioners, with Commissioner Hubbard"
+      "end": 1202.2,
+      "start": 1198.3,
+      "text": "All in favor of staff's recommendation, say aye. Aye."
     },
     {
-      "end": 1188.7,
-      "start": 1184.9,
-      "text": "and Johnson voting yay and Commissioner Shaw."
-    },
-    {
-      "end": 1190.7,
-      "start": 1188.7,
-      "text": "McDonald and Pridemore voting no."
-    },
-    {
-      "end": 1192.3,
-      "start": 1190.7,
-      "text": "So the motion fails to pass."
-    },
-    {
-      "end": 1195.5,
-      "start": 1192.3,
-      "text": "Okay, we'll move on to the question at hand on R2."
-    },
-    {
-      "end": 1198.5,
-      "start": 1195.5,
-      "text": "You've heard staff's recommendation on R2."
-    },
-    {
-      "end": 1201.7,
-      "start": 1198.5,
-      "text": "All in favor of staff's recommendation, say aye."
-    },
-    {
-      "end": 1202.7,
-      "start": 1201.7,
+      "end": 1203.2,
+      "start": 1202.6,
       "text": "Aye."
     },
     {
-      "end": 1203.8,
-      "start": 1202.7,
-      "text": "Aye."
-    },
-    {
-      "end": 1205.5,
-      "start": 1203.8,
+      "end": 1204.6,
+      "start": 1203.9,
       "text": "Any opposed?"
     },
     {
-      "end": 1206.8,
+      "end": 1206.1,
       "start": 1205.6,
       "text": "Nay."
     },
     {
-      "end": 1210.3,
-      "start": 1206.8,
-      "text": "Okay, the motion, R2 passes with a vote of three to two."
+      "end": 1215.5,
+      "start": 1206.6,
+      "text": "Okay, the mo- uh, R2 passes with a vote of 3 to 2, with Commissioner Shaw, McDonald, and Pridemore voting yay, Commissioners Hubbard and Johnson voting no."
     },
     {
-      "end": 1213.4,
-      "start": 1210.3,
-      "text": "Commissioner Shaw, McDonald and Pridemore voting yay."
+      "end": 1224.4,
+      "start": 1215.8,
+      "text": "So R2 passes. We'll move on to the, uh, uh, administrative affairs."
     },
     {
-      "end": 1216.1,
-      "start": 1213.4,
-      "text": "Commissioners Hubbard and Johnson voting no."
+      "end": 1230.8,
+      "start": 1224.4,
+      "text": "Was there- but before, was there any other item or business matter to be taken up on the utility agenda?"
     },
     {
-      "end": 1217.4,
-      "start": 1216.1,
-      "text": "So R2 passes."
+      "end": 1241.7,
+      "start": 1231.1,
+      "text": "All right, we'll move on to administrative affairs. We have a consent agenda for administrative affairs. Does any commissioner wish to hold any item or move it from the consent agenda to the regular agenda?"
     },
     {
-      "end": 1222.4,
-      "start": 1217.4,
-      "text": "We'll move on to the administrative affairs."
-    },
-    {
-      "end": 1227.8,
-      "start": 1224.5,
-      "text": "Was there, but beforehand, was there any other item"
-    },
-    {
-      "end": 1231.3,
-      "start": 1227.8,
-      "text": "or matter to be taken up on the utility agenda?"
-    },
-    {
-      "end": 1233.8,
-      "start": 1231.3,
-      "text": "All right, we'll move on to administrative affairs."
-    },
-    {
-      "end": 1236.9,
-      "start": 1233.8,
-      "text": "We have a consent agenda for administrative affairs."
-    },
-    {
-      "end": 1238.7,
-      "start": 1236.9,
-      "text": "Does any commissioner wish to hold any item"
-    },
-    {
-      "end": 1241.9,
-      "start": 1238.7,
-      "text": "or move it from the consent agenda to the regular agenda?"
-    },
-    {
-      "end": 1244.7,
+      "end": 1247.2,
       "start": 1243.1,
-      "text": "If not, all in favor of approving"
+      "text": "If not, all in favor of approving the administrative affairs consent agenda, say aye."
     },
     {
-      "end": 1247.5,
-      "start": 1244.7,
-      "text": "the administrative affairs consent agenda, say aye."
-    },
-    {
-      "end": 1248.4,
-      "start": 1247.5,
+      "end": 1248.0,
+      "start": 1247.3,
       "text": "Aye."
     },
     {
-      "end": 1249.3,
-      "start": 1248.4,
+      "end": 1248.8,
+      "start": 1248.0,
       "text": "Aye."
     },
     {
-      "end": 1250.2,
+      "end": 1249.8,
       "start": 1249.3,
       "text": "Any opposed?"
     },
     {
-      "end": 1251.0,
-      "start": 1250.2,
+      "end": 1250.0,
+      "start": 1249.8,
       "text": "Aye."
     },
     {
-      "end": 1254.2,
-      "start": 1251.0,
-      "text": "Administrative affairs consent agenda passes unanimously."
+      "end": 1259.5,
+      "start": 1250.9,
+      "text": "Administrative affairs consent agenda passes unanimously. Is there any other business to be taken up today? All right, well, thank you all for being here, and thank you for your time."
     },
     {
-      "end": 1257.3,
-      "start": 1254.2,
-      "text": "Is there any other business to be taken up today?"
-    },
-    {
-      "end": 1258.6,
-      "start": 1257.3,
-      "text": "All right, well, thank y'all for being here"
-    },
-    {
-      "end": 1260.4,
-      "start": 1258.6,
-      "text": "and thank you for your time."
-    },
-    {
-      "end": 1261.6,
-      "start": 1260.4,
-      "text": "We are adjourned."
+      "end": 1261.9,
+      "start": 1259.9,
+      "text": "Um, we are adjourned."
     }
   ]
 }
