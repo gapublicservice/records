@@ -88,7 +88,7 @@ KEY_SERVICE, KEY_ACCOUNT = "psc-transcripts-github", "records"
 AAI_SERVICE, AAI_ACCOUNT = "psc-transcripts-assemblyai", "records"
 AAI_URL = "https://api.assemblyai.com"
 AAI_MODEL = "assemblyai-stt-3-7"
-REDO_BATCH = 6  # transcripts redone through AssemblyAI per run that finds nothing new
+REDO_BATCH = 200  # all of them in one run (Paul, Dec 11: "All in one run")
 # Names and words the speech-to-text often gets wrong, given to it as hints. Public officials,
 # Commission Staff, companies and program words only: never private parties or their counsel.
 TERMS = ["Georgia Public Service Commission", "Chairman Shaw", "Commissioner McDonald",
