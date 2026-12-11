@@ -54,6 +54,10 @@
   "journal": {
    "label": "The Journal (Talbot County), Sept. 9, 2026",
    "url": "https://tjournalnews.com/News/article/preview/?date=2026x09x09&keyword=power"
+  },
+  "rus_ecgr_ea": {
+   "label": "USDA Rural Utilities Service, East Central Georgia Reliability Projects final environmental assessment, June 2025 (names Walton County for the Jacks Creek station)",
+   "url": "https://www.rd.usda.gov/media/file/download/final-ecgrp-environmental-assessment-508-compliant-0692025.pdf"
   }
  },
  "projects": [
@@ -164,13 +168,16 @@
    "owner": "MEAG Power",
    "kind": "New substation",
    "size": "230 kV; Georgia Power loops the Doyle-Monroe line into it",
-   "counties": [],
+   "counties": [
+    "Walton"
+   ],
    "planned_year": null,
    "current_year": 2027,
-   "status": "In the regional plan and the federal finding for the East Central Georgia package, which names no county for this station",
+   "status": "In the regional plan and the federal review of the East Central Georgia package",
    "sources": [
     "rus_ecgr",
-    "sertp26"
+    "sertp26",
+    "rus_ecgr_ea"
    ],
    "checked": "confirmed",
    "check_note": "A federal finding and the regional plan both list it."

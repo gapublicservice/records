@@ -243,6 +243,20 @@ def map_html(lists: list[dict], e=html.escape, reg: dict | None = None) -> str:
     except (OSError, ValueError):
         return ""
     ps, left_off = pins(lists, geo)
+    off_groups = []
+    for lst in lists:
+        names = [x["name"] for x in lst["projects"] if not [c for c in x.get("counties", []) if c in geo["counties"]]]
+        if names:
+            off_groups.append((lst["layer"], names))
+    off_list = ""
+    if off_groups:
+        off_list = (f'<h3 id="rm-off">Not on the map yet ({left_off})</h3>'
+                    '<p class="muted">These have no county named in their source yet, so they have no pin. '
+                    'Each one is listed with its source <a href="#unplaced">in the table below</a>.</p>'
+                    '<div class="rm-off">' + "".join(
+                        f'<div><div class="rm-k">{e(layer)} ({len(names)})</div><ul>'
+                        + "".join(f"<li>{e(nm)}</li>" for nm in names) + "</ul></div>"
+                        for layer, names in off_groups) + "</div>")
     vb = " ".join(str(v) for v in geo["viewBox"])
     county_paths = "".join(f'<path data-c="{e(n, quote=True)}" d="{c["d"]}"><title>{e(n)} County</title></path>'
                            for n, c in geo["counties"].items())
@@ -318,23 +332,28 @@ def map_html(lists: list[dict], e=html.escape, reg: dict | None = None) -> str:
                       + (f' {plants_off} plant{"s" if plants_off != 1 else ""} with no location in EIA\'s list {"are" if plants_off != 1 else "is"} left off.' if plants_off else ""))
     toggles = (f'<label><input type="checkbox" data-layer="plant" checked> Power plants ({len(pls)})</label>'
                f'<label><input type="checkbox" data-layer="proj" checked> Power lines and gas projects ({len(ps)})</label>') if pls else ""
-    plant_key = ('<span><i class="kp"></i>Plant built since 2020</span><span><i class="kp planned"></i>Plant planned</span>'
-                 '<span><i class="kp retired"></i>Plant retired since 2020</span>') if pls else ""
+    plant_key = ('<span><i class="kp"></i>Built since 2020</span><span><i class="kp planned"></i>Planned</span>'
+                 '<span><i class="kp retired"></i>Retired since 2020</span>') if pls else ""
     return f"""<h2 id="map">Map of {"power plants, " if pls else ""}transmission lines and gas projects</h2>
 <p>{len(ps)} projects on the map: {len(ps) - gas_n} power lines and substations, {gas_n} gas pipelines and plants. Hover over a pin, or tap it on a phone, to see the project, and the counties its source names are shaded. A pin sits in one of those counties; it does not mark a street address or the line's route.{off}{plant_line}</p>
 <div class="rm" id="rm">
 {'<div class="rm-show mono">' + toggles + '</div>' if toggles else ""}
-<div class="rm-key mono"><span><i class="kc"></i>Power line or substation</span><span><i class="kd"></i>Gas pipeline or plant</span><span><i class="kc"></i>Confirmed by a second source ({n["confirmed"]})</span><span><i class="kc half"></i>Partly confirmed ({n["partly"]})</span><span><i class="kc open"></i>One source so far ({n["one source"]})</span>{plant_key}</div>
+<div class="rm-key mono"><b>Projects</b><span><i class="kc"></i>Power line or substation</span><span><i class="kd"></i>Gas pipeline or plant</span><span><i class="kc"></i>Confirmed by a second source ({n["confirmed"]})</span><span><i class="kc half"></i>Partly confirmed ({n["partly"]})</span><span><i class="kc open"></i>One source so far ({n["one source"]})</span></div>
+{'<div class="rm-key mono"><b>Power plants</b>' + plant_key + '</div>' if plant_key else ""}
 <div class="rm-wrap"><svg viewBox="{vb}" role="group" aria-label="Map of Georgia's counties with a mark for each power plant and project">
 <g class="cty">{county_paths}</g><path class="brd" d="{geo["borders"]}"/>
 <g class="pins">{"".join(pmarks)}{"".join(marks)}</g></svg>
 {"".join(boxes)}</div>
 <p class="muted rm-src">Thick lines are the borders of Georgia's 12 regional commissions. County shapes: {e(geo["source"])}. The pins are rebuilt from the project lists below at every build, so a new project appears here when it is added to a list.{' The plants are rebuilt from each new edition of EIA&#39;s generator list.' if pls else ''}</p>
+{off_list}
 </div>
 <style>
 .rm{{margin:20px 0 28px}}
 .rm-key{{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;margin:0 0 10px;color:var(--muted)}}
 .rm-key span{{display:inline-flex;align-items:center;gap:6px}}
+.rm-key b{{font-weight:600;color:var(--ink);min-width:7.5em}}
+.rm-off{{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px 28px;margin:8px 0 0}}
+.rm-off ul{{margin:4px 0 0;padding-left:1.1em;font-size:14px}} .rm-off li{{margin:2px 0}}
 .rm-key i{{display:inline-block;width:11px;height:11px;border:1.5px solid var(--ink);background:var(--amber)}}
 .rm-key i.kc{{border-radius:50%}} .rm-key i.kd{{transform:rotate(45deg);width:9px;height:9px}}
 .rm-key i.half{{background:linear-gradient(0deg,var(--amber) 50%,var(--paper) 50%)}} .rm-key i.open{{background:var(--paper)}}
