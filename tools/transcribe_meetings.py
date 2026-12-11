@@ -45,8 +45,9 @@ session" or "clear the room". The held text stays on this computer; Records gets
 
 With an AssemblyAI key saved (--assemblyai-key), every meeting and hearing is sent
 to AssemblyAI, which tells voices apart (Speaker A, B, ...) and makes far fewer
-mistakes, in minutes rather than hours. It is asked to keep at least six voices apart
-in a session or committee meeting (SPEAKERS), because left alone it gave one letter to
+mistakes, in minutes rather than hours. Its word list (TERMS) gets that day's agenda
+names too: Staff presenters, utilities, companies and places (agenda_terms). It is
+asked to keep at least six voices apart in a session or committee meeting (SPEAKERS), because left alone it gave one letter to
 several people; tools/speaker_names.py puts names to the letters for checking. Hearings go whole (Paul, Dec 11, 2026:
 "Everything, sound whole"), so AssemblyAI hears any trade-secret passage; the
 passage is still held back from Records as below. If AssemblyAI fails or the credit
@@ -587,6 +588,61 @@ def split_utterance(u: dict) -> list[dict]:
 SPEAKERS = {"committee": (6, 16), "session": (6, 16), "special": (5, 16), "hearing": (4, 20), "forum": (3, 24)}
 
 
+AGENDAS_URL = f"https://raw.githubusercontent.com/{REPO}/main/data/index/agendas.json"
+_ITEM = re.compile(r"^(?:[CR]-\d{1,2}|ITEM \d+)\b")
+_PRESENTERS = re.compile(r"\(([A-Z][a-zA-Z.'-]+(?: [A-Z][a-zA-Z.'-]+){1,3}(?:(?:, | and )[A-Z][a-zA-Z.'-]+(?: [A-Z][a-zA-Z.'-]+){1,3})*)\)\s*$")
+_OPENER = re.compile(r"^(?:Petition|Application|Complaint|Request|Joint Petition)s? (?:of|by|for) (?:the )?", re.I)
+
+
+def agenda_terms(date: str, agendas: dict | None = None) -> list[str]:
+    """Names from that day's Commission agendas, for AssemblyAI's word list: the Staff member
+    each item lists in parentheses, and the utilities, companies and places in each docket's
+    title. Facilities Protection and Administrative Affairs agendas, and any item about
+    digging violations (GUFPA), are left out: they list small contractors and vendors, not
+    public figures. Agendas
+    don't name lawyers, so none come from here."""
+    if agendas is None:
+        try:
+            req = urllib.request.Request(AGENDAS_URL, headers={"User-Agent": "psc-transcripts"})
+            with urllib.request.urlopen(req, timeout=30, context=_ctx()) as r:
+                agendas = json.load(r)
+        except (urllib.error.URLError, OSError, ValueError):
+            return []
+    out: list[str] = []
+
+    def add(term: str) -> None:
+        term = " ".join(term.replace("\u2019", "'").split()).strip(" ,.;")
+        if term and term[0].isalpha() and term[0].isupper() and 1 <= len(term.split()) <= 6 \
+                and not term.startswith(("Consideration", "Approval", "Request")) \
+                and term not in out and term not in TERMS:
+            out.append(term)
+
+    for ev in (agendas.get("events") or {}).values():
+        if ev.get("date") != date:
+            continue
+        for f in ev.get("files") or []:
+            name = (f.get("name") or "").lower()
+            if "facilit" in name or "affairs" in name:
+                continue
+            text = f.get("text") or ""
+            if isinstance(text, list):
+                text = "\n".join(text)
+            for para in re.split(r"\n\s*\n", text):
+                para = " ".join(para.split())
+                if not _ITEM.match(para) or "GUFPA" in para:
+                    continue
+                m = _PRESENTERS.search(para)
+                if m:
+                    for who in re.split(r", | and ", m.group(1)):
+                        add(who)
+                for title in re.findall(r"DOCKET NOS?\.?\s*[\d/ ,]+:\s*([^:]+)", para):
+                    title = _OPENER.sub("", title.split(" and DOCKET")[0])
+                    for part in re.split(r" v\. |, and |; ", title):
+                        part = re.split(r"['\u2019]s\b|\(|,| for | to ", part)[0]
+                        add(part)
+    return out[:150]
+
+
 def cloud_segments(audio: Path, key: str, kind: str | None = None, terms: list[str] | None = None) -> list[dict]:
     """Lines with speaker letters from AssemblyAI. Raises CloudFailed."""
     import time
@@ -656,7 +712,10 @@ def do_one(m: dict, model, model_name: str, cloud_key: str | None = None, cloud_
         segs, made_by, lang = None, f"faster-whisper {model_name}", "en"
         if cloud_key:
             try:
-                segs, made_by = cloud_segments(audio, cloud_key, m["kind"]), f"AssemblyAI {AAI_MODEL}"
+                terms = TERMS + agenda_terms(m["date"])
+                if len(terms) > len(TERMS):
+                    say(f"Adding {len(terms) - len(TERMS)} name(s) from that day's agendas to the word list.")
+                segs, made_by = cloud_segments(audio, cloud_key, m["kind"], terms), f"AssemblyAI {AAI_MODEL}"
             except CloudFailed as err:
                 if cloud_only:
                     raise

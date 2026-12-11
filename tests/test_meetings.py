@@ -252,6 +252,25 @@ class MacScriptQuality(unittest.TestCase):
             else:
                 self.assertEqual(len(bodies), 1)
 
+    def test_agenda_terms(self):
+        agendas = {"events": {"x": {"date": "2026-12-10", "files": [
+            {"name": "12-10-26_energy_agenda.doc", "text": [
+                "R-1. DOCKET NO. 28944: Troup Countywide Safety Plan, and DOCKET NO. 29409: Application of Atlanta Gas "
+                "Light Company for Amended Certificate: Consideration. (Janey Chauvet, Nijah James)", "",
+                "R-10. DOCKET NO. 55973: Petition of City of Cartersville v. Georgia Power Company: Consideration. "
+                "(Benjamin Deitchman)", ""]},
+            {"name": "12-10-26_facilities_protection.doc", "text": [
+                "C-1. Signed Consent Agreements: (a) DOCKET NO. 56808: J Eady Construction Company LLC;"]},
+            {"name": "12-1-26_admin__session_agenda.doc", "text": [
+                "C-1. Consideration of GUFPA violations: (a) DOCKET NO. 57238: Construction 57, Inc.;"]}]},
+            "y": {"date": "2026-12-11", "files": [{"name": "e.doc", "text": ["R-1. DOCKET NO. 1: Other Co: x. (Pat Roe)"]}]}}}
+        got = self.tm.agenda_terms("2026-12-10", agendas)
+        self.assertEqual(got, ["Janey Chauvet", "Nijah James", "Troup Countywide Safety Plan",
+                               "Benjamin Deitchman", "City of Cartersville", "Georgia Power Company"])
+        self.assertNotIn("J Eady Construction Company LLC", got)  # contractors cited for digging stay out
+        with mock.patch("urllib.request.urlopen", side_effect=OSError("offline")):
+            self.assertEqual(self.tm.agenda_terms("2026-12-10"), [])  # no agendas: the fixed list still goes
+
     def test_cloud_failure_still_deletes(self):
         calls = []
 
@@ -314,7 +333,8 @@ class MacScriptDoOne(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as out, mock.patch.object(tm, "OUT", Path(out)), \
                 mock.patch.object(tm, "yt_dlp", side_effect=fake_dl), mock.patch.object(tm, "decode", return_value=None), \
-                mock.patch.object(tm, "cloud_segments", side_effect=fake_cloud), mock.patch.object(tm, "notify"):
+                mock.patch.object(tm, "cloud_segments", side_effect=fake_cloud), mock.patch.object(tm, "notify"), \
+                mock.patch.object(tm, "agenda_terms", return_value=["Nijah James"]):
             tm.do_one(m, lambda: Model(), "small.en", cloud_key)
             tr = json.loads((Path(out) / mid / "transcript.json").read_text())
         return tr, used
@@ -324,6 +344,7 @@ class MacScriptDoOne(unittest.TestCase):
         tr, used = self._run(tm, "session", "k", cloud_fails=False)
         self.assertEqual(tr["model"], "AssemblyAI assemblyai-stt-3-7")
         self.assertEqual(used["kind"], "session")
+        self.assertEqual(used["terms"], tm.TERMS + ["Nijah James"])
         self.assertEqual(tr["segments"][0]["speaker"], "A")
         self.assertNotIn("local", used)
         tr, used = self._run(tm, "session", "k", cloud_fails=True)
