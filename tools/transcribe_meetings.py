@@ -950,6 +950,18 @@ REDO = ["2026-04-07-session", "2026-05-05-session"]
 REDO_MIN = 600  # the full video must be at least ten minutes, or it is left alone
 
 
+def stay_awake() -> None:
+    """Keep the Mac from going to sleep partway through, and only while this run lasts.
+    caffeinate exits by itself when this process ends, so the Mac can sleep again after."""
+    if sys.platform == "darwin" and os.path.exists("/usr/bin/caffeinate") and not getattr(stay_awake, "on", False):
+        try:
+            subprocess.Popen(["/usr/bin/caffeinate", "-i", "-w", str(os.getpid())],
+                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            stay_awake.on = True
+        except OSError:
+            pass
+
+
 def redo_pending(key: str | None, model, model_name: str, cloud: str | None, have: set[str]) -> None:
     """In a run with nothing new: with an AssemblyAI key, redo up to REDO_BATCH of the
     transcripts Records has through AssemblyAI, newest first, each once (Paul, Dec 11,
@@ -974,6 +986,7 @@ def redo_pending(key: str | None, model, model_name: str, cloud: str | None, hav
     want = sorted((mid for mid in have if not (OUT / mid / ".assemblyai").exists()), reverse=True)
     if not want:
         return
+    stay_awake()
     say(f"{len(want)} transcript(s) on Records still to redo through AssemblyAI; doing up to {REDO_BATCH}.")
     vids = {t["id"]: t for t in find(min(mid[:10] for mid in want), set(), quiet=True)}
     done = 0
@@ -1091,14 +1104,7 @@ def main() -> int:
         return 0
     if todo:
         say(f"{len(todo)} meeting(s) to transcribe: " + ", ".join(m["id"] for m in todo))
-        # Keep the Mac from going to sleep partway through, and only while this run lasts.
-        # caffeinate exits by itself when this process ends, so the Mac can sleep again after.
-        if sys.platform == "darwin" and os.path.exists("/usr/bin/caffeinate"):
-            try:
-                subprocess.Popen(["/usr/bin/caffeinate", "-i", "-w", str(os.getpid())],
-                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            except OSError:
-                pass
+        stay_awake()
         fails, tried, done_n = 0, set(), 0
         while todo:
             m = todo[0]
