@@ -308,31 +308,67 @@ class MacScriptDoOne(unittest.TestCase):
 
     def test_no_key_stays_local(self):
         tm = _mac_script()
-        for key in (None, "k"):  # a hearing stays local even with a key
-            tr, used = self._run(tm, "hearing", key, cloud_fails=False)
-            self.assertNotIn("cloud", used)
-            self.assertEqual(tr["model"], "faster-whisper small.en")
+        tr, used = self._run(tm, "hearing", None, cloud_fails=False)
+        self.assertNotIn("cloud", used)
+        self.assertEqual(tr["model"], "faster-whisper small.en")
+
+    def test_hearing_goes_to_cloud_and_is_still_held(self):
+        tm = _mac_script()
+        from unittest import mock as _m
+        with _m.patch.object(tm, "hold", side_effect=lambda segs: ([{**segs[0], "text": tm.HOLD_TEXT}], [{"x": 1}])) as h:
+            tr, used = self._run(tm, "hearing", "k", cloud_fails=False)
+        self.assertTrue(used["cloud"])
+        self.assertTrue(h.called)
+        self.assertEqual(tr["segments"][0]["text"], tm.HOLD_TEXT)
 
 
 class MacScriptRedo(unittest.TestCase):
-    def test_redo_once_and_only_full_videos(self):
-        tm = _mac_script()
-        vids = {"2026-04-07-session": 5400, "2026-05-05-session": 157}
-        done = []
-        find = lambda since, skip, quiet=False: [
+    def _vids(self, vids):
+        return lambda since, skip, quiet=False: [
             {"id": mid, "date": mid[:10], "kind": "session", "title": mid, "length": n, "url": "u", "others": []}
-            for mid, n in vids.items() if mid[:10] == since]
+            for mid, n in vids.items() if mid[:10] >= since]
 
-        def do_one(m, *a):
+    def test_local_redo_once_and_only_full_videos(self):
+        tm = _mac_script()
+        done = []
+
+        def do_one(m, *a, **kw):
+            (tm.OUT / m["id"]).mkdir(parents=True, exist_ok=True)
+            done.append(m["id"])
+
+        vids = self._vids({"2026-04-07-session": 5400, "2026-05-05-session": 157})
+        with tempfile.TemporaryDirectory() as out, mock.patch.object(tm, "OUT", Path(out)), \
+                mock.patch.object(tm, "find", side_effect=vids), mock.patch.object(tm, "do_one", side_effect=do_one), \
+                mock.patch.object(tm, "send", return_value=True) as send, mock.patch.object(tm, "notify"):
+            tm.redo_pending(None, None, "small.en", None, set())
+            self.assertEqual(done, [])  # nothing without a GitHub key
+            tm.redo_pending("k", None, "small.en", None, set())
+            tm.redo_pending("k", None, "small.en", None, set())
+        self.assertEqual(done, ["2026-04-07-session"])  # once, and not the 157-second one
+        self.assertTrue(send.call_args.kwargs["release"])
+
+    def test_cloud_redo_in_batches_newest_first_and_stops_on_failure(self):
+        tm = _mac_script()
+        have = {f"2026-{m:02d}-01-session" for m in range(1, 11)}
+        vids = self._vids({mid: 3600 for mid in have})
+        done, fail = [], {"on": None}
+
+        def do_one(m, model, name, cloud, cloud_only=False):
+            self.assertTrue(cloud_only)
+            if m["id"] == fail["on"]:
+                raise tm.CloudFailed("AssemblyAI said 402")
             (tm.OUT / m["id"]).mkdir(parents=True, exist_ok=True)
             done.append(m["id"])
 
         with tempfile.TemporaryDirectory() as out, mock.patch.object(tm, "OUT", Path(out)), \
-                mock.patch.object(tm, "find", side_effect=find), mock.patch.object(tm, "do_one", side_effect=do_one), \
-                mock.patch.object(tm, "send", return_value=True) as send, mock.patch.object(tm, "notify"):
-            tm.redo_pending(None, None, "small.en", lambda m: None)
-            self.assertEqual(done, [])  # nothing without a GitHub key
-            tm.redo_pending("k", None, "small.en", lambda m: None)
-            tm.redo_pending("k", None, "small.en", lambda m: None)
-        self.assertEqual(done, ["2026-04-07-session"])  # once, and not the 157-second one
-        self.assertTrue(send.call_args.kwargs["release"])
+                mock.patch.object(tm, "find", side_effect=vids), mock.patch.object(tm, "do_one", side_effect=do_one), \
+                mock.patch.object(tm, "send", return_value=True), mock.patch.object(tm, "notify"):
+            tm.redo_pending("k", None, "small.en", "aai", have)
+            self.assertEqual(done, sorted(have, reverse=True)[:tm.REDO_BATCH])
+            fail["on"] = "2026-03-01-session"
+            tm.redo_pending("k", None, "small.en", "aai", have)
+            self.assertEqual(done[-1], "2026-04-01-session")  # stopped at the failure
+            fail["on"] = None
+            tm.redo_pending("k", None, "small.en", "aai", have)
+            tm.redo_pending("k", None, "small.en", "aai", have)
+        self.assertEqual(sorted(done), sorted(have))  # each once

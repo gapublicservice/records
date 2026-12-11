@@ -43,12 +43,14 @@ Hearing transcripts hold back any passage near words like "trade secret", "close
 session" or "clear the room". The held text stays on this computer; Records gets
 "[Passage held for review]" in its place until it is released.
 
-With an AssemblyAI key saved (--assemblyai-key), new committee meetings, sessions,
-forums and special sessions from the last 30 days are sent to AssemblyAI, which
-names speakers (Speaker A, B, ...) and makes far fewer mistakes, in minutes rather
-than hours. Hearings never go to AssemblyAI, so a held passage never leaves this
-computer. If AssemblyAI fails or the credit runs out, the meeting is done here as
-before. The transcript is deleted from AssemblyAI once it is back.
+With an AssemblyAI key saved (--assemblyai-key), every meeting and hearing is sent
+to AssemblyAI, which names speakers (Speaker A, B, ...) and makes far fewer
+mistakes, in minutes rather than hours. Hearings go whole (Paul, Dec 11, 2026:
+"Everything, sound whole"), so AssemblyAI hears any trade-secret passage; the
+passage is still held back from Records as below. If AssemblyAI fails or the credit
+runs out, the meeting is done here as before. The transcript is deleted from
+AssemblyAI once it is back. With the key, runs that find nothing new also redo the
+transcripts Records already has, a few per run, newest first, each once.
 
 It reads YouTube and the public Records repository on GitHub. Without the key
 it uploads nothing and writes files only in ~/.psc-transcripts and the zips it
@@ -86,7 +88,7 @@ KEY_SERVICE, KEY_ACCOUNT = "psc-transcripts-github", "records"
 AAI_SERVICE, AAI_ACCOUNT = "psc-transcripts-assemblyai", "records"
 AAI_URL = "https://api.assemblyai.com"
 AAI_MODEL = "assemblyai-stt-3-7"
-CLOUD_DAYS = 30  # AssemblyAI only takes meetings from the last 30 days, so a backfill never spends credit
+REDO_BATCH = 6  # transcripts redone through AssemblyAI per run that finds nothing new
 # Names and words the speech-to-text often gets wrong, given to it as hints. Public officials,
 # Commission Staff, companies and program words only: never private parties or their counsel.
 TERMS = ["Georgia Public Service Commission", "Chairman Shaw", "Commissioner McDonald",
@@ -614,7 +616,7 @@ def cloud_segments(audio: Path, key: str) -> list[dict]:
             say("(Couldn't delete the transcript from AssemblyAI; it may stay there.)")
 
 
-def do_one(m: dict, model, model_name: str, cloud_key: str | None = None) -> None:
+def do_one(m: dict, model, model_name: str, cloud_key: str | None = None, cloud_only: bool = False) -> None:
     with tempfile.TemporaryDirectory(prefix="psc-audio-") as tmp:
         work = Path(tmp)
         say(f"Downloading the sound of {m['title']}.")
@@ -633,10 +635,12 @@ def do_one(m: dict, model, model_name: str, cloud_key: str | None = None) -> Non
                 "duration": info.get("duration"), "audio_file": audio.name,
                 "audio_sha256": sha256(audio), "pulled": now(), "made_with": "tools/transcribe_meetings.py"}
         segs, made_by, lang = None, f"faster-whisper {model_name}", "en"
-        if cloud_key and m["kind"] != "hearing":  # a hearing's sound never leaves this computer
+        if cloud_key:
             try:
                 segs, made_by = cloud_segments(audio, cloud_key), f"AssemblyAI {AAI_MODEL}"
             except CloudFailed as err:
+                if cloud_only:
+                    raise
                 say(f"{err}. Doing it on this computer instead.")
                 notify(f"AssemblyAI failed for {m['id']} ({err}); doing it on this Mac.")
         if segs is None:
@@ -644,12 +648,15 @@ def do_one(m: dict, model, model_name: str, cloud_key: str | None = None) -> Non
             segs, lang = local_segments(audio, model(), dur)
         segs = collapse_loops(segs)
         held = []
-        if m["kind"] == "hearing":
+        d = OUT / m["id"]
+        # A hearing whose held passages Paul already read and released isn't held again.
+        if m["kind"] == "hearing" and not (d / "held.released.json").exists():
             segs, held = hold(segs)
         rec = {"id": m["id"], "model": made_by, "language": lang,
                "made": now(), "note": NOTE, "segments": segs}
-        d = OUT / m["id"]
         d.mkdir(parents=True, exist_ok=True)
+        if not held and (d / "held.json").exists():
+            (d / "held.json").unlink()  # left from an earlier copy; nothing is held in this one
         if held:
             (d / "held.json").write_text(json.dumps({"id": m["id"], "title": meta["title"],
                                                      "video": meta["source_page"], "runs": held},
@@ -822,7 +829,7 @@ Save your AssemblyAI key on this Mac.
     if not aai_works(key):
         sys.exit("AssemblyAI didn't accept that key. Copy it again from the dashboard and run "
                  "this again with --assemblyai-key.")
-    say("The key works. From the next run, new meetings (not hearings) go to AssemblyAI. "
+    say("The key works. From the next run, meetings and hearings go to AssemblyAI. "
         "To stop that: security delete-generic-password -s " + AAI_SERVICE)
     return 0
 
@@ -943,22 +950,51 @@ REDO = ["2026-04-07-session", "2026-05-05-session"]
 REDO_MIN = 600  # the full video must be at least ten minutes, or it is left alone
 
 
-def redo_pending(key: str | None, model, model_name: str, cloud_for) -> None:
+def redo_pending(key: str | None, model, model_name: str, cloud: str | None, have: set[str]) -> None:
+    """In a run with nothing new: with an AssemblyAI key, redo up to REDO_BATCH of the
+    transcripts Records has through AssemblyAI, newest first, each once (Paul, Dec 11,
+    2026: everything through AssemblyAI). Without one, redo the REDO list on this computer."""
     if not key:
         return
-    for mid in REDO:
-        mark = OUT / mid / ".redone"
-        if mark.exists():
+    if not cloud:
+        for mid in REDO:
+            mark = OUT / mid / ".redone"
+            if mark.exists():
+                continue
+            m = next((t for t in find(mid[:10], set(), quiet=True) if t["id"] == mid), None)
+            if not m or m["length"] < REDO_MIN:
+                say(f"Not redoing {mid}: no video of ten minutes or more found.")
+                continue
+            say(f"Making {mid} again from its full video ({clock(m['length'])}).")
+            do_one(m, model, model_name)
+            if send(mid, key, release=True, what="Redone transcript of"):
+                mark.write_text(now() + "\n")
+                notify(f"Redone transcript of {m['title']} sent to Records.")
+        return
+    want = sorted((mid for mid in have if not (OUT / mid / ".assemblyai").exists()), reverse=True)
+    if not want:
+        return
+    say(f"{len(want)} transcript(s) on Records still to redo through AssemblyAI; doing up to {REDO_BATCH}.")
+    vids = {t["id"]: t for t in find(min(mid[:10] for mid in want), set(), quiet=True)}
+    done = 0
+    for mid in want:
+        if done >= REDO_BATCH:
+            break
+        m = vids.get(mid)
+        if not m or (mid in REDO and m["length"] < REDO_MIN):
+            say(f"Not redoing {mid}: no matching video found on the channel.")
+            (OUT / mid).mkdir(parents=True, exist_ok=True)
+            (OUT / mid / ".assemblyai").write_text("no video " + now() + "\n")
             continue
-        m = next((t for t in find(mid[:10], set(), quiet=True) if t["id"] == mid), None)
-        if not m or m["length"] < REDO_MIN:
-            say(f"Not redoing {mid}: no video of ten minutes or more found.")
-            continue
-        say(f"Making {mid} again from its full video ({clock(m['length'])}).")
-        do_one(m, model, model_name, cloud_for(m))
-        if send(mid, key, release=True, what="Redone transcript of"):
-            mark.write_text(now() + "\n")
-            notify(f"Redone transcript of {m['title']} sent to Records.")
+        try:
+            do_one(m, model, model_name, cloud, cloud_only=True)
+        except CloudFailed as err:
+            say(f"Stopped redoing for this run: {err}.")
+            notify(f"AssemblyAI redo stopped ({err}).")
+            return
+        if send(mid, key, release=True, what="AssemblyAI transcript of"):
+            (OUT / mid / ".assemblyai").write_text(now() + "\n")
+            done += 1
 
 
 def redo(mid: str, key: str | None, model, model_name: str, cloud_for) -> int:
@@ -1019,7 +1055,6 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     key = github_key()
     cloud = aai_key()
-    cloud_from = (dt.date.today() - dt.timedelta(days=CLOUD_DAYS)).isoformat()
     loaded = {}
 
     def model():
@@ -1030,8 +1065,8 @@ def main() -> int:
         return loaded["m"]
 
     def cloud_for(m: dict) -> str | None:
-        """AssemblyAI only for a meeting that isn't a hearing, from the last 30 days."""
-        return cloud if cloud and m["kind"] != "hearing" and m["date"] >= cloud_from else None
+        """Every meeting and hearing goes to AssemblyAI when its key is saved."""
+        return cloud
 
     if a.redo:
         return redo(a.redo.strip(), key, model, a.model, cloud_for)
@@ -1048,7 +1083,7 @@ def main() -> int:
         todo = todo[:a.limit]
     if not todo:
         try:
-            redo_pending(key, model, a.model, cloud_for)
+            redo_pending(key, model, a.model, cloud, have)
         except (Exception, SystemExit) as err:
             say(f"Couldn't redo the older meetings this run ({err}).")
     if not todo and not waiting:
