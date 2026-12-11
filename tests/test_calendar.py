@@ -39,8 +39,31 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(len(merged), 5)
         again = calendar.merge(merged, ev)
         self.assertEqual(len(again), 5)
-        listed_dec = calendar.parse_grid(grid.replace("2027", "2026"), 2026, 12)
+        listed_dec = calendar.parse_grid(
+            '<a href="/agendas-calendars/commission-calendar/administrative-session-12-15-2026/">Admin Dec</a>',
+            2026, 12)
         self.assertEqual(len(calendar.merge(calendar.parse(PAGE), listed_dec)), 3)
+
+    def test_grid_cell_day(self):
+        # As the PSC posted January and February 2027: some addresses carry no
+        # date, and one label says 2026 inside a 2027 cell. The cell decides.
+        grid = """
+<tr><td class="day"><div><span>14</span><ul><li><span>9:30 am</span>
+<a href="/agendas-calendars/commission-calendar/facilities-protection-telecommunications-energy-and-administrative-affairs-committees/">Facilities Protection/Telecommunications/Energy And Administrative Affairs Committees 1-14-2027</a></li></ul></div></td>
+<td class="day"><div><span>15</span></div></td>
+<td class="day"><div><span>28</span><ul><li><span>9:30 am</span>
+<a href="/agendas-calendars/commission-calendar/facilities-protection-telecommunications-energy-and-administrative-affairs-committees-1/">Facilities Protection/Telecommunications/Energy And Administrative Affairs Committees 1-28-2027</a></li></ul></div></td></tr>
+"""
+        ev = calendar.parse_grid(grid, 2027, 1)
+        self.assertEqual([(e["date"], e["time"], e["kind"]) for e in ev],
+                         [("2027-01-14", "9:30 AM", "committee"), ("2027-01-28", "9:30 AM", "committee")])
+        self.assertNotIn("psc_label_date", ev[0])
+        feb = """<td><div><span>2</span><ul><li><span>9:30 am</span>
+<a href="/agendas-calendars/commission-calendar/administrative-session-2-2-2026/">administrative Session 2-2-2026</a></li></ul></div></td>"""
+        ev = calendar.parse_grid(feb, 2027, 2)
+        self.assertEqual(ev[0]["date"], "2027-02-02")
+        self.assertEqual(ev[0]["psc_label_date"], "2026-02-02")
+        self.assertEqual(ev[0]["kind"], "session")
 
     def test_next_months(self):
         import datetime as dt

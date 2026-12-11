@@ -110,21 +110,53 @@ def next_months(today: dt.date, n: int = MONTHS_AHEAD) -> list[tuple[int, int]]:
     return out
 
 
+_CELL_DAY = re.compile(r"^\s*(\d{1,2})(?![\d:])")
+_TEXT_DATE = re.compile(r"(?<![\d-])(\d{1,2})-(\d{1,2})-(\d{4}|\d{2})(?![\d-])")
+
+
+def _label_date(slug: str, text: str):
+    """The date the PSC wrote into the address or the link text, if any."""
+    d = _SLUG_DATE.search(slug) or _TEXT_DATE.search(_clean(text))
+    if not d:
+        return None
+    mo, day, yr = int(d.group(1)), int(d.group(2)), int(d.group(3))
+    yr = yr + 2000 if yr < 100 else yr
+    try:
+        return dt.date(yr, mo, day)
+    except ValueError:
+        return None
+
+
+def _cell_day(page: str, pos: int):
+    """The day number at the top of the grid cell that holds position pos."""
+    start = page.rfind("<td", max(0, pos - 4000), pos)
+    if start < 0 or page.rfind("</td>", start, pos) >= 0:
+        return None
+    m = _CELL_DAY.match(_clean(page[start:pos].split(">", 1)[-1]))
+    return int(m.group(1)) if m else None
+
+
 def parse_grid(page: str, year: int, month: int) -> list[dict]:
-    """Events in one month's grid: links with no ?date=, dated by their address."""
+    """Events in one month's grid: links with no ?date=.
+
+    The day comes from the grid cell the link sits in, because the PSC's own
+    labels are not reliable (some have no date, one says 2026 in a 2027 cell).
+    Where there is no cell, the date written in the address or text is used,
+    and only if it falls in this month."""
     events: dict[str, dict] = {}
     for m in _GRID_LINK.finditer(page):
         href, slug, text = m.groups()
-        d = _SLUG_DATE.search(slug)
-        if not d:
-            continue
-        mo, day, yr = int(d.group(1)), int(d.group(2)), int(d.group(3))
-        yr = yr + 2000 if yr < 100 else yr
-        if (yr, mo) != (year, month):
-            continue
-        try:
-            date = dt.date(yr, mo, day)
-        except ValueError:
+        label = _label_date(slug, text)
+        day = _cell_day(page, m.start())
+        date = None
+        if day:
+            try:
+                date = dt.date(year, month, day)
+            except ValueError:
+                date = None
+        elif label and (label.year, label.month) == (year, month):
+            date = label
+        if not date:
             continue
         url = href if href.startswith("http") else BASE + href
         if url in events:
@@ -138,6 +170,8 @@ def parse_grid(page: str, year: int, month: int) -> list[dict]:
         text = _clean(text)
         events[url] = {"url": url, "date": date.isoformat(), "time": time,
                        "title": text if len(text) > 8 else title_from_slug(slug)}
+        if label and label != date:
+            events[url]["psc_label_date"] = label.isoformat()
     out = []
     for rec in events.values():
         rec["kind"] = kind_of(rec["title"] + " " + rec["url"])
