@@ -875,6 +875,65 @@ def readout_for(ev: dict) -> str:
     return _READOUTS.get(f'{ev.get("date")} {ev.get("kind")}', "")
 
 
+# Notes from the meeting, written from its transcript after each meeting and shown on
+# the agenda page (data/reference/agenda-notes/<date>-<kind>.json). Paul asked Dec 11, 2026
+# for every agenda page to be filled in from the transcript. A notes file shows only once it
+# carries "approved" (his yes), so nothing goes live on its own.
+AGENDA_NOTES_DIR = ROOT / "data" / "reference" / "agenda-notes"
+AGENDA_NOTES_HEAD = "What happened at the meeting"
+AGENDA_NOTES_INTRO = ("Notes on each item, written from the unofficial transcript. Each time mark "
+                      "opens the Commission's video at that moment, so the words can be checked. "
+                      "\u201c[to confirm]\u201d marks a point not yet checked against a Commission record. "
+                      "The Commission's minutes and orders are the official record.")
+
+
+def agenda_notes(ev: dict) -> dict | None:
+    p = AGENDA_NOTES_DIR / f'{ev.get("date")}-{ev.get("kind")}.json'
+    if not p.exists():
+        return None
+    n = json.loads(p.read_text())
+    return n if n.get("approved") else None
+
+
+def agenda_notes_html(ev: dict, dockets: dict, meet_day: dict | None, up: str = "../../") -> str:
+    n = agenda_notes(ev)
+    if not n:
+        return ""
+    m = (meet_day or {}).get((ev.get("date"), ev.get("kind"))) or {}
+    src = m.get("source_page") or n.get("video") or ""
+
+    def tmark(t) -> str:
+        if t is None or not src:
+            return ""
+        return (f'<a class="mono tr-t" href="{e(_yt_at(src, t))}" title="Open the video at {_clock(t)}">'
+                f'{_clock(t)}</a> ')
+
+    def dk(num) -> str:
+        num = str(num)
+        href = f"{up}docket/{num}/" if num in dockets else PSC_DOCKET + num
+        return f'<a class="mono" href="{e(href)}">{e(num)}</a>'
+
+    rows = []
+    for it in n.get("items") or []:
+        label = " ".join(x for x in (e(it.get("item") or ""), " ".join(dk(d) for d in it.get("dockets") or [])) if x)
+        head = f'<h3>{label}{" " if label else ""}{e(it.get("title") or "")}</h3>'
+        outcome = (f'<p class="an-out"><b>Outcome:</b> {tmark(it.get("outcome_t"))}{e(it["outcome"])}</p>'
+                   if it.get("outcome") else "")
+        pts = "".join(f'<li>{tmark(pt.get("t"))}{e(pt["text"])}</li>' for pt in it.get("points") or [])
+        rows.append(f'<div class="an-item">{head}{outcome}{f"<ul>{pts}</ul>" if pts else ""}</div>')
+    other = "".join(f'<li>{tmark(pt.get("t"))}{e(pt["text"])}</li>' for pt in n.get("other") or [])
+    if other:
+        rows.append(f'<div class="an-item"><h3>Other remarks</h3><ul>{other}</ul></div>')
+    links = []
+    if m.get("id"):
+        links.append(f'<a href="{up}transcript/{e(m["id"])}/">The full transcript (unofficial)</a>')
+    if (ro := readout_for(ev)):
+        links.append(f'<a href="{e(ro)}">Our readout of the meeting</a>')
+    tail = f'<p class="muted">{" · ".join(links)}</p>' if links else ""
+    return (f'<section class="agenda-notes"><h2>{e(AGENDA_NOTES_HEAD)}</h2>'
+            f'<p class="muted">{e(AGENDA_NOTES_INTRO)}</p>{"".join(rows)}{tail}</section>')
+
+
 def _cal_row(ev: dict, agendas: dict, known: set, add: bool, meet_day: dict | None = None) -> str:
     uid = ics.uid_for(ev)
     what = e(ics.summary_for(ev).removeprefix("PSC "))
@@ -1108,6 +1167,7 @@ def agenda_page(url: str, ev: dict, dockets: dict, checked: str | None, meet_day
     return f"""<div class="kicker"><a href="../../calendar.html">Commission calendar</a></div>
 <h1>{e(kind)}, {e(f"{d:%b} {d.day}, {d.year}")}</h1>
 <p class="lede">{e(when)}. <a href="{e(url)}">The Commission's page for this meeting</a>{transcript_link(ev, meet_day or {}, "../../")}</p>
+{agenda_notes_html(ev, dockets, meet_day)}
 <div class="note"><strong>This is a copy of the agenda the Commission posted, made so each docket links to its record.</strong>
 The Commission's file is the official agenda and the one to cite. Layout and numbering may differ a little from the original.</div>
 {copied_note("Agendas are copies.", read)}

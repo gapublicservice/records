@@ -275,3 +275,7 @@ header.site nav a.on:hover{box-shadow:inset 0 -3px 0 var(--sc,var(--amber))}
 /* end section suns and colors */
 .ex{font-size:14px;color:var(--muted,#555);margin:4px 0 2px;max-width:70ch}
 .ex mark{background:var(--tint);color:inherit;font-weight:600;padding:0 1px}
+.agenda-notes{max-width:820px;margin:18px 0}
+.agenda-notes h3{font-size:16px;margin:16px 0 4px}
+.agenda-notes .an-out{margin:4px 0}
+.agenda-notes ul{margin:4px 0 8px;padding-left:20px}
