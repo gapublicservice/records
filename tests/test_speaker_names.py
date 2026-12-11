@@ -1,0 +1,80 @@
+import importlib.util
+import unittest
+from pathlib import Path
+
+_spec = importlib.util.spec_from_file_location("speaker_names", Path(__file__).resolve().parent.parent / "tools" / "speaker_names.py")
+sn = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(sn)
+
+
+def _tr(lines):
+    t, segs = 0.0, []
+    for who, text in lines:
+        segs.append({"start": t, "end": t + 5, "text": text, "speaker": who})
+        t += 6
+    return {"id": "2026-12-10-committee", "segments": segs}
+
+
+AGENDAS = {"events": {"x": {"date": "2026-12-10", "files": [{"text": [
+    "C-1. DOCKET NO. 57458: North Georgia EMC: Consideration of Application for Financing Authority. (Alicia McBride)", "",
+    "R-1. DOCKET NO. 28944: Troup Countywide Safety Plan. (Janey Chauvet, Nijah James)", ""]}]}}}
+
+
+class SpeakerNames(unittest.TestCase):
+    def test_commissioners_by_date(self):
+        self.assertEqual(sn.commissioners_on("2025-12-01")["Johnson"], "Fitz Johnson")
+        self.assertEqual(sn.commissioners_on("2026-12-10")["Johnson"], "Alicia M. Johnson")
+        self.assertIn("Wise", sn.commissioners_on("2026-12-10"))
+        self.assertNotIn("Pridemore", sn.commissioners_on("2026-12-10"))
+
+    def test_agenda_presenters(self):
+        got = sn.agenda_presenters(AGENDAS, "2026-12-10")
+        self.assertEqual(got, {"C1": ["Alicia McBride"], "R1": ["Janey Chauvet", "Nijah James"]})
+
+    def test_clues(self):
+        named = sn.name_turns(_tr([
+            ("A", "Thank you, Commissioner Hubbard. Commissioner Johnson."),
+            ("B", "Good morning, Commissioners. We have nothing on the telecom agenda."),
+            ("A", "Thank you. Energy, please."),
+            ("B", "Good morning, Commissioners. My name is Maritza Rivera from the GUFPA Department."),
+            ("A", "Any questions?"),
+            ("B", "Good morning. C1, docket number 57458, North Georgia EMC."),
+            ("A", "Thanks."),
+            ("B", "Item R1 is docket 28944, the Troup Countywide Safety Plan."),
+            ("A", "Okay. Thank you, Janie. Any others?"),
+            ("C", "Good afternoon, my name is Pat Doe. I'm a long-term customer."),
+        ]), "2026-12-10", AGENDAS)
+        got = [(t["name"], t["confidence"]) for t in named]
+        self.assertEqual(got[1], ("Alicia M. Johnson", "medium"))            # called just before
+        self.assertEqual(got[3], ("Maritza Rivera", "high"))                 # said her name
+        self.assertEqual(got[5], ("Alicia McBride", "low"))                  # agenda only
+        self.assertEqual(got[7], ("Janey Chauvet", "high"))                  # agenda + thanked
+        self.assertEqual(got[9][0], "Pat Doe")
+        self.assertEqual(named[9]["role"], "member of the public")
+        self.assertIn("as heard", named[9]["why"])
+        self.assertEqual(got[0], (None, "unsure"))                           # never named from the letter alone
+
+    def test_a_handoff_inside_one_letter_is_unsure(self):
+        named = sn.name_turns(_tr([
+            ("A", "Questions on R9?"),
+            ("B", "No."),
+            ("A", "All right, thank you, Miss Pryor. That it? All right, R10. Good morning. Ben Deitchman from the Electric Unit. R10 is docket 55973."),
+        ]), "2026-12-10", {})
+        self.assertEqual(named[2]["name"], "Ben Deitchman")
+        self.assertEqual(named[2]["confidence"], "unsure")
+        self.assertIn("more than one voice under this letter", named[2]["why"])
+
+    def test_carry_stops_when_someone_new_starts(self):
+        named = sn.name_turns(_tr([
+            ("B", "Good morning, Commissioners. My name is Maritza Rivera from the GUFPA Department."),
+            ("A", "Questions?"),
+            ("B", "C2, consideration of a Rule NISI."),
+            ("A", "Thank you."),
+            ("B", "Good afternoon, Commissioners. I've attended these hearings for years."),
+        ]), "2026-12-10", {})
+        self.assertEqual((named[2]["name"], named[2]["confidence"]), ("Maritza Rivera", "low"))
+        self.assertEqual(named[4]["name"], None)
+
+
+if __name__ == "__main__":
+    unittest.main()

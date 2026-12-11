@@ -44,8 +44,10 @@ session" or "clear the room". The held text stays on this computer; Records gets
 "[Passage held for review]" in its place until it is released.
 
 With an AssemblyAI key saved (--assemblyai-key), every meeting and hearing is sent
-to AssemblyAI, which names speakers (Speaker A, B, ...) and makes far fewer
-mistakes, in minutes rather than hours. Hearings go whole (Paul, Dec 11, 2026:
+to AssemblyAI, which tells voices apart (Speaker A, B, ...) and makes far fewer
+mistakes, in minutes rather than hours. It is asked to keep at least six voices apart
+in a session or committee meeting (SPEAKERS), because left alone it gave one letter to
+several people; tools/speaker_names.py puts names to the letters for checking. Hearings go whole (Paul, Dec 11, 2026:
 "Everything, sound whole"), so AssemblyAI hears any trade-secret passage; the
 passage is still held back from Records as below. If AssemblyAI fails or the credit
 runs out, the meeting is done here as before. The transcript is deleted from
@@ -578,7 +580,14 @@ def split_utterance(u: dict) -> list[dict]:
              "text": " ".join(w["text"] for w in c).strip(), "speaker": who} for c in out]
 
 
-def cloud_segments(audio: Path, key: str) -> list[dict]:
+# How many voices AssemblyAI should keep apart, by kind of meeting. Left to itself it gave a
+# three-hour committee meeting four letters for five Commissioners, Staff, lawyers and the public,
+# so one letter held several people. A floor and a ceiling keep more voices apart; the ceiling
+# isn't set very high, because too high splits one person across letters.
+SPEAKERS = {"committee": (6, 16), "session": (6, 16), "special": (5, 16), "hearing": (4, 20), "forum": (3, 24)}
+
+
+def cloud_segments(audio: Path, key: str, kind: str | None = None, terms: list[str] | None = None) -> list[dict]:
     """Lines with speaker letters from AssemblyAI. Raises CloudFailed."""
     import time
     say("Sending the sound to AssemblyAI.")
@@ -586,9 +595,19 @@ def cloud_segments(audio: Path, key: str) -> list[dict]:
         url = aai("POST", "/v2/upload", key, raw=f, size=audio.stat().st_size).get("upload_url")
     if not url:
         raise CloudFailed("AssemblyAI didn't take the upload")
-    job = aai("POST", "/v2/transcript", key, body={
-        "audio_url": url, "speech_models": [AAI_MODEL], "speaker_labels": True,
-        "keyterms_prompt": TERMS})
+    body = {"audio_url": url, "speech_models": [AAI_MODEL], "speaker_labels": True,
+            "keyterms_prompt": terms or TERMS}
+    if kind in SPEAKERS:
+        lo, hi = SPEAKERS[kind]
+        body["speaker_options"] = {"min_speakers_expected": lo, "max_speakers_expected": hi}
+    try:
+        job = aai("POST", "/v2/transcript", key, body=body)
+    except CloudFailed as err:
+        if "speaker_options" not in body or " 400" not in f" {err}":
+            raise
+        say(f"{err}. Trying again without the voice settings.")
+        body.pop("speaker_options")
+        job = aai("POST", "/v2/transcript", key, body=body)
     tid = job.get("id")
     if not tid:
         raise CloudFailed("AssemblyAI didn't start the transcript")
@@ -637,7 +656,7 @@ def do_one(m: dict, model, model_name: str, cloud_key: str | None = None, cloud_
         segs, made_by, lang = None, f"faster-whisper {model_name}", "en"
         if cloud_key:
             try:
-                segs, made_by = cloud_segments(audio, cloud_key), f"AssemblyAI {AAI_MODEL}"
+                segs, made_by = cloud_segments(audio, cloud_key, m["kind"]), f"AssemblyAI {AAI_MODEL}"
             except CloudFailed as err:
                 if cloud_only:
                     raise

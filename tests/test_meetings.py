@@ -228,6 +228,30 @@ class MacScriptQuality(unittest.TestCase):
         self.assertEqual([(s["speaker"], s["text"]) for s in segs], [("A", "Good morning."), ("B", "Thank you.")])
         self.assertEqual(calls[-1], ("DELETE", "/v2/transcript/t1"))
 
+    def test_cloud_asks_to_keep_voices_apart(self):
+        bodies = []
+        done = {"status": "completed", "utterances": [{"speaker": "A", "start": 0, "end": 900, "text": "Hi.", "words": []}]}
+
+        def fake(method, path, key, **kw):
+            if path == "/v2/transcript":
+                bodies.append(json.loads(json.dumps(kw["body"])))
+                if len(bodies) == 1 and refuse:
+                    raise self.tm.CloudFailed("AssemblyAI said 400 speaker_options is not supported")
+                return {"id": "t3"}
+            return {"/v2/upload": {"upload_url": "u"}}.get(path, done if method == "GET" else {})
+
+        for refuse in (False, True):
+            bodies.clear()
+            with tempfile.NamedTemporaryFile(suffix=".m4a") as f, \
+                    mock.patch.object(self.tm, "aai", side_effect=fake), mock.patch("time.sleep"):
+                self.tm.cloud_segments(Path(f.name), "k", "committee")
+            self.assertEqual(bodies[0]["speaker_options"], {"min_speakers_expected": 6, "max_speakers_expected": 16})
+            if refuse:  # tried again without the voice settings rather than giving up
+                self.assertEqual(len(bodies), 2)
+                self.assertNotIn("speaker_options", bodies[1])
+            else:
+                self.assertEqual(len(bodies), 1)
+
     def test_cloud_failure_still_deletes(self):
         calls = []
 
@@ -281,8 +305,9 @@ class MacScriptDoOne(unittest.TestCase):
                 segs = [NS(start=i * 1.0, end=i + 1.0, text=" Yeah.") for i in range(9)]
                 return iter(segs), NS(language="en")
 
-        def fake_cloud(audio, key):
+        def fake_cloud(audio, key, kind=None, terms=None):
             used["cloud"] = True
+            used["kind"], used["terms"] = kind, terms
             if cloud_fails:
                 raise tm.CloudFailed("AssemblyAI said 401")
             return [{"start": 0.0, "end": 2.0, "text": "Good morning.", "speaker": "A"}]
@@ -298,6 +323,7 @@ class MacScriptDoOne(unittest.TestCase):
         tm = _mac_script()
         tr, used = self._run(tm, "session", "k", cloud_fails=False)
         self.assertEqual(tr["model"], "AssemblyAI assemblyai-stt-3-7")
+        self.assertEqual(used["kind"], "session")
         self.assertEqual(tr["segments"][0]["speaker"], "A")
         self.assertNotIn("local", used)
         tr, used = self._run(tm, "session", "k", cloud_fails=True)
