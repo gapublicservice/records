@@ -21,6 +21,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # The tests read PDF metadata with poppler, as the nightly run does.
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
       - run: python -m unittest discover -s tests -t .
       - run: python -m harvester.calendar
       - name: Save to the record
