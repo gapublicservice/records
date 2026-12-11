@@ -667,9 +667,9 @@ SEARCH_JS = r"""
 # Front page: pinned dockets (Paul's list, Nov 20) and two tickers.
 # The follow-a-docket page on the main site (live Nov 20, on Paul's yes).
 # Set to None to take every Follow button off the records site.
-# Early sign-up while the Ghost site is private. At launch, point this back
-# to "https://www.gapublicservice.org/follow/" and the buttons back to "Follow".
-FOLLOW_URL = "https://gapublicservice-follow.netlify.app/presignup/"
+# Ghost site went public Dec 11: buttons point to the Ghost follow page again (Paul's yes, Dec 11).
+# The button wording stays "Sign up early" (Paul, Dec 11).
+FOLLOW_URL = "https://www.gapublicservice.org/follow/"
 FOLLOW_LABEL = "Sign up early"
 FOLLOW_DOCKET_LABEL = "Sign up early"
 PINNED = [
