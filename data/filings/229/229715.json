@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110847,
+      "bytes": 29830390,
+      "fetched": "2026-12-12T09:15:43+00:00",
+      "name": "docket_42315_annual_gram_update_12112026.zip",
+      "sha256": "7f4c8529c72d73bbe6d1f00c0526fd6fdc029767eb287e6a038da2eef4b7a171",
+      "text": "zip (26 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229715/110847.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229715/110847"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Annual GRAM Update Filing",
+  "dockets": [
+    42315
+  ],
+  "document_id": 229715,
+  "filed_date": "2026-12-11",
+  "harvested": "2026-12-12",
+  "received_date": "2026-12-11",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229715"
+}
