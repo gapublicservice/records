@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110850,
+      "bytes": 282075,
+      "fetched": "2026-12-14T18:08:01+00:00",
+      "name": "request_for_extension_for_filing_cam_clec.pdf",
+      "sha256": "3e6bdece28b0309dc7c507257af6fc8dc35b28f9c5dff1dbcac6527f91885490",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/229/229718/110850.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229718/110850"
+    }
+  ],
+  "company": "City of Covington",
+  "description": "Request for filing extension",
+  "dockets": [
+    56628
+  ],
+  "document_id": 229718,
+  "filed_date": "2026-12-14",
+  "harvested": "2026-12-14",
+  "received_date": "2026-12-14",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229718"
+}

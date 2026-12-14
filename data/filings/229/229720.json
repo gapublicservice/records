@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110852,
+      "bytes": 421989,
+      "fetched": "2026-12-14T18:08:07+00:00",
+      "name": "psc_fin_tech_q3_2026_public_disclosre.zip",
+      "sha256": "8d9e494c6e7621fa615cb8bd8cb04ed79ef8046b301db541569e62f55c570935",
+      "text": "zip (1 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229720/110852.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229720/110852"
+    }
+  ],
+  "company": "EMC Natural Gas, Inc. d/b/a True Natural Gas",
+  "description": "Financial & Technical Capability",
+  "dockets": [
+    15969
+  ],
+  "document_id": 229720,
+  "filed_date": "2026-12-14",
+  "harvested": "2026-12-14",
+  "received_date": "2026-12-14",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229720"
+}
