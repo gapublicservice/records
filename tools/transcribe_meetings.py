@@ -101,7 +101,8 @@ TERMS = ["Georgia Public Service Commission", "Chairman Shaw", "Commissioner McD
          "Michelle Thebert", "Irma Ormeno", "Ruth Somuah", "Tonika Starks", "Georgia Power",
          "Atlanta Gas Light", "Southern Company Gas", "Sequent", "SCANA", "Liberty Utilities",
          "VoltaGrid", "Plant Vogtle", "Oglethorpe Power", "MEAG", "IRP", "GUFPA", "Rule NISI",
-         "docket", "intervenor", "stipulation", "tariff", "megawatts"]
+         "docket", "intervenor", "stipulation", "tariff", "megawatts", "dekatherms", "CIAC",
+         "Universal Service Fund"]
 LABEL = "org.gapublicservice.psc-transcripts"
 PLIST = Path.home() / "Library" / "LaunchAgents" / f"{LABEL}.plist"
 LOG = HOME / "log.txt"
