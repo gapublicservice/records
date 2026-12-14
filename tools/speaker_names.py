@@ -68,10 +68,11 @@ STAFF = {
 }
 
 WEIGHT = {"self": 3, "thanked": 2, "called": 2, "agenda": 1}
-_NAME = r"[A-Z][a-z]+(?:[- ][A-Z][a-z]+){0,2}"
+_WORD = r"[A-Z](?:'[A-Z])?[a-z]+(?:[A-Z][a-z]+)?"  # McDonald, O'Neal
+_NAME = rf"{_WORD}(?:[- ]{_WORD}){{0,2}}"
 _SELF = [
     re.compile(rf"\b(?:[Mm]y name is|[Tt]his is|I'm|I am)\s+({_NAME})"),
-    re.compile(rf"(?:^|[.!?]\s+)({_NAME} [A-Z][a-z]+) (?:with|from|here (?:for|on behalf of)|on behalf of)\b"),
+    re.compile(rf"(?:^|[.!?]\s+)({_NAME} {_WORD}) (?:with|from|here (?:for|on behalf of)|on behalf of)\b"),
 ]
 _TITLE = r"(?:Commissioner|Chairman|Vice[- ]Chairman|Director|Mr\.|Ms\.|Mrs\.|Miss|Dr\.)"
 _THANKS = re.compile(rf"^\W*(?:(?:All right|Okay|OK|Well)[.,]?\s+)?[Tt]hank(?:s| you),?\s+((?:{_TITLE}\s+)?{_NAME})\b")

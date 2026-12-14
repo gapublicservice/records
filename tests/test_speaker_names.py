@@ -102,3 +102,10 @@ class SpeakerNames(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_names_with_inner_capitals():
+    m = sn._SELF[0].search("Well, my name is Christine McDonald, and I am a member")
+    assert m and m.group(1) == "Christine McDonald"
+    m = sn._SELF[0].search("My name is Pat O'Neal.")
+    assert m and m.group(1) == "Pat O'Neal"
