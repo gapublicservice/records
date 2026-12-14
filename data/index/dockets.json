@@ -7342,21 +7342,24 @@
     "contested": false,
     "counties": {
       "Bulloch": 12,
-      "Troup": 1
+      "Catoosa": 1,
+      "Troup": 1,
+      "Whitfield": 1
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 540,
+    "filings": 541,
     "first_filed": "2022-09-20",
-    "last_filed": "2026-12-04",
+    "last_filed": "2026-12-14",
     "laws": {
-      "Telecommunications rules": 2
+      "Telecommunications rules": 3
     },
     "laws_cited": {
+      "10-1-761": 1,
       "46-5-165": 1,
       "46-5-166": 4,
-      "46-5-167": 2,
-      "515-12-1-.39": 2
+      "46-5-167": 3,
+      "515-12-1-.39": 3
     },
     "proceedings": {},
     "regions": {
@@ -7364,6 +7367,7 @@
     },
     "regions_in_text": {
       "Coastal": 1,
+      "Northwest Georgia": 1,
       "Three Rivers": 1
     },
     "units": [
@@ -40248,9 +40252,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 2,
+    "filings": 3,
     "first_filed": "2026-04-27",
-    "last_filed": "2026-07-23",
+    "last_filed": "2026-12-14",
     "laws": {
       "Penalties": 1
     },
@@ -40957,9 +40961,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 2,
+    "filings": 3,
     "first_filed": "2026-04-27",
-    "last_filed": "2026-07-23",
+    "last_filed": "2026-12-14",
     "laws": {
       "Penalties": 1
     },
@@ -41568,9 +41572,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 2,
+    "filings": 3,
     "first_filed": "2026-04-27",
-    "last_filed": "2026-07-23",
+    "last_filed": "2026-12-14",
     "laws": {
       "Penalties": 1
     },
@@ -41716,9 +41720,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 2,
+    "filings": 3,
     "first_filed": "2026-04-27",
-    "last_filed": "2026-07-23",
+    "last_filed": "2026-12-14",
     "laws": {
       "Penalties": 1
     },
@@ -42458,9 +42462,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 2,
+    "filings": 3,
     "first_filed": "2026-04-27",
-    "last_filed": "2026-07-23",
+    "last_filed": "2026-12-14",
     "laws": {
       "Penalties": 1
     },
