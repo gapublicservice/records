@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110857,
+      "bytes": 433245,
+      "fetched": "2026-12-15T09:52:06+00:00",
+      "name": "cneg_2026_ga_unclaimed_deposits_public.pdf",
+      "sha256": "30e58644c8745376974b78598e285a324c2e0d119e85a11b468910f66fa94de5",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229730/110857.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229730/110857"
+    }
+  ],
+  "company": "Constellation NewEnergy-Gas Division, LLC",
+  "description": "2026 Annual Unclaimed Customer Deposit Report",
+  "dockets": [
+    15326
+  ],
+  "document_id": 229730,
+  "filed_date": "2026-12-14",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-14",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229730"
+}
