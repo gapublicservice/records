@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110879,
+      "bytes": 6556887,
+      "fetched": "2026-12-15T19:56:33+00:00",
+      "name": "docket_41559_revised_econ-1_rider_12152026.zip",
+      "sha256": "3f576b3d5f6174f6db8e06ccc400ec194eaebc0400a0288e21ed41ed8bb60260",
+      "text": "zip (3 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229752/110879.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229752/110879"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Revised ECON-1 Rider",
+  "dockets": [
+    41559
+  ],
+  "document_id": 229752,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229752"
+}

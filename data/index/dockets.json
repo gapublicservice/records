@@ -7342,33 +7342,47 @@
     "contested": false,
     "counties": {
       "Bacon": 1,
-      "Bulloch": 12,
+      "Bryan": 1,
+      "Bulloch": 13,
+      "Candler": 1,
       "Catoosa": 1,
+      "Gilmer": 1,
+      "Glynn": 1,
+      "Hart": 1,
+      "Jasper": 1,
+      "McIntosh": 1,
+      "Screven": 2,
       "Troup": 1,
-      "Whitfield": 1
+      "Wheeler": 1,
+      "Whitfield": 1,
+      "Wilkinson": 1
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 545,
+    "filings": 556,
     "first_filed": "2022-09-20",
     "last_filed": "2026-12-15",
     "laws": {
-      "Telecommunications rules": 4
+      "Telecommunications rules": 15
     },
     "laws_cited": {
-      "10-1-761": 3,
+      "10-1-761": 13,
       "46-5-165": 1,
       "46-5-166": 4,
-      "46-5-167": 4,
-      "515-12-1-.39": 4
+      "46-5-167": 15,
+      "515-12-1-.39": 15
     },
     "proceedings": {},
     "regions": {
-      "Coastal": 11
+      "Coastal": 12
     },
     "regions_in_text": {
-      "Coastal": 1,
-      "Northwest Georgia": 1,
+      "Coastal": 5,
+      "Georgia Mountains": 1,
+      "Heart of Georgia Altamaha": 2,
+      "Middle Georgia": 1,
+      "Northeast Georgia": 1,
+      "Northwest Georgia": 2,
       "Southern Georgia": 1,
       "Three Rivers": 1
     },
@@ -11889,27 +11903,27 @@
     ],
     "contested": false,
     "counties": {
-      "Bartow": 5,
+      "Bartow": 6,
       "Bibb": 1,
       "Chatham": 6,
       "Clarke": 1,
       "Coweta": 1,
-      "Dawson": 3,
+      "Dawson": 4,
       "Effingham": 1,
       "Gilmer": 1,
-      "Glynn": 6,
+      "Glynn": 7,
       "Hall": 5,
-      "Jackson": 9,
+      "Jackson": 10,
       "Jeff Davis": 1,
-      "Lowndes": 1,
+      "Lowndes": 2,
       "Lumpkin": 4,
-      "McIntosh": 2
+      "McIntosh": 3
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 69,
+    "filings": 70,
     "first_filed": "2022-09-22",
-    "last_filed": "2026-12-02",
+    "last_filed": "2026-12-15",
     "laws": {
       "Commission powers": 1,
       "Gas rules": 2
@@ -11934,11 +11948,12 @@
       "Three Rivers": 1
     },
     "regions_in_text": {
-      "Coastal": 3,
-      "Georgia Mountains": 2,
+      "Coastal": 4,
+      "Georgia Mountains": 3,
       "Heart of Georgia Altamaha": 1,
-      "Northeast Georgia": 2,
-      "Northwest Georgia": 3,
+      "Northeast Georgia": 3,
+      "Northwest Georgia": 4,
+      "Southern Georgia": 1,
       "Three Rivers": 1
     },
     "units": [
@@ -19575,9 +19590,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 58,
+    "filings": 59,
     "first_filed": "2022-12-30",
-    "last_filed": "2026-12-10",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {
       "46-5-30": 2
