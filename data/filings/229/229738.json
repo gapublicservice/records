@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110865,
+      "bytes": 800921,
+      "fetched": "2026-12-15T18:10:06+00:00",
+      "name": "alma_-_2026_uaf_application.zip",
+      "sha256": "93a98dab62bacfb753cd5033063cce99347b8585fae888b33cab5e01b8d578af",
+      "text": "zip (13 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229738/110865.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229738/110865"
+    }
+  ],
+  "company": "Alma Telephone Company",
+  "description": "2026 Universal Access Fund Application",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229738,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229738"
+}

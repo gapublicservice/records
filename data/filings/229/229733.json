@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110860,
+      "bytes": 6609323,
+      "fetched": "2026-12-15T18:09:54+00:00",
+      "name": "public_-_camden_telephone_and_telegraph_co_2026_uaf_filing_docket_no_32235.zip",
+      "sha256": "e09b360b4ab04a920fb5da2c37ee880ff4764741559d6dd6d5dfda562674a8b0",
+      "text": "zip (16 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229733/110860.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229733/110860"
+    }
+  ],
+  "company": "Camden Telephone and Telegraph Company, Inc.",
+  "description": "2026 UAF Filing Documents",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229733,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229733"
+}

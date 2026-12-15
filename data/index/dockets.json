@@ -682,9 +682,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 49,
+    "filings": 50,
     "first_filed": "2022-10-14",
-    "last_filed": "2026-11-16",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -906,9 +906,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 55,
+    "filings": 56,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-11-13",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -1002,9 +1002,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 50,
+    "filings": 51,
     "first_filed": "2022-10-17",
-    "last_filed": "2026-11-12",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -1310,9 +1310,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 51,
+    "filings": 52,
     "first_filed": "2022-10-17",
-    "last_filed": "2026-11-12",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -7341,6 +7341,7 @@
     ],
     "contested": false,
     "counties": {
+      "Bacon": 1,
       "Bulloch": 12,
       "Catoosa": 1,
       "Troup": 1,
@@ -7348,18 +7349,18 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 541,
+    "filings": 545,
     "first_filed": "2022-09-20",
-    "last_filed": "2026-12-14",
+    "last_filed": "2026-12-15",
     "laws": {
-      "Telecommunications rules": 3
+      "Telecommunications rules": 4
     },
     "laws_cited": {
-      "10-1-761": 1,
+      "10-1-761": 3,
       "46-5-165": 1,
       "46-5-166": 4,
-      "46-5-167": 3,
-      "515-12-1-.39": 3
+      "46-5-167": 4,
+      "515-12-1-.39": 4
     },
     "proceedings": {},
     "regions": {
@@ -7368,6 +7369,7 @@
     "regions_in_text": {
       "Coastal": 1,
       "Northwest Georgia": 1,
+      "Southern Georgia": 1,
       "Three Rivers": 1
     },
     "units": [
@@ -52001,11 +52003,18 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 1,
+    "filings": 2,
     "first_filed": "2026-11-23",
-    "last_filed": "2026-11-23",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-15",
+    "laws": {
+      "Territorial Electric Service Act": 1
+    },
+    "laws_cited": {
+      "46-2-28": 1,
+      "46-3-12": 1,
+      "46-4-150": 1,
+      "515-4-1-.01": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},

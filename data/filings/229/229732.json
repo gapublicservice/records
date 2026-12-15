@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110859,
+      "bytes": 7022256,
+      "fetched": "2026-12-15T18:09:52+00:00",
+      "name": "public_-_blue_ridge_telephone_co_2026_uaf_filing_docket_no_32235.zip",
+      "sha256": "f498414099e44abef2aa8f990790bb279968e8a68af951f5f1ecd9f955fd2e1b",
+      "text": "zip (16 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229732/110859.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229732/110859"
+    }
+  ],
+  "company": "Blue Ridge Telephone Company",
+  "description": "2026 UAF Filing Documents",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229732,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229732"
+}

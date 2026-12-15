@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110858,
+      "bytes": 330058,
+      "fetched": "2026-12-15T18:09:49+00:00",
+      "name": "dkt_11949_plant_perf_-_october_2026.zip",
+      "sha256": "e429b4bb93e2b30d211166be0bded7420882ae462a5ed867cf5068cd6d46bd0a",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229731/110858.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229731/110858"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 11949 Plant Performance Monitoring Report for October 2026",
+  "dockets": [
+    11949
+  ],
+  "document_id": 229731,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229731"
+}

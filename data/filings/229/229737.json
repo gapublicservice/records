@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110864,
+      "bytes": 309958,
+      "fetched": "2026-12-15T18:10:02+00:00",
+      "name": "docket_13330_sonp_report_12152026.zip",
+      "sha256": "37f9a23e48557b16479be05c1eaa1bedd81a165f2efbaa0df93c16d53fc388c8",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229737/110864.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229737/110864"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "SONP Report",
+  "dockets": [
+    13330
+  ],
+  "document_id": 229737,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229737"
+}

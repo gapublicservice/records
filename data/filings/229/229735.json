@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110862,
+      "bytes": 484512,
+      "fetched": "2026-12-15T18:09:58+00:00",
+      "name": "docket_12898_seasonal_rate_report_12152026.zip",
+      "sha256": "30c04ad9328b95a6fd087bdb76391c98ea514e303640d6da0e716968945a3881",
+      "text": "zip (2 read; 1 not read: 1 .xls)",
+      "text_file": "data/text/229/229735/110862.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229735/110862"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Seasonal Rate Report",
+  "dockets": [
+    12898
+  ],
+  "document_id": 229735,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229735"
+}

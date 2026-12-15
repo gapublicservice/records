@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110866,
+      "bytes": 208974,
+      "fetched": "2026-12-15T18:10:07+00:00",
+      "name": "57458 North Georgia EMC Order.docx",
+      "sha256": "5dd478adc5da02bbdbce56b9d62714e4c92eb1ab7bf1dcf091c82a779abfe8c4",
+      "text": "docx",
+      "text_file": "data/text/229/229739/110866.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229739/110866"
+    },
+    {
+      "attachment_id": 110867,
+      "bytes": 1084891,
+      "fetched": "2026-12-15T18:10:13+00:00",
+      "name": "229739.pdf",
+      "sha256": "892ccc9b6a94ba32abbbae580a317c44d84ff83954ecb7356bb863514e5f0249",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229739/110867.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229739/110867"
+    }
+  ],
+  "company": "GPSC",
+  "description": "Order Approving Request for Financing Authority",
+  "dockets": [
+    57458
+  ],
+  "document_id": 229739,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-15",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229739"
+}
