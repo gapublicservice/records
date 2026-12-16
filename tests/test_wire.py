@@ -49,3 +49,16 @@ class WireTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StatementsLeadFeedTest(unittest.TestCase):
+    def test_statements_first_in_feed_page_order_unchanged(self):
+        rows = [{"document_id": 900 + i, "filed_date": "2026-11-25", "company": "Georgia Power Company",
+                 "description": "Filing", "dockets": [1]} for i in range(15)]
+        st = [{"id": "s-x", "date": "2026-11-20", "rank": wire.PARTY, "source": "Party", "kind": "Statement",
+               "who": "A, B", "what": "Quote", "dockets": [], "url": "https://example.org/x", "order": 0}]
+        its = wire.items(rows, "2026-11-25", st)
+        self.assertEqual(its[-1]["id"], "s-x")  # page stays newest first
+        j = wire.as_json(its, "note")
+        self.assertEqual(j["items"][0]["id"], "s-x")  # feed leads with the statement
+        self.assertEqual(len(j["items"]), len(its))

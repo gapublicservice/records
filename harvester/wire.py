@@ -109,6 +109,11 @@ LAG = ("We copy the Commission's site each night at about 3 AM Eastern and look 
 
 
 def as_json(its: list[dict], note: str) -> dict:
+    """The feed for the main site's moving strip, which shows the first SHOWN items.
+    Approved statements still in the week's window come first (newest first), so they
+    stay in the strip all week (Paul, Dec 16: "place them prominently in the rotation");
+    everything else follows in the page's newest-first order."""
+    its = [x for x in its if x["kind"] == "Statement"] + [x for x in its if x["kind"] != "Statement"]
     return {"page": f"{SITE}/wire.html", "send": f"{SITE}/send-a-quote.html", "shown": SHOWN, "note": note,
             "items": [{k: v for k, v in x.items() if k not in ("rank", "order")} |
                       {"day": _day(x["date"]), "flag": f"{SITE}/flag.html?item={x['id']}",
