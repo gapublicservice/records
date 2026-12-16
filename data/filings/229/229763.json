@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110890,
+      "bytes": 22673,
+      "fetched": "2026-12-16T08:47:28+00:00",
+      "name": "town_square_-_usf_docket15326_121526.zip",
+      "sha256": "9c81b2e2d9038d6f41e7d3b3fba0a489decc9d638ba9a4a353b78501f7f2676d",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229763/110890.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229763/110890"
+    }
+  ],
+  "company": "Town Square Energy Georgia, LP",
+  "description": "Town Square's 2026 Annual Unclaimed Customer Deposit Report.",
+  "dockets": [
+    15326
+  ],
+  "document_id": 229763,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-16",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229763"
+}

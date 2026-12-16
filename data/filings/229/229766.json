@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110893,
+      "bytes": 4442872,
+      "fetched": "2026-12-16T08:47:41+00:00",
+      "name": "0__public_service_2026_uaf_application_-_public_disclosure.zip",
+      "sha256": "625ed9d70afb5c6c85e57d8a959cf68e16197a73b09192b8130ec23c33cd2694",
+      "text": "zip (15 read; 5 not read: 4 .db, 1 .xls; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229766/110893.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229766/110893"
+    }
+  ],
+  "company": "Public Service Telephone Company",
+  "description": "Public Service Telephone Company - UAF Yr 32 Application",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229766,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-16",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229766"
+}

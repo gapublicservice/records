@@ -1267,20 +1267,24 @@
       "Telecommunications"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Bulloch": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 637,
+    "filings": 639,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-11-10",
+    "last_filed": "2026-12-15",
     "laws": {
-      "Telecommunications rules": 5
+      "Telecommunications rules": 7
     },
     "laws_cited": {
-      "515-12-1-.34": 5
+      "515-12-1-.34": 7
     },
     "proceedings": {},
-    "regions": {},
+    "regions": {
+      "Coastal": 1
+    },
     "regions_in_text": {},
     "units": [
       "Telecommunications"
@@ -1386,9 +1390,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 411,
+    "filings": 412,
     "first_filed": "2022-12-02",
-    "last_filed": "2026-12-08",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {
       "10-1-761": 1
@@ -1798,21 +1802,26 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Cobb": 1,
+      "Fulton": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 656,
+    "filings": 658,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-12-11",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 2
+      "10-1-761": 4
     },
     "proceedings": {
       "Rulemaking": "the docket's title says \"Rulemaking\""
     },
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
     "units": [
       "Natural Gas"
     ]
@@ -1822,24 +1831,28 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Cobb": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 89,
+    "filings": 92,
     "first_filed": "2022-11-01",
-    "last_filed": "2026-12-14",
+    "last_filed": "2026-12-15",
     "laws": {
-      "Gas rules": 16
+      "Gas rules": 19
     },
     "laws_cited": {
-      "10-1-761": 2,
+      "10-1-761": 4,
       "46-4-161": 1,
-      "515-7-5-.06": 10,
+      "515-7-5-.06": 13,
       "515-7-5-.07": 6
     },
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
     "units": [
       "Natural Gas"
     ]
@@ -2072,11 +2085,16 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 93,
+    "filings": 94,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-12-10",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-15",
+    "laws": {
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "10-1-761": 1,
+      "515-7-5-.06": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
@@ -7359,30 +7377,32 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 556,
+    "filings": 563,
     "first_filed": "2022-09-20",
     "last_filed": "2026-12-15",
     "laws": {
-      "Telecommunications rules": 15
+      "Telecommunications rules": 21
     },
     "laws_cited": {
-      "10-1-761": 13,
+      "10-1-761": 20,
       "46-5-165": 1,
       "46-5-166": 4,
-      "46-5-167": 15,
-      "515-12-1-.39": 15
+      "46-5-167": 22,
+      "515-12-1-.39": 21
     },
     "proceedings": {},
     "regions": {
       "Coastal": 12
     },
     "regions_in_text": {
+      "Central Savannah River Area": 1,
       "Coastal": 5,
       "Georgia Mountains": 1,
       "Heart of Georgia Altamaha": 2,
-      "Middle Georgia": 1,
+      "Middle Georgia": 2,
       "Northeast Georgia": 1,
-      "Northwest Georgia": 2,
+      "Northwest Georgia": 3,
+      "River Valley": 2,
       "Southern Georgia": 1,
       "Three Rivers": 1
     },
@@ -13186,9 +13206,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 129,
+    "filings": 130,
     "first_filed": "2022-09-30",
-    "last_filed": "2026-12-10",
+    "last_filed": "2026-12-15",
     "laws": {
       "Commission powers": 1
     },
@@ -16822,16 +16842,16 @@
     "contested": true,
     "counties": {
       "Burke": 3,
-      "Chatham": 2,
       "Cherokee": 5,
       "Clarke": 122,
       "Cobb": 3,
-      "Columbia": 3,
+      "Columbia": 4,
       "DeKalb": 51,
       "Effingham": 3,
       "Fulton": 7,
       "Gwinnett": 11,
       "Heard": 6,
+      "Henry": 3,
       "Murray": 3,
       "Pierce": 3,
       "Stewart": 16,
@@ -16843,9 +16863,9 @@
       "Staff"
     ],
     "disagreement_filings": 5,
-    "filings": 461,
+    "filings": 462,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-07",
+    "last_filed": "2026-12-15",
     "laws": {
       "Cogeneration and Distributed Generation Act": 6,
       "Commission powers": 9,
@@ -16879,12 +16899,12 @@
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 62,
-      "Central Savannah River Area": 11,
+      "Atlanta": 63,
+      "Central Savannah River Area": 12,
       "Coastal": 6,
       "Georgia Mountains": 2,
       "Heart of Georgia Altamaha": 1,
-      "Middle Georgia": 2,
+      "Middle Georgia": 3,
       "Northeast Georgia": 123,
       "Northwest Georgia": 4,
       "River Valley": 16,
@@ -28401,14 +28421,14 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 172,
+    "filings": 173,
     "first_filed": "2023-10-17",
-    "last_filed": "2026-12-07",
+    "last_filed": "2026-12-15",
     "laws": {
       "Gas rules": 1
     },
     "laws_cited": {
-      "46-4-166": 2,
+      "46-4-166": 3,
       "515-7-3-.04": 1
     },
     "proceedings": {},
@@ -39455,9 +39475,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 60,
+    "filings": 61,
     "first_filed": "2025-04-15",
-    "last_filed": "2026-11-16",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -44756,9 +44776,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 11,
+    "filings": 12,
     "first_filed": "2025-10-22",
-    "last_filed": "2026-12-14",
+    "last_filed": "2026-12-15",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -48981,9 +49001,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 22,
+    "filings": 23,
     "first_filed": "2026-04-21",
-    "last_filed": "2026-12-07",
+    "last_filed": "2026-12-15",
     "laws": {
       "Commission powers": 4,
       "Gas rules": 3

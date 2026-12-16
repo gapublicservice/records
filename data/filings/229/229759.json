@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110886,
+      "bytes": 508303,
+      "fetched": "2026-12-16T08:47:20+00:00",
+      "name": "gas_south_billing_sqm_report_november_2026_-_pd.zip",
+      "sha256": "e4f1fa3247e3ee0d90f75c1f0040d51026285358d824f442de7249b6dfa4bc8c",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229759/110886.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229759/110886"
+    }
+  ],
+  "company": "Gas South, LLC",
+  "description": "Gas South, LLC’s November 2026 SQM Reports",
+  "dockets": [
+    15296
+  ],
+  "document_id": 229759,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-16",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229759"
+}

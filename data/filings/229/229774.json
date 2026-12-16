@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110901,
+      "bytes": 505657,
+      "fetched": "2026-12-16T08:48:24+00:00",
+      "name": "pd_-_gas_south_unclaimed_deposit_2026.zip",
+      "sha256": "498e62a0dd42e0b60639896f64462cb048b3160f3fdb2ea84ae60865b5699197",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229774/110901.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229774/110901"
+    }
+  ],
+  "company": "Gas South, LLC",
+  "description": "Gas South LLC Unclaimed Customer Deposit Report",
+  "dockets": [
+    15326
+  ],
+  "document_id": 229774,
+  "filed_date": "2026-12-15",
+  "harvested": "2026-12-16",
+  "received_date": "2026-12-15",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229774"
+}
