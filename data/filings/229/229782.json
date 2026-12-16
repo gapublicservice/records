@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110909,
+      "bytes": 218125,
+      "fetched": "2026-12-16T19:14:09+00:00",
+      "name": "55973 Order Affirming and Adopting Initial Decision.docx",
+      "sha256": "a88f1ad0d7bdcf6f32f1f9f1bc7bd5468b9e0244cc5201966d6613293c92ffde",
+      "text": "docx",
+      "text_file": "data/text/229/229782/110909.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229782/110909"
+    },
+    {
+      "attachment_id": 110910,
+      "bytes": 984104,
+      "fetched": "2026-12-16T19:14:13+00:00",
+      "name": "229782.pdf",
+      "sha256": "bdad7b22de86c13c630156b1a3d2bd4fcd699d199685d9cfe2d18d90abc5e555",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229782/110910.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229782/110910"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER AFFIRMING AND ADOPTING HEARING OFFICER’S INITIAL DECISION",
+  "dockets": [
+    55973
+  ],
+  "document_id": 229782,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-16",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229782"
+}

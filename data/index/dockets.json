@@ -14,11 +14,12 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 421,
+    "filings": 423,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-12-10",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {
+      "10-1-27": 1,
       "46-2A-1": 4
     },
     "proceedings": {},
@@ -1390,12 +1391,12 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 412,
+    "filings": 413,
     "first_filed": "2022-12-02",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 1
+      "10-1-761": 2
     },
     "proceedings": {},
     "regions": {},
@@ -1808,12 +1809,12 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 658,
+    "filings": 660,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 4
+      "10-1-761": 5
     },
     "proceedings": {
       "Rulemaking": "the docket's title says \"Rulemaking\""
@@ -1968,20 +1969,24 @@
     "units": []
   },
   "15479": {
-    "committees": [],
+    "committees": [
+      "Telecommunications"
+    ],
     "contested": false,
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 6,
+    "filings": 7,
     "first_filed": "2022-12-13",
-    "last_filed": "2024-08-20",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},
-    "units": []
+    "units": [
+      "Telecommunications"
+    ]
   },
   "15513": {
     "committees": [],
@@ -13719,9 +13724,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 22,
+    "filings": 23,
     "first_filed": "2022-11-07",
-    "last_filed": "2026-12-03",
+    "last_filed": "2026-12-16",
     "laws": {
       "Integrated Resource Planning Act": 1,
       "Territorial Electric Service Act": 1
@@ -15376,9 +15381,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 131,
+    "filings": 132,
     "first_filed": "2022-10-04",
-    "last_filed": "2026-11-23",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -16362,9 +16367,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 18,
+    "filings": 19,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-10-26",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {
       "46-2-28": 1
@@ -16863,9 +16868,9 @@
       "Staff"
     ],
     "disagreement_filings": 5,
-    "filings": 462,
+    "filings": 463,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-16",
     "laws": {
       "Cogeneration and Distributed Generation Act": 6,
       "Commission powers": 9,
@@ -16900,7 +16905,7 @@
     "regions": {},
     "regions_in_text": {
       "Atlanta": 63,
-      "Central Savannah River Area": 12,
+      "Central Savannah River Area": 13,
       "Coastal": 6,
       "Georgia Mountains": 2,
       "Heart of Georgia Altamaha": 1,
@@ -36601,20 +36606,20 @@
       "Georgia Power Company"
     ],
     "disagreement_filings": 4,
-    "filings": 38,
+    "filings": 39,
     "first_filed": "2024-10-11",
-    "last_filed": "2026-11-06",
+    "last_filed": "2026-12-16",
     "laws": {
-      "Territorial Electric Service Act": 4
+      "Territorial Electric Service Act": 5
     },
     "laws_cited": {
       "46-2-58": 1,
       "46-3-1": 1,
       "46-3-13": 1,
-      "46-3-15": 1,
+      "46-3-15": 2,
       "46-3-2": 1,
       "46-3-3": 4,
-      "46-3-8": 4
+      "46-3-8": 5
     },
     "proceedings": {},
     "regions": {},
@@ -45370,9 +45375,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 3,
+    "filings": 4,
     "first_filed": "2025-11-12",
-    "last_filed": "2025-12-17",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -45392,9 +45397,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2025-11-12",
-    "last_filed": "2026-10-26",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {},
     "proceedings": {

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110905,
+      "bytes": 275328,
+      "fetched": "2026-12-16T19:14:01+00:00",
+      "name": "billed_fcr_nov_2026_pd.zip",
+      "sha256": "d26a6ea7affa569e178780361b4673ba90f070db3fd4d3b0b4f2462f7672d51b",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229778/110905.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229778/110905"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "Billed FCR Report for November 2026",
+  "dockets": [
+    1
+  ],
+  "document_id": 229778,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-16",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229778"
+}
