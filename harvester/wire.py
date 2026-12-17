@@ -15,6 +15,8 @@ Each entry in wire-statements.json, added by hand once approved:
      "source": "commissioner" | "commission" | "staff" | "utility" | "party",
      "who": "Name, title", "quote": "Short quote, as said", "url": "https://... full statement",
      "dockets": [57171]}
+Add "feature": true to one statement to show it on the main site's front page while
+it is in the week's window (wire.json "feature"; null when none).
 
 Flags go to a Netlify form for review. A flagged item stays up until it is
 decided, so nothing here hides items.
@@ -80,7 +82,7 @@ def load_statements() -> list[dict]:
                 "utility": UTILITY}.get(s.get("source"), PARTY)
         out.append({"id": s.get("id") or f"s{i}", "date": s["date"], "rank": rank, "source": LABEL[rank],
                     "kind": "Statement", "who": s["who"], "what": s["quote"], "dockets": s.get("dockets") or [],
-                    "url": s["url"], "order": i})
+                    "url": s["url"], "order": i, "feature": bool(s.get("feature"))})
     return out
 
 
@@ -114,8 +116,16 @@ def as_json(its: list[dict], note: str) -> dict:
     stay in the strip all week (Paul, Dec 16: "place them prominently in the rotation");
     everything else follows in the page's newest-first order."""
     its = [x for x in its if x["kind"] == "Statement"] + [x for x in its if x["kind"] != "Statement"]
+    # One statement may also be featured on the main site's front page (Paul, Dec 17: SELC's
+    # 57171 statement). It shows only while it is in the week's window, so it ends on its own.
+    top = next((x for x in its if x["kind"] == "Statement" and x.get("feature")), None)
+    feature = None if top is None else {
+        "quote": top["what"], "who": top["who"], "day": _day(top["date"]), "date": top["date"],
+        "url": top["url"], "dockets": top["dockets"],
+        "docket_pages": [f"{SITE}/docket/{d}/" for d in top["dockets"]]}
     return {"page": f"{SITE}/wire.html", "send": f"{SITE}/send-a-quote.html", "shown": SHOWN, "note": note,
-            "items": [{k: v for k, v in x.items() if k not in ("rank", "order")} |
+            "feature": feature,
+            "items": [{k: v for k, v in x.items() if k not in ("rank", "order", "feature")} |
                       {"day": _day(x["date"]), "flag": f"{SITE}/flag.html?item={x['id']}",
                        "docket_pages": [f"{SITE}/docket/{d}/" for d in x["dockets"]]} for x in its]}
 

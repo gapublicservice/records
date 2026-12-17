@@ -62,3 +62,18 @@ class StatementsLeadFeedTest(unittest.TestCase):
         j = wire.as_json(its, "note")
         self.assertEqual(j["items"][0]["id"], "s-x")  # feed leads with the statement
         self.assertEqual(len(j["items"]), len(its))
+
+
+class FeatureTest(unittest.TestCase):
+    def st(self, i, feature):
+        return {"id": f"s{i}", "date": "2026-11-20", "rank": wire.PARTY, "source": "Party", "kind": "Statement",
+                "who": "A, B", "what": f"Quote {i}", "dockets": [57171], "url": "https://example.org/x",
+                "order": i, "feature": feature}
+
+    def test_feature_only_when_marked_and_in_window(self):
+        j = wire.as_json(wire.items([], "2026-11-25", [self.st(0, False), self.st(1, True)]), "note")
+        self.assertEqual(j["feature"]["quote"], "Quote 1")
+        self.assertEqual(j["feature"]["docket_pages"], ["https://records.gapublicservice.org/docket/57171/"])
+        self.assertNotIn("feature", j["items"][0])
+        self.assertIsNone(wire.as_json(wire.items([], "2026-11-25", [self.st(0, False)]), "note")["feature"])
+        self.assertIsNone(wire.as_json(wire.items([], "2026-12-05", [self.st(1, True)]), "note")["feature"])
