@@ -3073,15 +3073,15 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 477,
+    "filings": 478,
     "first_filed": "2022-10-03",
     "last_filed": "2026-12-17",
     "laws": {
-      "Telecommunications rules": 7
+      "Telecommunications rules": 8
     },
     "laws_cited": {
-      "46-5-7": 5,
-      "515-12-1-.37": 7
+      "46-5-7": 6,
+      "515-12-1-.37": 8
     },
     "proceedings": {},
     "regions": {
@@ -8725,14 +8725,14 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 924,
+    "filings": 927,
     "first_filed": "2022-09-29",
-    "last_filed": "2026-12-16",
+    "last_filed": "2026-12-17",
     "laws": {
-      "Telecommunications rules": 10
+      "Telecommunications rules": 13
     },
     "laws_cited": {
-      "515-12-1-.35": 10
+      "515-12-1-.35": 13
     },
     "proceedings": {},
     "regions": {
@@ -10202,11 +10202,18 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 35,
+    "filings": 36,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-11-13",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-17",
+    "laws": {
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "46-3-200": 1,
+      "46-4-153": 1,
+      "46-4-164": 1,
+      "515-7-3-.07": 1
+    },
     "proceedings": {},
     "regions": {},
     "regions_in_text": {},

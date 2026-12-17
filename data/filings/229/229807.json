@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110942,
+      "bytes": 164782,
+      "fetched": "2026-12-17T19:16:56+00:00",
+      "name": "hart_-_local_tariff_-_lifeline_-_revisions.zip",
+      "sha256": "30229b63c74eca78fb445e47fab75a71d24da13f680008ec0b0aaa8a8edba67f",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229807/110942.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229807/110942"
+    }
+  ],
+  "company": "Hart Telephone Company",
+  "description": "Lifeline Tariff Revisions",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229807,
+  "filed_date": "2026-12-17",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-17",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229807"
+}

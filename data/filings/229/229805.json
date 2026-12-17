@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110940,
+      "bytes": 172383,
+      "fetched": "2026-12-17T19:16:52+00:00",
+      "name": "ellijay_local_tariff_lifeline_revisions.zip",
+      "sha256": "2818a9521171070569ee55516b2c996308f7202c7fc84121b4e127784df7f8b7",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229805/110940.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229805/110940"
+    }
+  ],
+  "company": "Elijay Telephone Company",
+  "description": "Lifeline Tariff Revisions",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229805,
+  "filed_date": "2026-12-17",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-17",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229805"
+}
