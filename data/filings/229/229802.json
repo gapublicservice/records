@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110937,
+      "bytes": 196716,
+      "fetched": "2026-12-17T17:24:59+00:00",
+      "name": "psc_15296u_1126_tng_pub_disc.zip",
+      "sha256": "87fd5fdd5be8496feabef88bc84683552aa16529a0c5ba193ff60793aa00b47f",
+      "text": "zip (2 read; 1 not read: 1 .xls)",
+      "text_file": "data/text/229/229802/110937.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229802/110937"
+    }
+  ],
+  "company": "EMC Natural Gas, Inc. d/b/a True Natural Gas",
+  "description": "MARKETER SQM COMPLIANCE REPORT",
+  "dockets": [
+    15296
+  ],
+  "document_id": 229802,
+  "filed_date": "2026-12-17",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-17",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229802"
+}

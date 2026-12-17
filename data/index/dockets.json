@@ -195,6 +195,26 @@
       "Natural Gas"
     ]
   },
+  "10575": {
+    "committees": [
+      "Telecommunications"
+    ],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-17",
+    "last_filed": "2026-12-17",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": [
+      "Telecommunications"
+    ]
+  },
   "10588": {
     "committees": [
       "Telecommunications"
@@ -480,14 +500,16 @@
     ]
   },
   "11595": {
-    "committees": [],
+    "committees": [
+      "Telecommunications"
+    ],
     "contested": false,
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 1,
+    "filings": 2,
     "first_filed": "2023-02-28",
-    "last_filed": "2023-02-28",
+    "last_filed": "2026-12-17",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -495,7 +517,9 @@
     },
     "regions": {},
     "regions_in_text": {},
-    "units": []
+    "units": [
+      "Telecommunications"
+    ]
   },
   "11636": {
     "committees": [],
@@ -1809,12 +1833,12 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 660,
+    "filings": 661,
     "first_filed": "2022-09-23",
-    "last_filed": "2026-12-16",
+    "last_filed": "2026-12-17",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 5
+      "10-1-761": 6
     },
     "proceedings": {
       "Rulemaking": "the docket's title says \"Rulemaking\""
@@ -3049,14 +3073,14 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 476,
+    "filings": 477,
     "first_filed": "2022-10-03",
-    "last_filed": "2026-12-14",
+    "last_filed": "2026-12-17",
     "laws": {
       "Telecommunications rules": 7
     },
     "laws_cited": {
-      "46-5-7": 4,
+      "46-5-7": 5,
       "515-12-1-.37": 7
     },
     "proceedings": {},
