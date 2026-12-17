@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110916,
+      "bytes": 247735,
+      "fetched": "2026-12-17T08:42:37+00:00",
+      "name": "DN 57460 Staff PSO - Liberty 2027 Rate Case.docx",
+      "sha256": "0868b468fde654b8c219b668ffde8f73eb57e1fdc286e45bbf3e8e9697c9ab8a",
+      "text": "docx",
+      "text_file": "data/text/229/229786/110916.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229786/110916"
+    },
+    {
+      "attachment_id": 110917,
+      "bytes": 8797111,
+      "fetched": "2026-12-17T08:43:05+00:00",
+      "name": "229786.pdf",
+      "sha256": "4c11170c81e0937e1398372bcdf0d95969529370b67478e464014c9d37e0a9b6",
+      "text": "ocr (tesseract; 14 pages)",
+      "text_file": "data/text/229/229786/110917.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229786/110917"
+    }
+  ],
+  "company": "GPSC",
+  "description": "PROCEDURAL AND SCHEDULING ORDER",
+  "dockets": [
+    57460
+  ],
+  "document_id": 229786,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229786"
+}

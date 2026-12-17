@@ -1,0 +1,37 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110918,
+      "bytes": 223611,
+      "fetched": "2026-12-17T08:43:06+00:00",
+      "name": "28944_29409 Proposed Order Approving Amed AGL Cert Troup CWSP December 2026.docx",
+      "sha256": "db8776a4b0210c05b1bc971cb5ba2ab77220f8fecc6c2fb53240a7667835cb32",
+      "text": "docx",
+      "text_file": "data/text/229/229787/110918.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229787/110918"
+    },
+    {
+      "attachment_id": 110919,
+      "bytes": 3662304,
+      "fetched": "2026-12-17T08:43:19+00:00",
+      "name": "229787.pdf",
+      "sha256": "9617c35990744c4d5256dba2ea3a6ea0a9694cad0250d3604dcd1a997fc453a2",
+      "text": "ocr (tesseract; 6 pages)",
+      "text_file": "data/text/229/229787/110919.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229787/110919"
+    }
+  ],
+  "company": "GPSC",
+  "description": "PROPOSED ORDER ON AMENDING THE COUNTYWIDE SAFETY PLAN AND WAIVING THE HEARING REQUIREMENTS",
+  "dockets": [
+    28944,
+    29409
+  ],
+  "document_id": 229787,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229787"
+}

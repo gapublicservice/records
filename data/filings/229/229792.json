@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110925,
+      "bytes": 166179,
+      "fetched": "2026-12-17T08:43:35+00:00",
+      "name": "brantley_-_local_tariff_-_lifeline_-_revisions.zip",
+      "sha256": "c5a7892ed3bac338f403443a6d03b632d9c2070547c14f869954b834af0251bc",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229792/110925.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229792/110925"
+    }
+  ],
+  "company": "Brantley Telephone Company, Inc.",
+  "description": "Lifeline Tariff Revision",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229792,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229792"
+}

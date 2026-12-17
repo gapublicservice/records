@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110926,
+      "bytes": 159616,
+      "fetched": "2026-12-17T08:43:37+00:00",
+      "name": "bulloch_-_local_tariff_-_lifeline_-_revisions.zip",
+      "sha256": "e5a5890cfac635b628c55a8747aef262d9b9e1b34d14e6eeb339666e9f9e7b55",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229793/110926.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229793/110926"
+    }
+  ],
+  "company": "Bulloch Telephone Cooperative",
+  "description": "Lifeline Tariff Revision",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229793,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229793"
+}

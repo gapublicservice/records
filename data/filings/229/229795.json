@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110928,
+      "bytes": 175477,
+      "fetched": "2026-12-17T08:43:41+00:00",
+      "name": "citizens_local_tariff_lifeline_revisions.zip",
+      "sha256": "656c73f457ecf1e6c9b442446e5479d76e95a446c9e8d033b8d054c82127b4fe",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229795/110928.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229795/110928"
+    }
+  ],
+  "company": "Citizens Telephone Company, Inc.",
+  "description": "Lifeline Tariff Revisions",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229795,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229795"
+}

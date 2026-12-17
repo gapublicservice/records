@@ -14,7 +14,7 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 423,
+    "filings": 424,
     "first_filed": "2022-09-16",
     "last_filed": "2026-12-16",
     "laws": {},
@@ -885,9 +885,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 188,
+    "filings": 189,
     "first_filed": "2022-09-21",
-    "last_filed": "2026-12-04",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {
       "46-4-161": 1
@@ -3230,9 +3230,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 59,
+    "filings": 60,
     "first_filed": "2022-10-21",
-    "last_filed": "2026-12-10",
+    "last_filed": "2026-12-16",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -4254,28 +4254,52 @@
       "Madison": 1,
       "Morgan": 1,
       "Newton": 1,
-      "Oconee": 5,
+      "Oconee": 6,
       "Oglethorpe": 2,
       "Walton": 4
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 6,
+    "filings": 7,
     "first_filed": "2026-04-22",
-    "last_filed": "2026-11-09",
+    "last_filed": "2026-12-16",
     "laws": {
-      "Facility protection rules": 4,
-      "Gas rules": 4
+      "Commission powers": 1,
+      "Facility protection rules": 5,
+      "Gas rules": 5,
+      "Penalties": 1
     },
     "laws_cited": {
       "10-1-761": 1,
-      "46-4-28": 1,
-      "515-7-1-.01": 1,
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-30": 1,
+      "46-2-50": 1,
+      "46-2-51": 1,
+      "46-2-52": 1,
+      "46-2-53": 1,
+      "46-2-54": 1,
+      "46-2-58": 1,
+      "46-2-71": 1,
+      "46-2-90": 1,
+      "46-2-91": 1,
+      "46-2-92": 1,
+      "46-2-93": 1,
+      "46-4-1": 1,
+      "46-4-20": 1,
+      "46-4-28": 2,
+      "46-4-30": 1,
+      "46-4-31": 1,
+      "515-7-1-.01": 2,
       "515-7-1-.03": 1,
       "515-7-1-.04": 1,
       "515-7-1-.13": 1,
       "515-7-1-.15": 4,
-      "515-9-7-.01": 4
+      "515-9-1-.01": 1,
+      "515-9-3-.01": 1,
+      "515-9-3-.03": 1,
+      "515-9-6-.01": 1,
+      "515-9-7-.01": 5
     },
     "proceedings": {
       "Certificate of convenience": "the docket's title says \"Certificate of Public Convenience\""
@@ -4287,7 +4311,7 @@
       "Atlanta": 2,
       "Georgia Mountains": 1,
       "Middle Georgia": 2,
-      "Northeast Georgia": 3
+      "Northeast Georgia": 4
     },
     "units": [
       "Natural Gas"
@@ -5386,50 +5410,50 @@
       "Heard": 2,
       "Jackson": 1,
       "Meriwether": 2,
-      "Troup": 5
+      "Troup": 6
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2023-04-26",
-    "last_filed": "2026-10-27",
+    "last_filed": "2026-12-16",
     "laws": {
-      "Commission powers": 1,
-      "Facility protection rules": 3,
-      "Gas rules": 2,
-      "Penalties": 1
+      "Commission powers": 2,
+      "Facility protection rules": 4,
+      "Gas rules": 3,
+      "Penalties": 2
     },
     "laws_cited": {
-      "46-2-20": 1,
-      "46-2-21": 1,
-      "46-2-30": 1,
-      "46-2-50": 1,
-      "46-2-51": 1,
-      "46-2-52": 1,
-      "46-2-53": 1,
-      "46-2-54": 1,
-      "46-2-58": 1,
-      "46-2-71": 1,
-      "46-2-90": 1,
-      "46-2-91": 1,
-      "46-2-92": 1,
-      "46-2-93": 1,
-      "46-4-1": 1,
-      "46-4-20": 1,
-      "46-4-21": 1,
-      "46-4-22": 1,
-      "46-4-23": 1,
-      "46-4-28": 1,
-      "46-4-30": 1,
-      "46-4-31": 1,
-      "515-7-1-.01": 1,
-      "515-7-1-.13": 1,
+      "46-2-20": 2,
+      "46-2-21": 2,
+      "46-2-30": 2,
+      "46-2-50": 2,
+      "46-2-51": 2,
+      "46-2-52": 2,
+      "46-2-53": 2,
+      "46-2-54": 2,
+      "46-2-58": 2,
+      "46-2-71": 2,
+      "46-2-90": 2,
+      "46-2-91": 2,
+      "46-2-92": 2,
+      "46-2-93": 2,
+      "46-4-1": 2,
+      "46-4-20": 2,
+      "46-4-21": 2,
+      "46-4-22": 2,
+      "46-4-23": 2,
+      "46-4-24": 2,
+      "46-4-28": 2,
+      "46-4-30": 2,
+      "46-4-31": 2,
+      "515-7-1-.01": 2,
       "515-7-1-.15": 2,
-      "515-9-1-.01": 1,
-      "515-9-3-.01": 1,
-      "515-9-3-.03": 1,
-      "515-9-6-.01": 1,
-      "515-9-7-.01": 3
+      "515-9-1-.01": 2,
+      "515-9-3-.01": 2,
+      "515-9-3-.03": 2,
+      "515-9-6-.01": 2,
+      "515-9-7-.01": 4
     },
     "proceedings": {},
     "regions": {
@@ -5438,7 +5462,7 @@
     "regions_in_text": {
       "Northeast Georgia": 1,
       "River Valley": 2,
-      "Three Rivers": 3
+      "Three Rivers": 4
     },
     "units": [
       "Natural Gas"
@@ -5847,29 +5871,59 @@
     "contested": false,
     "counties": {
       "Barrow": 2,
-      "Oconee": 4,
+      "Oconee": 5,
       "Oglethorpe": 2,
       "Walton": 2
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 4,
+    "filings": 5,
     "first_filed": "2026-04-22",
-    "last_filed": "2026-11-09",
+    "last_filed": "2026-12-16",
     "laws": {
-      "Facility protection rules": 2,
-      "Gas rules": 2
+      "Commission powers": 1,
+      "Facility protection rules": 3,
+      "Gas rules": 3,
+      "Penalties": 1
     },
     "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-30": 1,
+      "46-2-50": 1,
+      "46-2-51": 1,
+      "46-2-52": 1,
+      "46-2-53": 1,
+      "46-2-54": 1,
+      "46-2-58": 1,
+      "46-2-71": 1,
+      "46-2-90": 1,
+      "46-2-91": 1,
+      "46-2-92": 1,
+      "46-2-93": 1,
+      "46-4-1": 1,
+      "46-4-20": 1,
+      "46-4-21": 1,
+      "46-4-22": 1,
+      "46-4-23": 1,
+      "46-4-24": 1,
+      "46-4-25": 1,
+      "46-4-30": 1,
+      "46-4-31": 1,
+      "515-7-1-.01": 1,
       "515-7-1-.15": 2,
-      "515-9-7-.01": 2
+      "515-9-1-.01": 1,
+      "515-9-3-.01": 1,
+      "515-9-3-.03": 1,
+      "515-9-6-.01": 1,
+      "515-9-7-.01": 3
     },
     "proceedings": {},
     "regions": {
       "Northeast Georgia": 2
     },
     "regions_in_text": {
-      "Northeast Georgia": 2
+      "Northeast Georgia": 3
     },
     "units": [
       "Natural Gas"
@@ -6039,50 +6093,51 @@
       "Heard": 2,
       "Jackson": 1,
       "Meriwether": 2,
-      "Troup": 5
+      "Oconee": 1,
+      "Troup": 6
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 7,
     "first_filed": "2023-04-26",
-    "last_filed": "2026-10-27",
+    "last_filed": "2026-12-16",
     "laws": {
-      "Commission powers": 1,
-      "Facility protection rules": 3,
-      "Gas rules": 2,
-      "Penalties": 1
+      "Commission powers": 3,
+      "Facility protection rules": 5,
+      "Gas rules": 4,
+      "Penalties": 3
     },
     "laws_cited": {
-      "46-2-20": 1,
-      "46-2-21": 1,
-      "46-2-30": 1,
-      "46-2-50": 1,
-      "46-2-51": 1,
-      "46-2-52": 1,
-      "46-2-53": 1,
-      "46-2-54": 1,
-      "46-2-58": 1,
-      "46-2-71": 1,
-      "46-2-90": 1,
-      "46-2-91": 1,
-      "46-2-92": 1,
-      "46-2-93": 1,
-      "46-4-1": 1,
-      "46-4-20": 1,
-      "46-4-21": 1,
-      "46-4-22": 1,
-      "46-4-23": 1,
-      "46-4-28": 1,
-      "46-4-30": 1,
-      "46-4-31": 1,
-      "515-7-1-.01": 1,
-      "515-7-1-.13": 1,
-      "515-7-1-.15": 2,
-      "515-9-1-.01": 1,
-      "515-9-3-.01": 1,
-      "515-9-3-.03": 1,
-      "515-9-6-.01": 1,
-      "515-9-7-.01": 3
+      "46-2-20": 3,
+      "46-2-21": 3,
+      "46-2-30": 3,
+      "46-2-50": 3,
+      "46-2-51": 3,
+      "46-2-52": 3,
+      "46-2-53": 3,
+      "46-2-54": 3,
+      "46-2-58": 3,
+      "46-2-71": 3,
+      "46-2-90": 3,
+      "46-2-91": 3,
+      "46-2-92": 3,
+      "46-2-93": 3,
+      "46-4-1": 3,
+      "46-4-20": 3,
+      "46-4-21": 3,
+      "46-4-22": 3,
+      "46-4-23": 3,
+      "46-4-24": 3,
+      "46-4-25": 3,
+      "46-4-28": 3,
+      "46-4-30": 3,
+      "46-4-31": 3,
+      "515-7-1-.01": 3,
+      "515-9-1-.01": 3,
+      "515-9-3-.01": 3,
+      "515-9-3-.03": 3,
+      "515-9-6-.01": 3,
+      "515-9-7-.01": 5
     },
     "proceedings": {
       "Certificate of convenience": "the docket's title says \"Certificate of Public Convenience\""
@@ -6091,9 +6146,9 @@
       "Three Rivers": 2
     },
     "regions_in_text": {
-      "Northeast Georgia": 1,
+      "Northeast Georgia": 2,
       "River Valley": 2,
-      "Three Rivers": 3
+      "Three Rivers": 4
     },
     "units": [
       "Natural Gas"
@@ -6231,9 +6286,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 732,
+    "filings": 733,
     "first_filed": "2022-04-13",
-    "last_filed": "2026-12-11",
+    "last_filed": "2026-12-16",
     "laws": {
       "Telecommunications rules": 1
     },
@@ -6646,6 +6701,62 @@
     },
     "regions": {},
     "regions_in_text": {},
+    "units": []
+  },
+  "30685": {
+    "committees": [],
+    "contested": false,
+    "counties": {
+      "Oconee": 1
+    },
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-16",
+    "last_filed": "2026-12-16",
+    "laws": {
+      "Commission powers": 1,
+      "Facility protection rules": 1,
+      "Gas rules": 1,
+      "Penalties": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-30": 1,
+      "46-2-50": 1,
+      "46-2-51": 1,
+      "46-2-52": 1,
+      "46-2-53": 1,
+      "46-2-54": 1,
+      "46-2-58": 1,
+      "46-2-71": 1,
+      "46-2-90": 1,
+      "46-2-91": 1,
+      "46-2-92": 1,
+      "46-2-93": 1,
+      "46-4-1": 1,
+      "46-4-20": 1,
+      "46-4-21": 1,
+      "46-4-22": 1,
+      "46-4-23": 1,
+      "46-4-24": 1,
+      "46-4-25": 1,
+      "46-4-26": 1,
+      "46-4-30": 1,
+      "46-4-31": 1,
+      "515-7-1-.01": 1,
+      "515-9-1-.01": 1,
+      "515-9-3-.01": 1,
+      "515-9-3-.03": 1,
+      "515-9-6-.01": 1,
+      "515-9-7-.01": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {
+      "Northeast Georgia": 1
+    },
     "units": []
   },
   "30688": {
@@ -8590,14 +8701,14 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 917,
+    "filings": 924,
     "first_filed": "2022-09-29",
-    "last_filed": "2026-12-01",
+    "last_filed": "2026-12-16",
     "laws": {
-      "Telecommunications rules": 3
+      "Telecommunications rules": 10
     },
     "laws_cited": {
-      "515-12-1-.35": 3
+      "515-12-1-.35": 10
     },
     "proceedings": {},
     "regions": {
@@ -11946,9 +12057,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 70,
+    "filings": 71,
     "first_filed": "2022-09-22",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-16",
     "laws": {
       "Commission powers": 1,
       "Gas rules": 2
@@ -52062,6 +52173,72 @@
       "Electric"
     ]
   },
+  "57459": {
+    "committees": [],
+    "contested": false,
+    "counties": {
+      "Fulton": 1
+    },
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-16",
+    "last_filed": "2026-12-16",
+    "laws": {
+      "Commission powers": 1,
+      "Integrated Resource Planning Act": 1,
+      "Rate-setting law": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-23": 1,
+      "46-2-23.1": 1,
+      "46-2-24": 1,
+      "46-2-25": 1,
+      "46-2-26.4": 1,
+      "46-3A-5": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
+    "units": []
+  },
+  "57460": {
+    "committees": [],
+    "contested": false,
+    "counties": {
+      "Fulton": 1
+    },
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-16",
+    "last_filed": "2026-12-16",
+    "laws": {
+      "Commission powers": 1,
+      "Integrated Resource Planning Act": 1,
+      "Rate-setting law": 1
+    },
+    "laws_cited": {
+      "46-2-20": 1,
+      "46-2-21": 1,
+      "46-2-23": 1,
+      "46-2-23.1": 1,
+      "46-2-24": 1,
+      "46-2-25": 1,
+      "46-2-26.4": 1,
+      "46-3A-5": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
+    "units": []
+  },
   "57461": {
     "committees": [
       "Energy"
@@ -54835,11 +55012,18 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 111,
+    "filings": 112,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-12-07",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-16",
+    "laws": {
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "46-3-200": 1,
+      "46-4-153": 1,
+      "46-4-164": 1,
+      "515-7-3-.07": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },

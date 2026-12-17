@@ -1,0 +1,38 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110932,
+      "bytes": 210193,
+      "fetched": "2026-12-17T08:43:50+00:00",
+      "name": "12-31-26 NOTICE OF WAIVER OF Committee Meetings.docx",
+      "sha256": "4b735b7bd3d529bab3c64f905a794d7f36f7382f36ae8f10876633ecc2ab8abe",
+      "text": "docx",
+      "text_file": "data/text/229/229799/110932.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229799/110932"
+    },
+    {
+      "attachment_id": 110934,
+      "bytes": 393722,
+      "fetched": "2026-12-17T08:43:53+00:00",
+      "name": "229799(c).pdf",
+      "sha256": "953ad5dabb6b8f0bb6c03c8974d2fe6e8581a52d4d0c75d93e969b1d155e7ab5",
+      "text": "ocr (tesseract; 1 pages)",
+      "text_file": "data/text/229/229799/110934.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229799/110934"
+    }
+  ],
+  "company": "GPSC",
+  "description": "Notice of waiver of Committee Meetings",
+  "dockets": [
+    1,
+    2,
+    3
+  ],
+  "document_id": 229799,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229799"
+}

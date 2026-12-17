@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110914,
+      "bytes": 248050,
+      "fetched": "2026-12-17T08:42:06+00:00",
+      "name": "DN 57459 Staff PSO - AGL 2027 Rate Case.docx",
+      "sha256": "d02c58ed53ddce221e3dee62c89659377deb87a12529e5ebe76ec04e05e70f06",
+      "text": "docx",
+      "text_file": "data/text/229/229785/110914.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229785/110914"
+    },
+    {
+      "attachment_id": 110915,
+      "bytes": 9080639,
+      "fetched": "2026-12-17T08:42:36+00:00",
+      "name": "229785.pdf",
+      "sha256": "40f9e3cf326a1d3e61f8793c9858086013070293c2883380b0422bfef4972672",
+      "text": "ocr (tesseract; 15 pages)",
+      "text_file": "data/text/229/229785/110915.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229785/110915"
+    }
+  ],
+  "company": "GPSC",
+  "description": "PROCEDURAL AND SCHEDULING ORDER",
+  "dockets": [
+    57459
+  ],
+  "document_id": 229785,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229785"
+}

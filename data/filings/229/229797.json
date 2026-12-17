@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110930,
+      "bytes": 163728,
+      "fetched": "2026-12-17T08:43:45+00:00",
+      "name": "darien_local_tariff_lifeline_revisions.zip",
+      "sha256": "25ebf5d7be30d875dfbfe1646bb53ed4b4cf630ac990fcd48cfae3a4a203c5c3",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229797/110930.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229797/110930"
+    }
+  ],
+  "company": "Darien Telephone Company",
+  "description": "Lifeline Tariff Revisions",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229797,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229797"
+}

@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110921,
+      "bytes": 226145,
+      "fetched": "2026-12-17T08:43:22+00:00",
+      "name": "DN 41559 Atlanta Gas Light Company's 2027 Annual ECON-1 Order. December 2026.docx",
+      "sha256": "0cd9c5a69e84be16212f371e2fe2ca2ace544f62b7d781110ec2290591b7a124",
+      "text": "docx",
+      "text_file": "data/text/229/229789/110921.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229789/110921"
+    },
+    {
+      "attachment_id": 110922,
+      "bytes": 2300499,
+      "fetched": "2026-12-17T08:43:30+00:00",
+      "name": "229789.pdf",
+      "sha256": "8d2471682e85c3d45a21b4ea3edea5d73d1f092a2e4aba77729329afc34037d0",
+      "text": "ocr (tesseract; 5 pages)",
+      "text_file": "data/text/229/229789/110922.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229789/110922"
+    }
+  ],
+  "company": "GPSC",
+  "description": "FINAL ORDER APPROVING ATLANTA GAS LIGHT COMPANY’S 2027 ANNUAL ECONOMIC DEVELOPMENT (ECON-1) RIDER FILING",
+  "dockets": [
+    41559
+  ],
+  "document_id": 229789,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229789"
+}

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110923,
+      "bytes": 48001,
+      "fetched": "2026-12-17T08:43:31+00:00",
+      "name": "dn12897_november_2026_report.zip",
+      "sha256": "ea1239a10dac35bff5c3b88dd8afba2a6890e87b053c771a7bfc24422f8e57d4",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229790/110923.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229790/110923"
+    }
+  ],
+  "company": "HopeWorks",
+  "description": "HopeWorks DN 12897 November 2026 Report",
+  "dockets": [
+    12897
+  ],
+  "document_id": 229790,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229790"
+}

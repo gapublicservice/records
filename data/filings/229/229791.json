@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110924,
+      "bytes": 169839,
+      "fetched": "2026-12-17T08:43:33+00:00",
+      "name": "alma_-_local_tariff_-_lifeline_-_revisions.zip",
+      "sha256": "c1ac69ec4af3f225f163ecbaec21b1e2c1309ccb33c3600e4fa2e1fd04b66fdb",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229791/110924.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229791/110924"
+    }
+  ],
+  "company": "Alma Telephone Company",
+  "description": "Lifeline Tariff Revision",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229791,
+  "filed_date": "2026-12-16",
+  "harvested": "2026-12-17",
+  "received_date": "2026-12-16",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229791"
+}
