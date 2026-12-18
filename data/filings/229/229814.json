@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110949,
+      "bytes": 173913,
+      "fetched": "2026-12-18T08:42:19+00:00",
+      "name": "wilkes_-_local_tariff_-_lifeline_-_revisions.zip",
+      "sha256": "1d118b6c2867c10743cbc2b79a6af328f9eab97d68ec54b69d4b51d281da5b2e",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229814/110949.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229814/110949"
+    }
+  ],
+  "company": "Wilkes Telephone& Electric Company",
+  "description": "Lifeline Tariff Revisions",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229814,
+  "filed_date": "2026-12-17",
+  "harvested": "2026-12-18",
+  "received_date": "2026-12-17",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229814"
+}

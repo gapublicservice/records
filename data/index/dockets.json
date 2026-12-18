@@ -208,7 +208,9 @@
     "last_filed": "2026-12-17",
     "laws": {},
     "laws_cited": {},
-    "proceedings": {},
+    "proceedings": {
+      "Certificate of authority": "the docket's title says \"Certificate of Authority\""
+    },
     "regions": {},
     "regions_in_text": {},
     "units": [
@@ -6310,9 +6312,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 733,
+    "filings": 734,
     "first_filed": "2022-04-13",
-    "last_filed": "2026-12-16",
+    "last_filed": "2026-12-17",
     "laws": {
       "Telecommunications rules": 1
     },
@@ -6776,7 +6778,9 @@
       "515-9-6-.01": 1,
       "515-9-7-.01": 1
     },
-    "proceedings": {},
+    "proceedings": {
+      "Certificate of convenience": "the docket's title says \"Certificate of Public Convenience\""
+    },
     "regions": {},
     "regions_in_text": {
       "Northeast Georgia": 1
@@ -8725,14 +8729,14 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 927,
+    "filings": 933,
     "first_filed": "2022-09-29",
     "last_filed": "2026-12-17",
     "laws": {
-      "Telecommunications rules": 13
+      "Telecommunications rules": 19
     },
     "laws_cited": {
-      "515-12-1-.35": 13
+      "515-12-1-.35": 19
     },
     "proceedings": {},
     "regions": {
@@ -41193,11 +41197,17 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 22,
+    "filings": 23,
     "first_filed": "2025-07-03",
-    "last_filed": "2026-11-13",
-    "laws": {},
-    "laws_cited": {},
+    "last_filed": "2026-12-17",
+    "laws": {
+      "Gas rules": 1
+    },
+    "laws_cited": {
+      "46-4-153": 1,
+      "46-4-164": 1,
+      "515-7-3-.07": 1
+    },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },

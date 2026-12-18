@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110948,
+      "bytes": 189175,
+      "fetched": "2026-12-18T08:42:17+00:00",
+      "name": "trenton_-_local_tariff_-_lifeline_-_revisions.zip",
+      "sha256": "bc397afe56abfd3ec19d366d20e6d2607faf38ef0a7281ee06ed49956ca2da63",
+      "text": "zip (2 read)",
+      "text_file": "data/text/229/229813/110948.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229813/110948"
+    }
+  ],
+  "company": "Trenton Telephone Company",
+  "description": "Lifeline Tariff Revisions",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229813,
+  "filed_date": "2026-12-17",
+  "harvested": "2026-12-18",
+  "received_date": "2026-12-17",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229813"
+}
