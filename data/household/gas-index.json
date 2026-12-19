@@ -20723,6 +20723,8 @@
     }
   },
   "page": "https://psc.ga.gov/utilities/natural-gas/marketers-pricing-index/",
-  "problems": [],
-  "read": "2026-12-18T08:42:49+00:00"
+  "problems": [
+    "index page: URLError"
+  ],
+  "read": "2026-12-19T08:34:53+00:00"
 }
