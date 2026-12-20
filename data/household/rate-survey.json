@@ -2,9 +2,9 @@
   "kwh": 1000,
   "page": "https://psc.ga.gov/utilities/electric/residential-rate-survey/",
   "problems": [
-    "survey page: URLError"
+    "latest survey: table or survey name not found"
   ],
-  "read": "2026-12-19T08:34:53+00:00",
+  "read": "2026-12-20T08:35:15+00:00",
   "surveys": {
     "Summer 2021": {
       "average": 129.54,
