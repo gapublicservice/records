@@ -1,0 +1,26 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110969,
+      "bytes": 337430,
+      "fetched": "2026-12-21T19:22:10+00:00",
+      "name": "notice_of_name_change_-_georgia_12_21_2026.pdf",
+      "sha256": "031088dac3b35c2a6661aa36813af4ad9080869409fc6e32c968aaf39c85a560",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229836/110969.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229836/110969"
+    }
+  ],
+  "company": "FIMCO Georgia LLC",
+  "description": "Notice of Name Change and Regulatory Contact Information Update",
+  "dockets": [
+    55636,
+    55640
+  ],
+  "document_id": 229836,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229836"
+}

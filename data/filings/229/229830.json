@@ -1,0 +1,26 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110966,
+      "bytes": 5077360,
+      "fetched": "2026-12-21T19:22:02+00:00",
+      "name": "dkt_56002_56003_stf-dea-9_pd.zip",
+      "sha256": "4834d9005f63fc62bcfd429d278d1ff72688f41d98eb24aa3fea9a5712f0956e",
+      "text": "zip (17 read)",
+      "text_file": "data/text/229/229830/110966.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229830/110966"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 56002 & 56003 STF-DEA-9 Data Request Responses",
+  "dockets": [
+    56002,
+    56003
+  ],
+  "document_id": 229830,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229830"
+}

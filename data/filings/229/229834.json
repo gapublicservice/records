@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110967,
+      "bytes": 230530,
+      "fetched": "2026-12-21T19:22:06+00:00",
+      "name": "Commissioner Hubbard letter to PSC Executive Secretary_DN 42959.pdf",
+      "sha256": "6a59d9ea68dbe314444823b4563cb6dc3492e449378f0fe5b6b771a95d12e086",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229834/110967.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229834/110967"
+    }
+  ],
+  "company": "Commissioner Peter Hubbard",
+  "description": "Commissioner Letter for Motion to Reconsider",
+  "dockets": [
+    42959
+  ],
+  "document_id": 229834,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229834"
+}

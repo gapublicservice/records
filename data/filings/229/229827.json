@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110964,
+      "bytes": 221342,
+      "fetched": "2026-12-21T19:21:38+00:00",
+      "name": "DN57062 Order Approving Expedited Contract Authorization Dec 15 2026.docx",
+      "sha256": "8da7fb8f0460650fc832eaebd990ea43f4b7d2ea8b8fa6fbef4670e7ff8a0c1c",
+      "text": "docx",
+      "text_file": "data/text/229/229827/110964.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229827/110964"
+    },
+    {
+      "attachment_id": 110965,
+      "bytes": 1803498,
+      "fetched": "2026-12-21T19:21:44+00:00",
+      "name": "229827.pdf",
+      "sha256": "42cff5f0e0c8f70b2fb0700d2cadf1dd9c8fec735418654b6ff36f3e9bc08753",
+      "text": "ocr (tesseract; 3 pages)",
+      "text_file": "data/text/229/229827/110965.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229827/110965"
+    }
+  ],
+  "company": "GPSC",
+  "description": "ORDER APPROVING LIBERTY UTILITIES (PEACH STATE NATURAL GAS) CORP.’S PETITION FOR EXPEDITED AUTHORIZATION TO ENTER INTO A CONTRACT FOR FUTURE INTERSTATE CAPACITY",
+  "dockets": [
+    57062
+  ],
+  "document_id": 229827,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229827"
+}

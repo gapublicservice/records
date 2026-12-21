@@ -689,9 +689,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 8,
+    "filings": 9,
     "first_filed": "2023-06-30",
-    "last_filed": "2026-11-20",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -12751,9 +12751,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 281,
+    "filings": 282,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-11",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 2
     },
@@ -13362,7 +13362,7 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 131,
+    "filings": 132,
     "first_filed": "2022-09-30",
     "last_filed": "2026-12-21",
     "laws": {
@@ -32267,9 +32267,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2024-03-05",
-    "last_filed": "2026-08-24",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -32325,9 +32325,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2024-03-05",
-    "last_filed": "2026-08-24",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -33873,9 +33873,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2025-03-19",
-    "last_filed": "2026-07-30",
+    "last_filed": "2026-12-21",
     "laws": {
       "Penalties": 1
     },
@@ -34106,9 +34106,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2025-05-08",
-    "last_filed": "2026-07-30",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 2,
       "Penalties": 2
@@ -34370,9 +34370,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2025-03-19",
-    "last_filed": "2026-07-30",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 2,
       "Penalties": 2
@@ -34392,9 +34392,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 6,
+    "filings": 7,
     "first_filed": "2025-03-19",
-    "last_filed": "2026-10-02",
+    "last_filed": "2026-12-21",
     "laws": {
       "Penalties": 1
     },
@@ -35504,9 +35504,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2025-03-19",
-    "last_filed": "2026-07-30",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 1,
       "Penalties": 2
@@ -37189,29 +37189,29 @@
       "Brantley": 2,
       "Burke": 2,
       "Butts": 2,
+      "Chatham": 2,
       "Clarke": 60,
       "Crisp": 2,
       "DeKalb": 61,
       "Douglas": 4,
+      "Fayette": 2,
       "Forsyth": 2,
       "Gwinnett": 50,
-      "Heard": 9,
+      "Heard": 10,
       "Lamar": 2,
-      "Pike": 1,
-      "Stewart": 1,
-      "Talbot": 3,
+      "Talbot": 4,
       "Washington": 2
     },
     "disagreeing_filers": [
       "Georgia Power Company"
     ],
     "disagreement_filings": 1,
-    "filings": 230,
+    "filings": 231,
     "first_filed": "2025-01-23",
-    "last_filed": "2026-12-10",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 2,
-      "IRP and RFP rules": 22,
+      "IRP and RFP rules": 23,
       "Integrated Resource Planning Act": 21,
       "Territorial Electric Service Act": 1
     },
@@ -37231,7 +37231,7 @@
       "515-3-4-.01": 3,
       "515-3-4-.02": 2,
       "515-3-4-.03": 5,
-      "515-3-4-.04": 13,
+      "515-3-4-.04": 14,
       "515-3-4-.05": 2,
       "515-3-4-.06": 7,
       "515-3-4-.09": 1,
@@ -37243,18 +37243,18 @@
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 62,
+      "Atlanta": 63,
       "Central Savannah River Area": 5,
-      "Coastal": 1,
+      "Coastal": 2,
       "Georgia Mountains": 3,
       "Heart of Georgia Altamaha": 1,
       "Middle Georgia": 1,
       "Northeast Georgia": 62,
       "Northwest Georgia": 1,
-      "River Valley": 6,
+      "River Valley": 7,
       "Southern Georgia": 2,
       "Southwest Georgia": 2,
-      "Three Rivers": 13
+      "Three Rivers": 14
     },
     "units": [
       "Electric",
@@ -37269,30 +37269,30 @@
     "counties": {
       "Burke": 2,
       "Butts": 2,
-      "Chatham": 2,
+      "Chatham": 3,
       "Clarke": 58,
-      "Cobb": 1,
       "Crisp": 2,
       "DeKalb": 58,
       "Douglas": 4,
+      "Fayette": 2,
       "Forsyth": 1,
       "Gwinnett": 47,
-      "Heard": 6,
+      "Heard": 7,
       "Pike": 1,
       "Spalding": 1,
       "Stewart": 1,
-      "Talbot": 2
+      "Talbot": 3
     },
     "disagreeing_filers": [
       "Georgia Power Company"
     ],
     "disagreement_filings": 1,
-    "filings": 208,
+    "filings": 209,
     "first_filed": "2025-01-23",
-    "last_filed": "2026-12-09",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 2,
-      "IRP and RFP rules": 20,
+      "IRP and RFP rules": 21,
       "Integrated Resource Planning Act": 20,
       "Territorial Electric Service Act": 1
     },
@@ -37312,7 +37312,7 @@
       "515-3-4-.01": 3,
       "515-3-4-.02": 2,
       "515-3-4-.03": 5,
-      "515-3-4-.04": 12,
+      "515-3-4-.04": 13,
       "515-3-4-.05": 2,
       "515-3-4-.06": 6,
       "515-3-4-.09": 1,
@@ -37324,16 +37324,16 @@
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 60,
+      "Atlanta": 61,
       "Central Savannah River Area": 4,
-      "Coastal": 2,
+      "Coastal": 3,
       "Georgia Mountains": 2,
       "Middle Georgia": 1,
       "Northeast Georgia": 59,
-      "River Valley": 5,
+      "River Valley": 6,
       "Southern Georgia": 1,
       "Southwest Georgia": 2,
-      "Three Rivers": 10
+      "Three Rivers": 11
     },
     "units": [
       "Electric",
@@ -49163,16 +49163,16 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 23,
+    "filings": 24,
     "first_filed": "2026-04-21",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-21",
     "laws": {
-      "Commission powers": 4,
+      "Commission powers": 5,
       "Gas rules": 3
     },
     "laws_cited": {
-      "46-2-20": 4,
-      "46-2-26.5": 4,
+      "46-2-20": 5,
+      "46-2-26.5": 5,
       "515-7-2-.06": 1,
       "515-7-2-.08": 2
     },
