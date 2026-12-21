@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110962,
+      "bytes": 534257,
+      "fetched": "2026-12-21T17:30:11+00:00",
+      "name": "gas_south_answer_to_118th_set_of_drs_-_pd.zip",
+      "sha256": "a4a6c7034ed2d1d2e59a8b775aef6a435e0ed9487781dd1d84339c480a6c9069",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229825/110962.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229825/110962"
+    }
+  ],
+  "company": "Gas South, LLC",
+  "description": "Gas South Answers to Staff’s 118th Set of Data Requests",
+  "dockets": [
+    14675
+  ],
+  "document_id": 229825,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229825"
+}

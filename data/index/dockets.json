@@ -7,16 +7,16 @@
     "counties": {
       "Bryan": 1,
       "Camden": 1,
-      "Clayton": 1,
+      "Clayton": 2,
       "Effingham": 1,
       "Montgomery": 1,
       "Ware": 1
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 424,
+    "filings": 425,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-12-16",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {
       "10-1-27": 1,
@@ -29,7 +29,7 @@
       "Southern Georgia": 1
     },
     "regions_in_text": {
-      "Atlanta": 1
+      "Atlanta": 2
     },
     "units": [
       "Electric"
@@ -1414,19 +1414,24 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Cobb": 1,
+      "Fulton": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 413,
+    "filings": 414,
     "first_filed": "2022-12-02",
-    "last_filed": "2026-12-16",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 2
+      "10-1-761": 3
     },
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
     "units": [
       "Natural Gas"
     ]
@@ -8026,9 +8031,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 67,
+    "filings": 68,
     "first_filed": "2022-09-19",
-    "last_filed": "2026-11-19",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -17014,9 +17019,9 @@
       "Staff"
     ],
     "disagreement_filings": 5,
-    "filings": 463,
+    "filings": 464,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-16",
+    "last_filed": "2026-12-21",
     "laws": {
       "Cogeneration and Distributed Generation Act": 6,
       "Commission powers": 9,
@@ -44933,9 +44938,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 12,
+    "filings": 13,
     "first_filed": "2025-10-22",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -52304,6 +52309,58 @@
     "regions_in_text": {
       "Atlanta": 1
     },
+    "units": [
+      "Electric"
+    ]
+  },
+  "57464": {
+    "committees": [
+      "Energy"
+    ],
+    "contested": false,
+    "counties": {
+      "Forsyth": 1
+    },
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {
+      "Territorial Electric Service Act": 1
+    },
+    "laws_cited": {
+      "46-3-8": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {
+      "Georgia Mountains": 1
+    },
+    "units": [
+      "Electric"
+    ]
+  },
+  "57465": {
+    "committees": [
+      "Energy"
+    ],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {
+      "Territorial Electric Service Act": 1
+    },
+    "laws_cited": {
+      "46-3-8": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
     "units": [
       "Electric"
     ]

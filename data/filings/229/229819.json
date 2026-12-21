@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110956,
+      "bytes": 353658,
+      "fetched": "2026-12-21T17:28:59+00:00",
+      "name": "dkt_3382_fcr_over_under_nov_2026_pd.zip",
+      "sha256": "5b44e0d6b481fb13e0d9e89b66d86c3012bd9c47764cda2d4c8d5d21126e1073",
+      "text": "zip (3 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229819/110956.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229819/110956"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 3382 FCR Over Under Report for November 2026",
+  "dockets": [
+    3382
+  ],
+  "document_id": 229819,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229819"
+}

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110957,
+      "bytes": 206710,
+      "fetched": "2026-12-21T17:29:01+00:00",
+      "name": "cogen_spp_nov_2026.zip",
+      "sha256": "a1845d7e3f0408038df61ff0bcc206432bf102beb1f2a823a4ad3bb92a94b7ad",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229820/110957.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229820/110957"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "Cogen & SPP Report for November 2026",
+  "dockets": [
+    1
+  ],
+  "document_id": 229820,
+  "filed_date": "2026-12-21",
+  "harvested": "2026-12-21",
+  "received_date": "2026-12-21",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229820"
+}
