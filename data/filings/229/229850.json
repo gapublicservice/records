@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110977,
+      "bytes": 497552,
+      "fetched": "2026-12-22T21:46:06+00:00",
+      "name": "DN 42959 Liberty 2027 GRAM Final Order-Final.docx",
+      "sha256": "3408295f287a034e17b67f93a72b452c0fdb457142b5fe33f4cbb8dca431de4f",
+      "text": "docx",
+      "text_file": "data/text/229/229850/110977.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229850/110977"
+    },
+    {
+      "attachment_id": 110978,
+      "bytes": 4525614,
+      "fetched": "2026-12-22T21:46:24+00:00",
+      "name": "229850.pdf",
+      "sha256": "8d501c9c04e8e4a65df300e590bc495bb928f0d005497398a91d3fa225ab35db",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "data/text/229/229850/110978.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229850/110978"
+    }
+  ],
+  "company": "GPSC",
+  "description": "FINAL ORDER APPROVING THE REVISED 2027 ANNUAL GEORGIA RATE ADJUSTMENT MECHANISM FILING (GRAM)",
+  "dockets": [
+    42959
+  ],
+  "document_id": 229850,
+  "filed_date": "2026-12-22",
+  "harvested": "2026-12-22",
+  "received_date": "2026-12-22",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229850"
+}

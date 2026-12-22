@@ -1,0 +1,36 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110979,
+      "bytes": 223700,
+      "fetched": "2026-12-22T21:46:25+00:00",
+      "name": "DN 42315 Final Order Approving Tariff Change - SEED & Rule 8.1.docx",
+      "sha256": "0786f49ef564eef9bd30bf0f33bff078455713bda5a1c7e799266bed53de711c",
+      "text": "docx",
+      "text_file": "data/text/229/229851/110979.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229851/110979"
+    },
+    {
+      "attachment_id": 110980,
+      "bytes": 2719552,
+      "fetched": "2026-12-22T21:46:35+00:00",
+      "name": "229851.pdf",
+      "sha256": "026af0f1dbbf46f88d0b3fac26fdea857dea1bb9d383beb71a1473e507efb710",
+      "text": "ocr (tesseract; 4 pages)",
+      "text_file": "data/text/229/229851/110980.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229851/110980"
+    }
+  ],
+  "company": "GPSC",
+  "description": "Final Order Approving Tariff Change",
+  "dockets": [
+    42315
+  ],
+  "document_id": 229851,
+  "filed_date": "2026-12-22",
+  "harvested": "2026-12-22",
+  "received_date": "2026-12-22",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229851"
+}
