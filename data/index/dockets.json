@@ -1299,14 +1299,14 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 639,
+    "filings": 640,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-21",
     "laws": {
-      "Telecommunications rules": 7
+      "Telecommunications rules": 8
     },
     "laws_cited": {
-      "515-12-1-.34": 7
+      "515-12-1-.34": 8
     },
     "proceedings": {},
     "regions": {
@@ -4538,14 +4538,17 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 109,
+    "filings": 110,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-04",
+    "last_filed": "2026-12-21",
     "laws": {
-      "Gas rules": 1
+      "Gas rules": 2
     },
     "laws_cited": {
-      "515-7-3-.04": 1
+      "46-4-153": 1,
+      "46-4-164": 1,
+      "515-7-3-.04": 1,
+      "515-7-3-.07": 1
     },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
@@ -7510,7 +7513,7 @@
     "counties": {
       "Bacon": 1,
       "Bryan": 1,
-      "Bulloch": 13,
+      "Bulloch": 14,
       "Candler": 1,
       "Catoosa": 1,
       "Gilmer": 1,
@@ -7526,9 +7529,9 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 563,
+    "filings": 564,
     "first_filed": "2022-09-20",
-    "last_filed": "2026-12-15",
+    "last_filed": "2026-12-22",
     "laws": {
       "Telecommunications rules": 21
     },
@@ -7536,7 +7539,7 @@
       "10-1-761": 20,
       "46-5-165": 1,
       "46-5-166": 4,
-      "46-5-167": 22,
+      "46-5-167": 23,
       "515-12-1-.39": 21
     },
     "proceedings": {},
@@ -7545,7 +7548,7 @@
     },
     "regions_in_text": {
       "Central Savannah River Area": 1,
-      "Coastal": 5,
+      "Coastal": 6,
       "Georgia Mountains": 1,
       "Heart of Georgia Altamaha": 2,
       "Middle Georgia": 2,
@@ -35558,9 +35561,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 5,
+    "filings": 6,
     "first_filed": "2025-03-19",
-    "last_filed": "2026-07-30",
+    "last_filed": "2026-12-21",
     "laws": {
       "Commission powers": 1,
       "Penalties": 2
@@ -47126,6 +47129,22 @@
     "regions_in_text": {},
     "units": []
   },
+  "56808": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
   "56810": {
     "committees": [],
     "contested": false,
@@ -48577,6 +48596,22 @@
     "regions_in_text": {},
     "units": []
   },
+  "56987": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
   "56989": {
     "committees": [],
     "contested": false,
@@ -49360,6 +49395,22 @@
     "filings": 1,
     "first_filed": "2026-07-09",
     "last_filed": "2026-07-09",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57095": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -50272,6 +50323,22 @@
     "regions_in_text": {},
     "units": []
   },
+  "57209": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
   "57210": {
     "committees": [],
     "contested": false,
@@ -50577,6 +50644,22 @@
     "filings": 1,
     "first_filed": "2026-08-24",
     "last_filed": "2026-08-24",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57234": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -51067,6 +51150,22 @@
     "regions_in_text": {},
     "units": []
   },
+  "57288": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
   "57289": {
     "committees": [],
     "contested": false,
@@ -51243,6 +51342,22 @@
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
+    "regions": {},
+    "regions_in_text": {},
+    "units": []
+  },
+  "57310": {
+    "committees": [],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-21",
+    "last_filed": "2026-12-21",
+    "laws": {},
+    "laws_cited": {},
+    "proceedings": {},
     "regions": {},
     "regions_in_text": {},
     "units": []

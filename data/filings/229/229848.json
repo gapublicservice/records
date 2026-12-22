@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110975,
+      "bytes": 2429485,
+      "fetched": "2026-12-22T15:37:40+00:00",
+      "name": "uaf_letter_for_filing_2nd_qtr.pdf",
+      "sha256": "a2c49a51f9c1b772597a17546bff3eaa257cbcb6e4b22246d676c1e3449ec9cd",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229848/110975.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229848/110975"
+    }
+  ],
+  "company": "Georgia Rural Telephone and Broadband Association",
+  "description": "Formal UAF Disbursement Request for Year 31/2nd Qtr",
+  "dockets": [
+    32235
+  ],
+  "document_id": 229848,
+  "filed_date": "2026-12-22",
+  "harvested": "2026-12-22",
+  "received_date": "2026-12-22",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229848"
+}
