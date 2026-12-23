@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110992,
+      "bytes": 304061,
+      "fetched": "2026-12-23T21:44:32+00:00",
+      "name": "pdd_-_gngs_responses_to_staffs_156th_drs.zip",
+      "sha256": "de82682fea45d68003a0dff675f49a4db239bd27d06589ead0432f71d33f48f9",
+      "text": "zip (3 read; 1 not read: 1 .xlsx (openpyxl not installed); 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229871/110992.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229871/110992"
+    }
+  ],
+  "company": "SouthStar Energy Services LLC d/b/a Georgia Natural Gas",
+  "description": "SouthStar Energy Services LLC d/b/a Georgia Natural Gas' Responses to Staff's 156th Set of Data Requests.",
+  "dockets": [
+    14675
+  ],
+  "document_id": 229871,
+  "filed_date": "2026-12-23",
+  "harvested": "2026-12-23",
+  "received_date": "2026-12-23",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229871"
+}
