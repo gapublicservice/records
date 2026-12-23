@@ -8737,14 +8737,14 @@
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 933,
+    "filings": 934,
     "first_filed": "2022-09-29",
-    "last_filed": "2026-12-17",
+    "last_filed": "2026-12-23",
     "laws": {
-      "Telecommunications rules": 19
+      "Telecommunications rules": 20
     },
     "laws_cited": {
-      "515-12-1-.35": 19
+      "515-12-1-.35": 20
     },
     "proceedings": {},
     "regions": {
@@ -36137,9 +36137,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 87,
+    "filings": 88,
     "first_filed": "2024-09-25",
-    "last_filed": "2026-11-24",
+    "last_filed": "2026-12-23",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
@@ -47246,17 +47246,21 @@
       "Energy"
     ],
     "contested": false,
-    "counties": {},
+    "counties": {
+      "Henry": 1
+    },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 4,
+    "filings": 5,
     "first_filed": "2026-10-14",
-    "last_filed": "2026-11-13",
+    "last_filed": "2026-12-23",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},
     "regions": {},
-    "regions_in_text": {},
+    "regions_in_text": {
+      "Atlanta": 1
+    },
     "units": [
       "Electric"
     ]
@@ -47269,9 +47273,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 4,
+    "filings": 5,
     "first_filed": "2026-10-14",
-    "last_filed": "2026-11-13",
+    "last_filed": "2026-12-23",
     "laws": {},
     "laws_cited": {},
     "proceedings": {},

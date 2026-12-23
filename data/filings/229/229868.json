@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110988,
+      "bytes": 2186747,
+      "fetched": "2026-12-23T15:30:28+00:00",
+      "name": "wansley_cc_pd_november_2026_msr_report.zip",
+      "sha256": "0b00d7b8c73f29d757f44cf5a71fbfa688993b9ca45789250d941133d444b9f1",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229868/110988.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229868/110988"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 56818Wansley CC Monthly Status Report for November 2026",
+  "dockets": [
+    56818
+  ],
+  "document_id": 229868,
+  "filed_date": "2026-12-23",
+  "harvested": "2026-12-23",
+  "received_date": "2026-12-23",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229868"
+}
