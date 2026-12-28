@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111002,
+      "bytes": 125648,
+      "fetched": "2026-12-28T18:33:30+00:00",
+      "name": "2027_al-call_inc__customer_service_contact_information.pdf",
+      "sha256": "a5819593d7923b2a8cfb2822661962d459c49da40fc970a69ec9860fab577a9a",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229881/111002.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229881/111002"
+    }
+  ],
+  "company": "Al-Call, Inc.",
+  "description": "Al-Call, Inc. 2027 Customer Service Contact Information and Company Contact Escalation List",
+  "dockets": [
+    14232
+  ],
+  "document_id": 229881,
+  "filed_date": "2026-12-28",
+  "harvested": "2026-12-28",
+  "received_date": "2026-12-28",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229881"
+}

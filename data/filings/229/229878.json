@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 110999,
+      "bytes": 352919,
+      "fetched": "2026-12-28T18:33:18+00:00",
+      "name": "dkt_22403_hedging_nov_2026_pd.zip",
+      "sha256": "81020547409827ce5d7e3e04f8552ef9b995654bbb4fda44c503da56cc06d5c5",
+      "text": "zip (4 read; 1 trade-secret-marked files skipped)",
+      "text_file": "data/text/229/229878/110999.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229878/110999"
+    }
+  ],
+  "company": "Georgia Power Company",
+  "description": "DKT 22403 Hedging Report for November 2026",
+  "dockets": [
+    22403
+  ],
+  "document_id": 229878,
+  "filed_date": "2026-12-28",
+  "harvested": "2026-12-28",
+  "received_date": "2026-12-28",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229878"
+}

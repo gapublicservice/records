@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111001,
+      "bytes": 124168,
+      "fetched": "2026-12-28T18:33:26+00:00",
+      "name": "2027_alma_telephone_company_inc__customer_service_contact_information.pdf",
+      "sha256": "500abf0a9e8dd5ff1dff76a3d80f633edf83b4eaa757a927cfd78285bde8a4d0",
+      "text": "ocr (tesseract; 2 pages)",
+      "text_file": "data/text/229/229880/111001.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229880/111001"
+    }
+  ],
+  "company": "Alma Telephone Company",
+  "description": "Alma Telephone Company, Inc. - 2027 Annual Customer Service Contact Information & Company Contact Escalation List",
+  "dockets": [
+    14232
+  ],
+  "document_id": 229880,
+  "filed_date": "2026-12-28",
+  "harvested": "2026-12-28",
+  "received_date": "2026-12-28",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229880"
+}

@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111004,
+      "bytes": 197451,
+      "fetched": "2026-12-28T18:33:38+00:00",
+      "name": "alma_telephone_company_inc__fcc_form_555_2026.pdf",
+      "sha256": "098c2c0063b4d5e2fc2962592265c1d165c6d266af112b9cafc747b0f855222e",
+      "text": "ocr (tesseract; 4 pages)",
+      "text_file": "data/text/229/229883/111004.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229883/111004"
+    }
+  ],
+  "company": "Alma Telephone Company",
+  "description": "ETC FCC Form 555 Certification",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229883,
+  "filed_date": "2026-12-28",
+  "harvested": "2026-12-28",
+  "received_date": "2026-12-28",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229883"
+}
