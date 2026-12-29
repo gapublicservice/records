@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111006,
+      "bytes": 571415,
+      "fetched": "2026-12-29T00:50:41+00:00",
+      "name": "2026_fy_city_of_dublin_cost_allocation_manual_cam_filed.pdf",
+      "sha256": "d9c908968e83a9d2b85d38fdfb8c2d2e6d5836fd2c9a0dfed53a9e3998a4767d",
+      "text": "ocr (tesseract; 9 pages)",
+      "text_file": "data/text/229/229885/111006.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229885/111006"
+    }
+  ],
+  "company": "City of Dublin",
+  "description": "Filing of Cost Allocation Manual – Docket No. 56628 The City of Dublin hereby submits its Cost Allocation Manual for the Telecommunications Department (Municipal CLEC) for the fiscal year ending June 30, 2026, pursuant to the Commission’s Order in Docket No. 56628. The filing includes: Cost Allocation Manual Supporting Documentation (Appendix A) City Official Certification (Appendix B) Independent Accountant Certification (Appendix C) Respectfully submitted, City of Dublin, Georgia",
+  "dockets": [
+    56628
+  ],
+  "document_id": 229885,
+  "filed_date": "2026-12-28",
+  "harvested": "2026-12-29",
+  "received_date": "2026-12-28",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229885"
+}
