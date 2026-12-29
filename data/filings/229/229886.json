@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111007,
+      "bytes": 263841,
+      "fetched": "2026-12-29T16:13:21+00:00",
+      "name": "STF-JKA-7.DR-57171.docx",
+      "sha256": "4f89e240ff6cac1341c81208b4f551322bee17e70c87f9e5d072ca922402db36",
+      "text": "docx",
+      "text_file": "data/text/229/229886/111007.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229886/111007"
+    }
+  ],
+  "company": "Staff",
+  "description": "Data Request from Commission Staff (STF-JKA-7)",
+  "dockets": [
+    57171
+  ],
+  "document_id": 229886,
+  "filed_date": "2026-12-22",
+  "harvested": "2026-12-29",
+  "received_date": "2026-12-22",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229886"
+}
