@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111039,
+      "bytes": 366858,
+      "fetched": "2026-12-29T22:32:54+00:00",
+      "name": "brantley_tel-form_555.pdf",
+      "sha256": "61ff5a1c6440c4245f7047480f78a9fdbda7b39d81674315763eeb8f58ef3ead",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229888/111039.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229888/111039"
+    }
+  ],
+  "company": "Brantley Telephone Company, Inc.",
+  "description": "Form 555 Filing",
+  "dockets": [
+    36946
+  ],
+  "document_id": 229888,
+  "filed_date": "2026-12-29",
+  "harvested": "2026-12-29",
+  "received_date": "2026-12-29",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229888"
+}
