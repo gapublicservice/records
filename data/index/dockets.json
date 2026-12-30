@@ -1815,9 +1815,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 51,
+    "filings": 52,
     "first_filed": "2022-09-30",
-    "last_filed": "2026-11-30",
+    "last_filed": "2026-12-30",
     "laws": {},
     "laws_cited": {},
     "proceedings": {
@@ -3459,23 +3459,23 @@
     ],
     "contested": false,
     "counties": {
-      "Cobb": 1
+      "Cobb": 2
     },
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 116,
+    "filings": 117,
     "first_filed": "2022-09-16",
-    "last_filed": "2026-12-11",
+    "last_filed": "2026-12-30",
     "laws": {},
     "laws_cited": {
-      "10-1-761": 1
+      "10-1-761": 2
     },
     "proceedings": {
       "Certificate of authority": "the docket's title says \"Certificate of Authority\""
     },
     "regions": {},
     "regions_in_text": {
-      "Atlanta": 1
+      "Atlanta": 2
     },
     "units": [
       "Natural Gas"
@@ -12777,9 +12777,9 @@
     "counties": {},
     "disagreeing_filers": [],
     "disagreement_filings": 0,
-    "filings": 285,
+    "filings": 286,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-22",
+    "last_filed": "2026-12-30",
     "laws": {
       "Commission powers": 4
     },
@@ -17045,9 +17045,9 @@
       "Staff"
     ],
     "disagreement_filings": 5,
-    "filings": 464,
+    "filings": 465,
     "first_filed": "2022-09-15",
-    "last_filed": "2026-12-21",
+    "last_filed": "2026-12-30",
     "laws": {
       "Cogeneration and Distributed Generation Act": 6,
       "Commission powers": 9,
@@ -17092,7 +17092,7 @@
       "River Valley": 16,
       "Southern Georgia": 7,
       "Southwest Georgia": 1,
-      "Three Rivers": 7
+      "Three Rivers": 8
     },
     "units": [
       "Electric"
@@ -52653,6 +52653,28 @@
     "regions_in_text": {},
     "units": [
       "Electric"
+    ]
+  },
+  "57468": {
+    "committees": [
+      "Telecommunications"
+    ],
+    "contested": false,
+    "counties": {},
+    "disagreeing_filers": [],
+    "disagreement_filings": 0,
+    "filings": 1,
+    "first_filed": "2026-12-30",
+    "last_filed": "2026-12-30",
+    "laws": {},
+    "laws_cited": {
+      "46-2-28": 1
+    },
+    "proceedings": {},
+    "regions": {},
+    "regions_in_text": {},
+    "units": [
+      "Telecommunications"
     ]
   },
   "5750": {

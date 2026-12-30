@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111042,
+      "bytes": 293340,
+      "fetched": "2026-12-30T22:36:26+00:00",
+      "name": "docket_15295_service_standards_report_12302026.zip",
+      "sha256": "d86b0df690cf8d7f1598226a6680af0dba6c8a7204bd67955fd37788cc439031",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229891/111042.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229891/111042"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Service Standard Report",
+  "dockets": [
+    15295
+  ],
+  "document_id": 229891,
+  "filed_date": "2026-12-30",
+  "harvested": "2026-12-30",
+  "received_date": "2026-12-30",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229891"
+}

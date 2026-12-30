@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111043,
+      "bytes": 629098,
+      "fetched": "2026-12-30T22:36:28+00:00",
+      "name": "pd_-_gas_south_quarterly_slamming_report_q4_2026.zip",
+      "sha256": "66ed71584f6b0d84645a10a75511c79def8c540fb2410293218854c32a7c4353",
+      "text": "zip (3 read)",
+      "text_file": "data/text/229/229892/111043.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229892/111043"
+    }
+  ],
+  "company": "Gas South, LLC",
+  "description": "Gas South, LLC’s Q4 2026 Slamming Report",
+  "dockets": [
+    21109
+  ],
+  "document_id": 229892,
+  "filed_date": "2026-12-30",
+  "harvested": "2026-12-30",
+  "received_date": "2026-12-30",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229892"
+}

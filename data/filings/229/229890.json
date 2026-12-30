@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111041,
+      "bytes": 153222,
+      "fetched": "2026-12-30T22:36:24+00:00",
+      "name": "docket_42315_social_responsibility_report_12302026.zip",
+      "sha256": "77817d865f2e77b42156103127b9a3dd8939a0538b8d761e51b9b5910f237063",
+      "text": "zip (2 read; 1 not read: 1 .xlsx (openpyxl not installed))",
+      "text_file": "data/text/229/229890/111041.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229890/111041"
+    }
+  ],
+  "company": "Atlanta Gas Light Company",
+  "description": "Social Responsibility Report",
+  "dockets": [
+    42315
+  ],
+  "document_id": 229890,
+  "filed_date": "2026-12-30",
+  "harvested": "2026-12-30",
+  "received_date": "2026-12-30",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229890"
+}
