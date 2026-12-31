@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111046,
+      "bytes": 2437689,
+      "fetched": "2026-12-31T15:58:27+00:00",
+      "name": "2027_psc_rate_filing_public.pdf",
+      "sha256": "69d1c3c082585db276d9a38e0ff7a8d9f232078a9c455ccf4b0dcd753c3ce4f4",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229895/111046.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229895/111046"
+    }
+  ],
+  "company": "Planters Electric Membership Corporation",
+  "description": "Planters Electric Membership Corporation Rate Schedules",
+  "dockets": [
+    31536
+  ],
+  "document_id": 229895,
+  "filed_date": "2026-12-31",
+  "harvested": "2026-12-31",
+  "received_date": "2026-12-31",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229895"
+}
