@@ -76,8 +76,14 @@ def save_json(path: Path, obj) -> None:
 
 
 def withhold(att: dict, reason: str) -> None:
-    """List the file but keep its text, size and fingerprint out of the record."""
-    att["trade_secret_marked"] = True
+    """List the file but keep its text, size and fingerprint out of the record.
+
+    A list of private people is not a trade secret, so it isn't marked as one:
+    the Commission offers the file publicly and it stays listed as available."""
+    if reason == guard.PERSONAL_REASON:
+        att["personal_details"] = True
+    else:
+        att["trade_secret_marked"] = True
     att["withheld"] = reason
     att["text"] = f"not stored: {reason}"
     for k in ("bytes", "sha256", "fetched", "text_file"):
@@ -148,7 +154,7 @@ def guard_sweep(args) -> int:
         rec = json.loads(path.read_text())
         changed = False
         for att in rec["attachments"]:
-            if att.get("trade_secret_marked"):
+            if att.get("trade_secret_marked") or att.get("withheld"):
                 continue
             reason = guard.before_download(att["name"], rec.get("description"))
             review = None
@@ -363,7 +369,7 @@ def fingerprint(args) -> int:
         rec = json.loads(path.read_text())
         changed = False
         for att in rec["attachments"]:
-            if att.get("trade_secret_marked") or "bytes" not in att or "sha256" in att:
+            if att.get("trade_secret_marked") or att.get("withheld") or "bytes" not in att or "sha256" in att:
                 continue
             try:
                 data = fetcher.get(att["url"], max_bytes=MAX_ATTACHMENT_BYTES)

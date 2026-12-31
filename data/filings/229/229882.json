@@ -2,14 +2,12 @@
   "attachments": [
     {
       "attachment_id": 111003,
-      "bytes": 79823,
-      "fetched": "2026-12-28T18:33:31+00:00",
       "name": "november_2026_psc_-_heat_psc_report.zip",
-      "sha256": "28dc631ed5fb2ffa4b50db8fdcd2113028bb97ebc4e6320aa597b7ff49ec438d",
-      "text": "zip (3 read)",
-      "text_file": "data/text/229/229882/111003.txt",
+      "personal_details": true,
+      "text": "not stored: list of private people (names, account numbers or income)",
       "trade_secret_marked": false,
-      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229882/111003"
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229882/111003",
+      "withheld": "list of private people (names, account numbers or income)"
     }
   ],
   "company": "HEAT",

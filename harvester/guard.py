@@ -12,6 +12,14 @@ the public version:
 4. its text: a [BEGIN TRADE SECRET] ... [END TRADE SECRET] passage that still
    holds words or figures (in a public version those passages are blanked)
 
+One more check is not about trade secrets: a file whose text is a list of
+private people (a table with columns such as account holder, account number,
+case ID, client household or household income, followed by rows of figures)
+is held back too, even when the Commission posted it publicly. Assistance
+program reports (docket 12897) carry such lists. Added Dec 31, 2026 (Paul:
+"Pull them back."). The file stays listed with a link to the Commission's
+page; only its text is not kept or searched.
+
 Each check returns a short reason, or None. A held-back file is listed in the
 record with the reason, and its text, size and fingerprint are not stored.
 """
@@ -170,6 +178,44 @@ def _page_heads(text: str, pages: int = 3) -> list[str]:
     return heads
 
 
+# --- lists of private people ---------------------------------------------------
+
+PERSONAL_REASON = "list of private people (names, account numbers or income)"
+
+_PERSONAL_COLUMNS = {
+    "account": r"account\s*(?:holder|number|no\.?|#)|acct\s*(?:no|#|number)",
+    "case": r"case\s*(?:id|no\.?|number|#)|caseid",
+    "client": (r"client\s*(?:hh|household|name)|clienthh|customer\s*name|recipient|"
+               r"applicant\s*name"),
+    "income": r"household\s*income|\bincome\b",
+    "ident": r"\bssn\b|social\s*security|date\s*of\s*birth|\bdob\b",
+    "contact": r"(?:home|street|mailing)\s*address|phone\s*(?:number|no)",
+    "county": r"\bcnty\s*name\b|\bcounty\b",
+    "award": r"household\s*award|award\s*amount|benefit\s*amount",
+}
+_PERSONAL_RX = {k: re.compile(v, re.I) for k, v in _PERSONAL_COLUMNS.items()}
+_PERSON_KEYS = {"account", "ident", "contact"}  # columns that point at one person
+
+
+def personal_list(text: str | None, min_rows: int = 5) -> bool:
+    """True when the text holds a table of private people: a header line naming
+    at least three kinds of personal column, one of them an account, an ID or
+    contact column, followed by at least min_rows rows that carry a number of
+    six or more digits. Case IDs, counties and amounts alone don't count."""
+    if not text:
+        return False
+    lines = text.splitlines()
+    for i, line in enumerate(lines):
+        if len(line) > 600:
+            continue
+        kinds = {k for k, rx in _PERSONAL_RX.items() if rx.search(line)}
+        if len(kinds) >= 3 and kinds & _PERSON_KEYS:
+            rows = [x for x in lines[i + 1:i + 40] if re.search(r"\d{6,}", x)]
+            if len(rows) >= min_rows:
+                return True
+    return False
+
+
 def text_reason(text: str | None) -> tuple[str | None, str | None]:
     """Returns (reason to hold the file back, reason to flag it for a person).
 
@@ -180,6 +226,8 @@ def text_reason(text: str | None) -> tuple[str | None, str | None]:
     """
     if not text:
         return None, None
+    if personal_list(text):
+        return PERSONAL_REASON, None
     public = bool(SAFE_RE.search(text[:FIRST_PAGES]))
     if not public and any(BANNER_RE.search(h) for h in _page_heads(text)):
         return "trade-secret banner at the top of the first pages", None

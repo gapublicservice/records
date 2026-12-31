@@ -50,6 +50,8 @@ def flags_for(rec: dict, day: str) -> list[str]:
     for att in rec.get("attachments", []):
         if att.get("trade_secret_marked"):
             out.append(f"attachment {att['attachment_id']} marked trade secret, not stored")
+        elif att.get("personal_details"):
+            out.append(f"attachment {att['attachment_id']} lists private people, text not stored")
         if att.get("review"):
             out.append(f"attachment {att['attachment_id']}: {att['review']}")
         if str(att.get("text", "")).startswith("download failed"):
