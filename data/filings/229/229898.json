@@ -1,0 +1,25 @@
+{
+  "attachments": [
+    {
+      "attachment_id": 111049,
+      "bytes": 225505,
+      "fetched": "2026-12-31T22:29:06+00:00",
+      "name": "Commissioner Hubbard letter to PSC Executive Secretary_DN 57062.pdf",
+      "sha256": "380fcec882294ea8707babe216e9cf7e758a3c0c4fea016d1cd299ed8978d6e5",
+      "text": "pdftotext",
+      "text_file": "data/text/229/229898/111049.txt",
+      "trade_secret_marked": false,
+      "url": "https://services.psc.ga.gov/api/v1/External/Public/Get/Document/DownloadFile/229898/111049"
+    }
+  ],
+  "company": "Commissioner Peter Hubbard",
+  "description": "Commissioner Peter Hubbard Letter",
+  "dockets": [
+    57062
+  ],
+  "document_id": 229898,
+  "filed_date": "2026-12-31",
+  "harvested": "2026-12-31",
+  "received_date": "2026-12-31",
+  "url": "https://psc.ga.gov/search/facts-document/?documentId=229898"
+}
