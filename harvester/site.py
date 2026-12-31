@@ -556,7 +556,7 @@ def text_note(by_docket) -> str:
             '<span id="textcount">the</span> filings Records has read, most of them on the 12 dockets listed below. '
             'On other dockets, most filings are matched only by title, filer and docket number. Put words in quotes to find an exact phrase.</p>'
             '<p>The text was read from each file by machine, and scanned pages can carry errors, '
-            'so check the filing itself before quoting it. Text from files marked as trade secret is never stored or searched.</p>'
+            'so check the filing itself before quoting it. Text from files marked as trade secret is never stored or searched. We also hold back lists of private people\'s details when our check finds them.</p>'
             f'<details><summary>The 12 dockets</summary><ul>{"".join(items)}</ul></details></div>')
 
 
