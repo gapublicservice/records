@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T22:09:40Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 28.8,
@@ -182,51 +182,71 @@
     },
     {
       "end": 289.5,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 278.0,
       "text": "Morning, Commissioners. Item C2 is docket number 55378, Georgia Power Company's 2023 Integrated Resource Plan update, consideration of deemed certified request of distributed energy resources customer-owned agreement."
     },
     {
       "end": 300.1,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 290.5,
       "text": "As approved by the Commission in the 2023 IRP update final order, the DCO program implemented through the DER customer-owned tariff was approved with modifications."
     },
     {
       "end": 312.8,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 301.0,
       "text": "Through the DCO1 tariff, Georgia Power will operate and control customer-owned new dispatchable DER located at customer premises, economically dispatch the resources to provide energy and capacity benefits to all customers."
     },
     {
       "end": 321.5,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 313.9,
       "text": "Under this program, Georgia Power will provide participating customers with a credit on their electric bills in exchange for the company's use of the customer's DER for economic dispatch."
     },
     {
       "end": 329.7,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 322.4,
       "text": "This credit will be based on the capacity and energy value of the participating customer's DER over the period during which they subscribe to the DCO1 program."
     },
     {
       "end": 340.5,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 330.7,
       "text": "Georgia Power and the Atlanta Falcons Football Club LLC have executed the first DCO agreement, the Atlanta Falcons Training Camp, the effectiveness of which is subject to the Commission's approval."
     },
     {
       "end": 356.5,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 341.4,
       "text": "The February 19th, 2026 filing, which included both public disclosure and trade secret copies of the agreement, the company requested that the DCO agreement be deemed certified because the Resources Customer-Owned participates in a program approved by the Commission in the 2023 IRP update final order."
     },
     {
       "end": 369.8,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 357.8,
       "text": "Consistent with the DER program offerings, DCO credit for this DCO agreement was calculated at 75% of the levelized net present value of the customer's DER to the system over the contract period."
     },
     {
       "end": 377.0,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 370.6,
       "text": "The total capacity value of this agreement is 1,280 kilowatts. Staff has reviewed the company's request and recommends approval."
     },
     {
       "end": 379.2,
+      "speaker": "Bobby Iseley",
+      "speaker_role": "Commission Staff",
       "start": 377.2,
       "text": "Please let me know if you have any questions."
     },
@@ -467,21 +487,29 @@
     },
     {
       "end": 849.0,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 840.7,
       "text": "Thank you, Mr. Haswell. I want to thank the team at Southern Company and Birmingham and all those that have worked on this over the many months and years."
     },
     {
       "end": 861.7,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 849.2,
       "text": "This is groundbreaking for Georgia customers, um, and I want to thank my colleagues for their support in the asset certification case, as well as the votes in 2025 to freeze Georgia Power rates."
     },
     {
       "end": 868.5,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 861.9,
       "text": "That was a primary indicator in this loan package. So thank you all very much. Great job."
     },
     {
       "end": 871.2,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 869.7,
       "text": "And with that, Energy Committee is adjourned."
     },

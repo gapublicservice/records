@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:51:10Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 24.5,
@@ -212,11 +212,15 @@
     },
     {
       "end": 299.9,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 293.7,
       "text": "Good morning, everybody. Call to order the Energy Committee today for August 13th, 2026."
     },
     {
       "end": 302.9,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 299.9,
       "text": "Turning to the consent agenda, item C1."
     },
@@ -507,81 +511,113 @@
     },
     {
       "end": 929.9,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 912.7,
       "text": "Good morning, Commissioners. Lindsay Williamson with Holland and Knight appearing on behalf of Liberty Utilities. The petition that's before you today is a request of a waiver of the company's tariff to allow the company to recover an alternative RTU amount over a period of more than 12 months as modified by the stipulation."
     },
     {
       "end": 939.5,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 930.9,
       "text": "The stipulation stems from the custom system integrity rider docket where the company agreed to target rates that were set at that time through 2030."
     },
     {
       "end": 951.4,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 940.6,
       "text": "Since then, the company had a higher than normal RTU. Rather than collecting 55.2 million as authorized by the 2025 GRAM, the company collected 50 million."
     },
     {
       "end": 959.8,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 952.4,
       "text": "The RTU is designed to reconcile differences between forecasted non-gas revenues and actual non-gas revenues."
     },
     {
       "end": 966.6,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 960.1,
       "text": "Had Liberty collected more than forecasted, so let's say they'd collected 60 million, it would result in a credit to the customers."
     },
     {
       "end": 974.1,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 966.8,
       "text": "Likewise, if Liberty collects less than projected, Liberty may recover that shortfall subject to the terms of the tariff and commission review."
     },
     {
       "end": 982.1,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 975.2,
       "text": "The RTU doesn't typically come before the Commission, Um, what brings it to the Commission today is because of that tariff waiver."
     },
     {
       "end": 994.0,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 983.0,
       "text": "Um, it's also important to note that the RTU mechanism is a protection for customers. So in the last 5 years, more often than not, the RTU has resulted in a credit to the customers."
     },
     {
       "end": 1003.2,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 995.2,
       "text": "This particular RTU was higher than past years. Staff did their due diligence, and the company and staff worked together to reach the stipulation before you."
     },
     {
       "end": 1012.3,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1004.6,
       "text": "What the company heard from many of you in their briefings is that the company would not be able to add this recovery on top of the target rates that were approved in the SIR docket."
     },
     {
       "end": 1019.0,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1013.0,
       "text": "Instead, the company has to find headroom by managing its GRAM costs, and that's what this stipulation does."
     },
     {
       "end": 1026.3,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1019.4,
       "text": "It creates a cap on the rates through 2030, with the only exception being an amendment for unforeseen and extraordinary circumstances."
     },
     {
       "end": 1046.2,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1027.4,
       "text": "Consistent with the SIR stipulation, If the non-R2U Graham increase and the R2U adjustment is greater than 5%, Liberty will continue um to operate under a uh ROE cut of 0.7% for the SIR investments during the years outlined in the Table 1 of the stipulation."
     },
     {
       "end": 1055.8,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1047.1,
       "text": "Um, Commissioner, to answer your questions— to answer the question you asked previously about Graham, um, whether the Commission continues Graham is up to the Commission."
     },
     {
       "end": 1061.9,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1055.8,
       "text": "Um, that said, That is for a rate case proceeding, and that is um not part of the RTU here."
     },
     {
       "end": 1064.7,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty Utilities",
       "start": 1062.5,
       "text": "Um but you had some other questions for me as well."
     },
@@ -812,106 +848,148 @@
     },
     {
       "end": 1463.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1443.1,
       "text": "Yes, I um would have raised this in the Energy Committee, but I didn't expect to receive a warm reception there. So I would like to raise one item, um and that is that we are moving- we are, as a commission, staff in particular, is evaluating some very large load contracts that are coming before this commission."
     },
     {
       "end": 1473.7,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1463.2,
       "text": "In fact, there's one that is publicly available where there's 32 times the size of that threshold. I'm not comfortable with just allowing staff to review this on their own."
     },
     {
       "end": 1488.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1474.8,
       "text": "I think that we as a commission should take a position on this, and so I've asked that staff object to, um, uh, the contract that is in front of us until we have sufficient financial guardrails in place."
     },
     {
       "end": 1504.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1488.2,
       "text": "And what I want to talk about is that the very rules passed by order of this commission in April 2025 They require long-dated contracts and early termination fees, and they give Georgia Power Company full discretion to decide these terms."
     },
     {
       "end": 1513.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1505.4,
       "text": "Now, we see what those terms are, and I do not believe that those provide sufficient financial guardrails to protect ratepayers."
     },
     {
       "end": 1524.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1513.9,
       "text": "So if there's a long-dated contract and it's terminated early, that early termination fee may only cover a portion of the fraction- a fraction of the cost incurred to serve that contract."
     },
     {
       "end": 1531.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1524.9,
       "text": "I'm told that if a contract is terminated early, one strategy is to find new customers to backfill that gap."
     },
     {
       "end": 1542.3,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1533.3,
       "text": "The contract that is before the Commission is more than 3,200 megawatts, and that's the equivalent of 3 cities of Atlanta's worth of power."
     },
     {
       "end": 1551.3,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1543.5,
       "text": "I don't know where we're gonna find 3 cities of Atlanta's worth of power customers to backfill a contract like that if it is terminated early."
     },
     {
       "end": 1558.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1552.0,
       "text": "So I see that there is uh a lack of protections there that I would like to see strengthened."
     },
     {
       "end": 1566.1,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1558.4,
       "text": "I also see that there are considerations for surety bonds or letters of credit um to financially backstop these."
     },
     {
       "end": 1572.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1566.1,
       "text": "The problem with the surety bond is that it can be- it is only paid if the claim is validated."
     },
     {
       "end": 1582.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1572.6,
       "text": "An insurance company is going to go after that surety bond. So there's a risk that we're taking on a huge cost that may not be borne by the customer."
     },
     {
       "end": 1596.8,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1583.0,
       "text": "A letter of credit would go a long way to that. That's a 1-to-1 collateral instead of a surety bond. But fundamentally, we don't know what the true cost of data centers should be paying is because we had a rate freeze in 2025."
     },
     {
       "end": 1608.8,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1596.9,
       "text": "So we didn't get the chance to do that deep dive on the costs that are incurred to serve these data centers and whether those revenues are sufficient to cover those costs and risks incurred."
     },
     {
       "end": 1620.5,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1609.8,
       "text": "Now, we have to trust that the power company is telling us that those costs are covered. Um, we have a follow-on RTP docket, um, to further investigate this."
     },
     {
       "end": 1628.5,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1620.5,
       "text": "I wasn't aware that there was already a technical conference that took place, so I didn't have a chance to have any input there. I'm concerned about this."
     },
     {
       "end": 1644.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1628.5,
       "text": "So I think it is incumbent on this commission to do our due diligence, to work with the power company, to work with the customer that is looking to serve this contract and other contracts of this magnitude, and we should have that say, not staff."
     },
     {
       "end": 1658.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1644.1,
       "text": "So that's why I'm asking staff to object so that we can buy time to examine this, to work with the parties, to see if this is in our interest and if the costs that are being incurred and the risks that are being incurred here are truly being borne by the customer."
     },
     {
       "end": 1672.3,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1658.4,
       "text": "And that's a concern that I have. So I'm asking the chairman to, uh, also, uh, direct the, the staff to, to order that objection so that we can have time to examine this."
     },
     {
       "end": 1680.6,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1672.4,
       "text": "I've read through this contract and others. I'm not sure if any of the other commissioners have, but it deserves scrutiny, and that's what I'm asking for."
     },
@@ -1557,66 +1635,92 @@
     },
     {
       "end": 2939.1,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 2928.2,
       "text": "Bob Sharer here on behalf of the Southern Environmental Law Center, and I want to also speak to this issue and to emphasize what Commissioner Hubbard said earlier about the termination provisions."
     },
     {
       "end": 2948.7,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 2939.3,
       "text": "So we learned last December that the termination provisions in these new large load contracts do not ensure that all the costs are recovered from that data center."
     },
     {
       "end": 2962.0,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 2949.3,
       "text": "The last we heard, it was 2 years of notice and 2 years of payments. And if you have a 15-year contract, that means you can leave 10 years of payments on other ratepayers."
     },
     {
       "end": 2975.4,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 2962.6,
       "text": "And that is not what I understood the commission's order to approve, uh, back in April of last year. And I don't think it's what the statements that have been made um publicly by the data centers and the power companies imply."
     },
     {
       "end": 2986.0,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 2976.0,
       "text": "Um and I'll say that if Georgia Power won't commit to take that risk on, or if this commission won't order them to, then that means that other customers are bearing the risk."
     },
     {
       "end": 3002.7,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 2987.8,
       "text": "And I I do want to say that in response to something mentioned earlier, that the the order in April expressly retained jurisdiction for the purpose of entering such further order or orders as the Commission may deem just and proper."
     },
     {
       "end": 3009.8,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3002.9,
       "text": "And so the Commission has retained the authority to amend these rules whenever it sees fit, and I think that this is one of those moments."
     },
     {
       "end": 3017.7,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3011.4,
       "text": "We're also thankful that staff is reviewing this and plans to object, but have concerns that, that uh Mr."
     },
     {
       "end": 3024.0,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3017.7,
       "text": "Bond mentioned. If Georgia Power makes certain changes that staff wouldn't object."
     },
     {
       "end": 3037.5,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3025.2,
       "text": "And the the procedure that's set in place now means there will be no time for the commissioners to review that. If Georgia Power agrees to whatever those terms are, the contract is approved tomorrow if staff doesn't object."
     },
     {
       "end": 3056.8,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3039.9,
       "text": "And we can see how this will play out in the future. If 3 gigawatts of load terminates and there are years of unpaid minimum bills billions of dollars of costs stranded, Georgia Power will come before this commission and say, we acted prudently with the information that we had at the time."
     },
     {
       "end": 3070.3,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3057.9,
       "text": "The commission staff reviewed it, it was approved automatically using the process that the commission put in place, and that would put the burden on us and the public to dispute that, to say- to protect our own bills."
     },
     {
       "end": 3078.6,
+      "speaker": "Bob Sharer",
+      "speaker_role": "lawyer for Southern Environmental Law Center",
       "start": 3070.3,
       "text": "But we have no transparency and no information right now when the decision is getting made to even be able to challenge that when we get there down the road."
     },
@@ -1837,36 +1941,50 @@
     },
     {
       "end": 3540.1,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3522.7,
       "text": "Thank you. Uh, yeah, I just kind of wanted to follow up with everything that's been said. And like uh Commissioner Johnson said, I think she sort of hit the nail on the head here, that I think there's a lot of information out there that has not been communicated appropriately and efficiently and and enough."
     },
     {
       "end": 3570.8,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3540.6,
       "text": "Uh but at the same time, I'll go back to what I said earlier. I I just want to thank staff, and I'm I'm not trying to tell them how to do their job or do their job for them, but in the many conversations I have had with them over this course of their their diligence due diligence on this contract, I do know that they are trying to get more out of OpenAI and more out of Georgia Power than, than even our- you know, this, this"
     },
     {
       "end": 3577.4,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3570.8,
       "text": "contract is different. And I know they're trying to get more out of it to get to the point if they're going to make a decision."
     },
     {
       "end": 3586.7,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3577.7,
       "text": "And I just want to go back. I think Mr. Bovee said it and others, and even in in his letter that we received this morning with among many others that, yes, we are reading."
     },
     {
       "end": 3594.6,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3588.0,
       "text": "It was brought up that, you know, that maybe 30 days is not enough time on on this contract of this size."
     },
     {
       "end": 3602.3,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3594.8,
       "text": "And and I have no problem if staff wants- needs more time on this. I'm sure that we can accommodate that."
     },
     {
       "end": 3610.3,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 3602.4,
       "text": "Uh this is not something that has to happen tomorrow, in my opinion. So if staff needs more time, I'm good with that."
     },

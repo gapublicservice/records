@@ -109,3 +109,23 @@ def test_names_with_inner_capitals():
     assert m and m.group(1) == "Christine McDonald"
     m = sn._SELF[0].search("My name is Pat O'Neal.")
     assert m and m.group(1) == "Pat O'Neal"
+
+
+def test_public_names_only_backed_commissioners_staff_lawyers():
+    def t(name, role, conf, why, text="word " * 20):
+        return {"start": 0, "end": 1, "name": name, "role": role, "confidence": conf, "why": why, "text": text}
+    assert sn.public_label(t("Nijah James", "Commission Staff", "high", ["self"]))["speaker"] == "Nijah James"
+    assert sn.public_label(t("Peter Hubbard", "Commissioner", "medium", ["called"]))["speaker_role"] == "Commissioner"
+    # a thank-you alone, a short turn, a carried name, a surname alone: not shown
+    assert sn.public_label(t("Peter Hubbard", "Commissioner", "medium", ["thanked"])) is None
+    assert sn.public_label(t("Peter Hubbard", "Commissioner", "medium", ["called"], "Thank you so much.")) is None
+    assert sn.public_label(t("Janey Chauvet", "Commission Staff", "low", ["carried from the same letter"])) is None
+    assert sn.public_label(t("Nancy Tyer", "Commission Staff", "high", ["called", "thanked", "surname only"])) is None
+    # members of the public and company speakers, even when they give their own name: never
+    assert sn.public_label(t("Pat Doe", "member of the public", "high", ["self", "as heard"],
+                             "My name is Pat Doe and I live in Decatur.")) is None
+    assert sn.public_label(t("Pat Doe", "for Atlanta Gas Light", "high", ["self", "as heard"],
+                             "I am Pat Doe, Senior Vice President of Operations for Atlanta Gas Light.")) is None
+    lab = sn.public_label(t("Lindsay Williamson", "for Holland", "high", ["self", "as heard"],
+                            "Good morning. Lindsay Williamson with Holland and Knight on behalf of, uh, Liberty Utilities. The rest."))
+    assert lab == {"speaker": "Lindsay Williamson", "speaker_role": "lawyer for Liberty Utilities"}

@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:15:30Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 9.8,
@@ -42,6 +42,8 @@
     },
     {
       "end": 56.0,
+      "speaker": "Maritza Rivera",
+      "speaker_role": "Commission Staff",
       "start": 44.2,
       "text": "Good morning, Commissioners. I'm Maritza Rivera from the GUFPA Department. Item C1, consideration of commission approval of signed consent agreements and resolution of the following GUFPA violations, that is A through M."
     },
@@ -112,16 +114,22 @@
     },
     {
       "end": 152.8,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 146.4,
       "text": "Good morning, Commissioners. Item C1 is docket num— well, my name is Erica Wilson. I'm in the Telecommunications Department."
     },
     {
       "end": 164.3,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 153.7,
       "text": "Thank you for that. You're welcome. Item C1 is docket number 57418, consideration of approval of interconnection agreement between AT&T Georgia and ComSouth Telenet LLC."
     },
     {
       "end": 166.9,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 164.3,
       "text": "Everything is in order. Staff recommends approval."
     },
@@ -1742,21 +1750,29 @@
     },
     {
       "end": 3348.8,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 3331.2,
       "text": "Good morning. Irma Ormeno from the Gas Unit. C1 is docket number 55356, 2024-2026, regulated provider of natural gas, consideration of SCANA Energy's 25th and 26th requests for Universal Service Fund disbursements."
     },
     {
       "end": 3361.5,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 3349.1,
       "text": "Pursuant to the consent order in this docket, the regulated provider filed the following disbursements: for USF um disbursements for Group 1 bad debt recovery."
     },
     {
       "end": 3375.3,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 3361.5,
       "text": "Excuse me. The 25th uh request for September 2026 included 8,620 Group 1 customers, and the 26th request for October 2026 included 8,556 Group 1 customers."
     },
     {
       "end": 3388.3,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 3375.7,
       "text": "For each request, the regulated provider filed a trade secret monthly customer count along with a notarized sworn statement to assist in verifying the number of Group 1 customers."
     },
@@ -1767,61 +1783,85 @@
     },
     {
       "end": 3412.7,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3402.6,
       "text": "Morning, Commissioners. I'm Tony Wackerly with the Natural Gas Unit. Item R1 is docket number 42315, 2019 Atlanta Gas Light Company's rate case, transaction audit."
     },
     {
       "end": 3426.8,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3413.3,
       "text": "Atlanta Gas Light Company's petition to modify tariff. Consideration of staff's recommendation. This is related to AGL's E1 tariff sheet for the Georgia Sustainable Environmental and Economic Development Program, or SEED, tariff."
     },
     {
       "end": 3438.3,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3427.9,
       "text": "On July 3rd, AGL provided the staff with documents with proposed changes to the SEED tariff. Additionally, AGL proposed a tariff sheet for a new Rule 8.1."
     },
     {
       "end": 3450.5,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3439.3,
       "text": "Staff began reviewing the draft documents. On July 22nd, AGL filed the original version. On July 29th, staff met or had a meeting with AGL to discuss the proposed tariff changes."
     },
     {
       "end": 3464.8,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3451.4,
       "text": "AGL stated the current SEERF only allows for construction of gas infrastructure for customers that want to utilize natural gas, not for customers that want to inject gas into AGL's system for RNG facilities."
     },
     {
       "end": 3476.4,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3466.1,
       "text": "AGL's revised language allows for the construction of gas infrastructure for RNG facilities, and the customer would pay the TS1 or TS2 transportation rates."
     },
     {
       "end": 3486.8,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3477.5,
       "text": "Likewise, Rule 8 allows for allowable investment calculation to determine a cost to serve for commercial customers wanting to utilize natural gas."
     },
     {
       "end": 3494.6,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3487.6,
       "text": "The new Rule 8.1 has language to address customers that need gas infrastructure to inject gas into AGL's system."
     },
     {
       "end": 3508.0,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3495.7,
       "text": "The staff had suggested uh edits to help clarify language. On September 3rd, AGL emailed the revised documents to the staff, and the staff found no material issues with the proposed changes."
     },
     {
       "end": 3522.2,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3508.4,
       "text": "On September 21st, AGL filed the revised documents. The proposed revisions to the C tariff and to the new Rule 8.1 has no negative impacts to the ratepayers or AGL's natural gas system."
     },
     {
       "end": 3530.1,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3522.9,
       "text": "The staff recommends approval of AGL's revisions to its C tariff and approval of the new Tariff Rule 8.1."
     },
     {
       "end": 3530.6,
+      "speaker": "Tony Wackerly",
+      "speaker_role": "Commission Staff",
       "start": 3530.1,
       "text": "Thank you."
     },

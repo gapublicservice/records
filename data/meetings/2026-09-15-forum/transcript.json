@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:35:48Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 6.4,
@@ -422,31 +422,43 @@
     },
     {
       "end": 918.1,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 911.3,
       "text": "Mr. Chairman, you know, number one, uh, the, the Public Service Commission does not make laws."
     },
     {
       "end": 927.7,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 918.6,
       "text": "We do set policy, but we do not make laws. And the basis for all of this coming forward comes out of the 1973 Territorial Rights Act."
     },
     {
       "end": 938.0,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 927.9,
       "text": "You heard Mr. Bond talk about Georgia Power. Public Service Commission, Public Service Commission, Georgia Power. There are 41 EMCs in the state of Georgia that we do not regulate."
     },
     {
       "end": 947.8,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 938.4,
       "text": "There are also municipal electric authorities. All that came under the Territorial Rights Act of 1973, and that's still the law today."
     },
     {
       "end": 957.0,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 948.2,
       "text": "What we do, and we do not solicit, we do not uh set where data centers- we do not ask data centers to come."
     },
     {
       "end": 969.6,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 957.0,
       "text": "That's local government. The local government, but under the Territory Rights Act, if they are a customer in a territory that belongs to Georgia Power, we we do have that responsibility to serve them."
     },

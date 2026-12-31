@@ -72,11 +72,11 @@ _WORD = r"[A-Z](?:'[A-Z])?[a-z]+(?:[A-Z][a-z]+)?"  # McDonald, O'Neal
 _NAME = rf"{_WORD}(?:[- ]{_WORD}){{0,2}}"
 _SELF = [
     re.compile(rf"\b(?:[Mm]y name is|[Tt]his is|I'm|I am)\s+({_NAME})"),
-    re.compile(rf"(?:^|[.!?]\s+)({_NAME} {_WORD}) (?:with|from|here (?:for|on behalf of)|on behalf of)\b"),
+    re.compile(rf"(?:^|(?<!Mr)(?<!Ms)(?<!Mrs)(?<!Dr)[.!?]\s+)({_NAME} {_WORD}) (?:with|from|here (?:for|on behalf of)|on behalf of)\b"),
 ]
 _TITLE = r"(?:Commissioner|Chairman|Vice[- ]Chairman|Director|Mr\.|Ms\.|Mrs\.|Miss|Dr\.)"
 _THANKS = re.compile(rf"^\W*(?:(?:All right|Okay|OK|Well)[.,]?\s+)?[Tt]hank(?:s| you),?\s+((?:{_TITLE}\s+)?{_NAME})\b")
-_CALL_END = re.compile(rf"(?:^|[.!?,]\s+|\b(?:and|morning|afternoon|ahead|please),?\s+)((?:{_TITLE}\s+)?{_NAME})"
+_CALL_END = re.compile(rf"(?:^|(?<!Mr)(?<!Ms)(?<!Mrs)(?<!Dr)[.!?,]\s+|\b(?:and|morning|afternoon|ahead|please),?\s+)((?:{_TITLE}\s+)?{_NAME})"
                        rf"(?:,\s*[a-z ]{{2,30}}(?:,\s*please)?)?[.?!]?\s*$")
 _GREETING = re.compile(r"^\W*(?:(?:Good )?(?:morning|afternoon)|Hello|Hi)\b[^.!?]{0,40}[.!?]?\s*", re.I)
 _ITEM_START = re.compile(r"^\W*(?:(?:Good )?(?:morning|afternoon)[^.!?]{0,30}[.!?,]\s*)?"
@@ -194,7 +194,7 @@ class Roster:
 
 
 def _sentences(text: str) -> list[str]:
-    return [x for x in re.split(r"(?<=[.!?])\s+", text.strip()) if x]
+    return [x for x in re.split(r"(?<!\bMr\.)(?<!\bMs\.)(?<!\bMrs\.)(?<!\bDr\.)(?<=[.!?])\s+", text.strip()) if x]
 
 
 _ORG = re.compile(r"\b(?:on behalf of|represent(?:ing|s)?|with|from)\s+(?:the\s+)?([A-Z][\w&.'-]*(?:\s+(?:[A-Z][\w&.'-]*|of|and|&))*)")
@@ -395,6 +395,53 @@ def sample_md(mid: str, named: list[dict]) -> str:
         lines.append(f"| {_clock(t['start'])} | {t['letter']} | {t['name'] or ''} | {t['role'] or ''} | "
                      f"{t['confidence']} | {', '.join(t['why'])} | {words} |")
     return "\n".join(lines) + "\n"
+
+
+# What may go on Records (Paul, Dec 30: names only for Commissioners, Commission Staff and
+# lawyers that something said in the room backs up; no names for members of the public).
+PUBLIC_MIN_WORDS = 12
+_LAWYER = re.compile(r"\b(?:counsel|attorney|attorneys|LLP|PLLC|law firm|Law Center|Law Group|Law Office|"
+                     r"Holland (?:and|&) Knight|Troutman|Alston (?:and|&) Bird|Eversheds|Gambrell|Balch)\b")
+_LAWYER_FOR = re.compile(r"\b(?:on behalf of|counsel for|representing)\s+(?:the\s+)?"
+                         r"([A-Z][\w&'-]*(?:\s+(?:[A-Z][\w&'-]*|of|and|&))*)")
+
+
+def public_label(t: dict) -> dict | None:
+    """The name and role a turn may carry on Records, or None. Only a name that something said in
+    the room backs up: high confidence (the person gives their own name, or two different clues
+    agree), or medium (thanked or called on by name) on a turn of at least PUBLIC_MIN_WORDS words.
+    Never a name carried by voice, an agenda listing alone, or an either-or."""
+    name, role, conf = t.get("name"), t.get("role") or "", t.get("confidence")
+    why = t.get("why", [])
+    if not name or " or " in name or "carried from the same letter" in why:
+        return None
+    # A thank-you alone often lands on the wrong voice, so a medium name needs to have been
+    # called on by name, on a turn long enough to be that person's own words.
+    if not (conf == "high" or (conf == "medium" and "called" in why
+                               and len(t["text"].split()) >= PUBLIC_MIN_WORDS)):
+        return None
+    if ({"surname only", "first name only"} & set(why)) and not ({"self", "agenda"} & set(why)):
+        return None
+    if role == "Commissioner":
+        return {"speaker": name, "speaker_role": "Commissioner"}
+    if role == "Commission Staff":
+        return {"speaker": name, "speaker_role": "Commission Staff"}
+    if "self" in t.get("why", []):
+        head = re.sub(r",?\s+(?:uh|um|Uh|Um),?(?=\s)", "", " ".join(_sentences(t["text"])[:3]))
+        if _LAWYER.search(head):
+            m = _LAWYER_FOR.search(head)
+            return {"speaker": name, "speaker_role": "lawyer for " + m.group(1).strip() if m else "lawyer"}
+    return None
+
+
+def public_turns(named: list[dict]) -> list[dict]:
+    """Each turn that may carry a name on Records: start, end, speaker, speaker_role."""
+    out = []
+    for t in named:
+        lab = public_label(t)
+        if lab:
+            out.append({"start": t["start"], "end": t["end"], **lab})
+    return out
 
 
 def main(argv=None) -> int:

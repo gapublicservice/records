@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:31:31Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 7.4,
@@ -47,11 +47,15 @@
     },
     {
       "end": 88.9,
+      "speaker": "Tonika Starks",
+      "speaker_role": "Commission Staff",
       "start": 72.0,
       "text": "Good morning, uh, Tonika Starks. Item R1, it's docket number 44669, Telecommunication Relay Service Generic Docket, Hearing Aid Distribution Program Provider, consideration of staff's request for the commission approval to issue an RFP for a hearing aid provider."
     },
     {
       "end": 95.5,
+      "speaker": "Tonika Starks",
+      "speaker_role": "Commission Staff",
       "start": 89.1,
       "text": "As discussed in last Telecom Committee meeting, staff recommends the following dates for the RFP, which is listed in your backup."
     },
@@ -92,26 +96,36 @@
     },
     {
       "end": 156.8,
+      "speaker": "Arni Parikh",
+      "speaker_role": "Commission Staff",
       "start": 146.9,
       "text": "Good morning, Commissioners. My name is Arnie Parikh. Item R2 is docket 44280, Georgia Power's request for approval of nuclear upgrades tariff."
     },
     {
       "end": 164.3,
+      "speaker": "Arni Parikh",
+      "speaker_role": "Commission Staff",
       "start": 157.0,
       "text": "NU1 is a voluntary program for large load customers to subscribe to zero emission credits from additional nuclear generation."
     },
     {
       "end": 175.8,
+      "speaker": "Arni Parikh",
+      "speaker_role": "Commission Staff",
       "start": 164.4,
       "text": "Customers pay an upfront contribution and monthly charges for environmental attributes only. Subscription revenues help offset upgrade costs and reduce pressure on base rates for all customers."
     },
     {
       "end": 189.8,
+      "speaker": "Arni Parikh",
+      "speaker_role": "Commission Staff",
       "start": 176.1,
       "text": "Staff finds the tariff reasonable, protective of non-participants, and in the public interest, and recommends approval contingent on the Hatch Unit 1 and 2 upgrades in, in docket 56002 and 56003."
     },
     {
       "end": 190.5,
+      "speaker": "Arni Parikh",
+      "speaker_role": "Commission Staff",
       "start": 190.0,
       "text": "Thank you."
     },
@@ -232,31 +246,43 @@
     },
     {
       "end": 327.7,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 305.8,
       "text": "Good morning. Benjamin Deitchman with the Commission staff. Uh, this is the second part of uh that similar issue. Um, it's docket number 56002, Georgia Power Company's 2025 Integrated Resource Plan, and docket number 56003, Georgia Power Company's 2025 application for the certification, decertification, and amended demand-side management plan."
     },
     {
       "end": 336.9,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 328.2,
       "text": "Georgia Power Company's application for approval of the 2026 plan hatch. Uh, Units 1 through 2 nuclear extended power upgrades."
     },
     {
       "end": 349.6,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 337.3,
       "text": "Uh, on September 21st, 2026, pursuant to the order adopting stipulation in Georgia Power Company's 2025 Integrated Resource Plan, Georgia Power submitted to the Commission this application."
     },
     {
       "end": 365.0,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 349.9,
       "text": "The proposed plan will eventually add 49 megawatts of additional capacity at the existing Plant Hatch nuclear units and leverages carbon-free energy customer subscriptions and benefits from the Inflation Reduction Act for the benefit of all customers."
     },
     {
       "end": 372.9,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 365.7,
       "text": "Um, staff recommends Commission approve the Plant Hatch 1 and 2 nuclear project."
     },
     {
       "end": 376.2,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 372.9,
       "text": "Um, that's- y'all have just voted for the tariff."
     },

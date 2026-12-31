@@ -41,8 +41,10 @@ from .run import DATA, now_utc, save_json
 MEETINGS = DATA / "meetings"
 CHANNEL = "https://www.youtube.com/@GeorgiaPSC/streams"
 NOTE = ("Unofficial machine transcript, made by speech-to-text from the Commission's "
-        "video. It will contain mistakes, and speakers are not identified. Check any "
-        "quote against the video at its time mark.")
+        "video. It will contain mistakes. A speaker is named only for Commissioners, "
+        "Commission Staff and lawyers, and only where something said in the room shows who "
+        "it is; a name covers only the lines that carry it. Check any quote and any name "
+        "against the video at its time mark.")
 
 # Titles as the channel has posted them since 2018, in many spellings: "PSC Administrative
 # Session 11-17-2026", "PSC Administrative Session - 07.06.2021", "Administrative Session 4-2-2024",
@@ -228,6 +230,31 @@ def _check(mid: str, meta: dict, tr: dict) -> str | None:
     return None
 
 
+def add_speakers(mid: str, meta: dict, tr: dict, segs: list[dict]) -> int:
+    """Put a name on the lines of a turn that tools/speaker_names.py backs for Records: only
+    Commissioners, Commission Staff and lawyers, only where something said in the room shows who
+    it is (Paul, Dec 30, 2026). Only "speaker" and "speaker_role" are stored: no speaker letters,
+    no confidence, and never a member of the public."""
+    import importlib.util
+    path = Path(__file__).resolve().parent.parent / "tools" / "speaker_names.py"
+    if not path.exists() or not any("speaker" in s for s in tr.get("segments") or []):
+        return 0
+    spec = importlib.util.spec_from_file_location("speaker_names", path)
+    sn = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sn)
+    agendas_file = DATA / "index" / "agendas.json"
+    agendas = json.loads(agendas_file.read_text()) if agendas_file.exists() else {}
+    public = sn.public_turns(sn.name_turns(tr, str(meta.get("date") or mid[:10]), agendas))
+    n = 0
+    for s in segs:
+        for p in public:
+            if p["start"] - 0.05 <= s["start"] < p["end"]:
+                s["speaker"], s["speaker_role"] = p["speaker"], p["speaker_role"]
+                n += 1
+                break
+    return n
+
+
 def take(zpath: Path, replace: bool = False) -> list[str]:
     """Copy checked meetings from a zip made by tools/transcribe_meetings.py."""
     import zipfile
@@ -261,6 +288,7 @@ def take(zpath: Path, replace: bool = False) -> list[str]:
         clean_tr["note"] = NOTE
         clean_tr["segments"] = [{"start": round(float(s["start"]), 1), "end": round(float(s["end"]), 1),
                                  "text": s["text"].strip()} for s in tr["segments"] if s["text"].strip()]
+        add_speakers(mid, meta, tr, clean_tr["segments"])
         save_json(MEETINGS / mid / "meta.json", clean_meta)
         save_json(MEETINGS / mid / "transcript.json", clean_tr)
         taken.append(mid)

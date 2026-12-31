@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:57:02Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 15.4,
@@ -22,11 +22,15 @@
     },
     {
       "end": 41.0,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 34.5,
       "text": "Good morning, everyone. Call to get— call to order the Energy Committee for Tuesday, June 16th, 2026."
     },
     {
       "end": 44.1,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 41.0,
       "text": "We have one item on the regular agenda, item R1."
     },
@@ -537,11 +541,15 @@
     },
     {
       "end": 1710.2,
+      "speaker": "Leon Bowles",
+      "speaker_role": "Commission Staff",
       "start": 1694.3,
       "text": "Good morning. R1 is docket 56628- Um, consideration of, of order admitting certificates of authority to remove conditions included in docket number 6329 and replace with the filing of cost allocation manuals."
     },
     {
       "end": 1713.7,
+      "speaker": "Leon Bowles",
+      "speaker_role": "Commission Staff",
       "start": 1710.6,
       "text": "Um, this was discussed on Thursday and we recommend approval."
     },

@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T22:12:57Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 1.4,
@@ -157,11 +157,15 @@
     },
     {
       "end": 188.4,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 181.4,
       "text": "Good morning. Calling the Energy Committee to order for Thursday, February 12th, 2026. There are 2 items on the consent agenda."
     },
     {
       "end": 191.2,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 188.8,
       "text": "Item C1. Good morning."
     },

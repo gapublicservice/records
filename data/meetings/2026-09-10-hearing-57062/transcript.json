@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:36:42Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 6.6,
@@ -72,6 +72,8 @@
     },
     {
       "end": 102.3,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 97.8,
       "text": "My name is Najah James. I'm a utility engineer for the Georgia Public Service Commission."
     },
@@ -307,101 +309,141 @@
     },
     {
       "end": 344.7,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 337.1,
       "text": "Good morning, Commissioners. My name is Najah James, and I'm a utility engineer for the Public Service Commission in the natural gas unit."
     },
     {
       "end": 356.4,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 345.3,
       "text": "The gas supply plan consists of gas supply storage and transportation options utilized by Liberty Distribution Company to meet the requirements of its firm customers."
     },
     {
       "end": 370.0,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 357.5,
       "text": "The gas supply plan was established in 1994 by the General Assembly. The annual plan ensures that the local distribution company's forecast meets the needs of its firm customers on a design day."
     },
     {
       "end": 383.0,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 371.9,
       "text": "On June 1st, 2026, Liberty filed its design day forecast. The forecast is developed by first determining the design day using the coldest day on record since 1984."
     },
     {
       "end": 401.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 384.2,
       "text": "The company then determines the demand associated with the design day. Liberty uses a regression model. The variables for the regression model include the heating degree day, previous day's gas consumption, month and day of the week variables, and the HDD step factor."
     },
     {
       "end": 412.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 401.8,
       "text": "The HDD step factor minimizes under-forecasting at higher HDDs. The regression model estimates the gas usage of firm customers."
     },
     {
       "end": 422.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 412.4,
       "text": "The model also uses statistical tools to test the forecasting process and outputs. Then the reserve margin is added to adjust for the margin of error."
     },
     {
       "end": 440.3,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 423.5,
       "text": "On July 6th, 2026, Liberty filed its gas supply plan. It includes the previous year's peak day throughput, the design day forecast for the forward-looking plan year, the portfolio of assets, and the proposed adjustment factors for recovering purchase gas costs."
     },
     {
       "end": 453.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 441.6,
       "text": "On August 27th, Liberty filed- Liberty revised Exhibits 3 and 4. During staff's review process, we prepared for and participated in meetings with Liberty in advance of the filings."
     },
     {
       "end": 465.3,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 453.5,
       "text": "Thoroughly reviewed the filing and reviewed the design-day forecast and gas supply plan. In addition, we analyzed the petition, the pre-file testimony, the exhibits, and the minimum filing requirements."
     },
     {
       "end": 476.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 466.2,
       "text": "We developed and issued data requests, reviewed the responses, met with the company to explore the potential for a settlement, and negotiated the stipulation that we are now asking you to approve."
     },
     {
       "end": 488.4,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 477.2,
       "text": "I will now discuss the sections of the stipulation. Section 1 requires Liberty to modify its proposed purchase gas adjustment factor effective October 1st, 2026."
     },
     {
       "end": 500.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 489.1,
       "text": "It will include the imbalance adjustment for projected over- or under-recovery from the previous year. Section 1 also addresses the timing of the upcoming PGA factors."
     },
     {
       "end": 507.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 500.6,
       "text": "The parties jointly request that the Commission direct Liberty to file PGA factors near to the date they become effective."
     },
     {
       "end": 521.8,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 507.8,
       "text": "Pursuant OCGA 46-2-26.5. Section 2 requires the company to continue monthly and quarterly filings of gas costs and recovery positions for this plan year."
     },
     {
       "end": 533.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 522.8,
       "text": "Section 3 requires Liberty to file its design-day forecast and methodology for the 2027-2028 gas supply plan no later than June 1st, 2026."
     },
     {
       "end": 544.0,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 533.8,
       "text": "Liberty shall also file its gas supply plan no later than July 1st, 2027. Section 4 addresses the design-day forecast methodology."
     },
     {
       "end": 552.9,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 544.4,
       "text": "Unless the parties agree or Commission orders, the array of assets within this plan shall be deemed sufficient to meet the forecast based on heating degree days."
     },
     {
       "end": 569.5,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 553.6,
       "text": "For the 2027-2028 gas supply plan, Liberty will file using HDDs. Section 7 provides for an extension of the current performance-based rate program with the existing monthly reporting requirements through September 30th, 2027."
     },
     {
       "end": 575.0,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 571.8,
       "text": "Mr. Young will address the remaining sections of the proposed stipulation."
     },

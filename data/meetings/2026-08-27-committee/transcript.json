@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:45:14Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 17.4,
@@ -22,6 +22,8 @@
     },
     {
       "end": 33.6,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 27.6,
       "text": "Thank you, Vice Chairman. We will call to order the Facilities Protection Committee, please, and item C1."
     },
@@ -52,21 +54,29 @@
     },
     {
       "end": 69.1,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 61.6,
       "text": "Good morning, everyone. We, uh, move to open telecommunications agenda, agenda, starting with item C1."
     },
     {
       "end": 80.5,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 69.8,
       "text": "Item C1 is docket number 57265, consideration application from Brightspeed Fiber Services for certificate of authority to construct and operate telephone line plant and system."
     },
     {
       "end": 87.2,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 80.5,
       "text": "Everything is in order and staff recommends approval. Any questions, comments on C1? We go to C2."
     },
     {
       "end": 98.5,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 88.0,
       "text": "Item C2 is docket number 57271, consideration of the application of Laing at LEC LLC for certificate of authority to provide facilities-based and resold competitive local exchange services."
     },
@@ -247,41 +257,57 @@
     },
     {
       "end": 416.4,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 402.8,
       "text": "Item C2 is docket number 56181, Georgia Power supplemental application for the certification of the CARES 2023 utility-scale renewable power purchase agreements, consideration of staff's recommendation."
     },
     {
       "end": 438.9,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 416.9,
       "text": "On July 31st, 2026, the Commission public interest advocacy staff and Georgia Power Company filed a stipulation as a resolution to the company's supplemental application for the certification of the Clean and Renewable Energy Subscription CARES 2023 utility-scale renewable power purchase agreements."
     },
     {
       "end": 447.7,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 439.3,
       "text": "On August 24th, 2026, the parties also filed a joint proposed order. There were no other parties that intervened in this docket."
     },
     {
       "end": 466.9,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 448.4,
       "text": "The stipulation between PIA staff and Georgia Power was signed on July 29th, 2026, which recommends approval of the certification of 2 reserve list PPAs with Amber Meadows Solar LLC and Shortleaf Solar LLC for a total of 385 megawatts."
     },
     {
       "end": 480.0,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 467.7,
       "text": "These resources will be utilized to meet the needs identified through the 2022 Integrated Resource Plan and collectively provide energy capacity, environmental attributes, and electrical products."
     },
     {
       "end": 503.4,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 480.6,
       "text": "The stipulation consistent with the Commission's July 29, 2022 IRP final order in docket number 44160 sets the company's levelized additional sum at $4 per kWh for the term of the CARES 2023 utility scale reserve list PPAs, which is a nominal amount of 1,540,000 per year."
     },
     {
       "end": 515.0,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 503.9,
       "text": "If a PPA terminates earlier than expected or a project does not reached commercial operation, the additional sum associated with the terminated PPA will cease to be collected."
     },
     {
       "end": 520.1,
+      "speaker": "Jamie Barber",
+      "speaker_role": "Commission Staff",
       "start": 515.6,
       "text": "Staff recommends approval of the stipulation between Georgia Power and PIA Stout."
     },
@@ -1022,26 +1048,36 @@
     },
     {
       "end": 1897.4,
+      "speaker": "Robert Highsmith",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 1888.5,
       "text": "Good morning, Madam Chairman and Commissioners. Robert Highsmith with Holland and Knight on behalf of, uh, Atlanta Gas Light Company. Only here, Madam Chairman, to thank the staff for its work on the project."
     },
     {
       "end": 1909.8,
+      "speaker": "Robert Highsmith",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 1897.4,
       "text": "We support the staff's, uh, uh, recommendation, uh, to approve the these projects, uh, and, and, uh, in the dividing it, uh, Commissioner Hubbard, between, uh, an Econ 1 recovery and USF funding, uh, as Mr."
     },
     {
       "end": 1919.1,
+      "speaker": "Robert Highsmith",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 1909.8,
       "text": "Wackerly and Ms. Chauvet explained. Uh, and I also, uh, Mr. Chairman, wanted to make sure the commission knew that we had with us Mike Giles of the Georgia Poultry Federation."
     },
     {
       "end": 1935.2,
+      "speaker": "Robert Highsmith",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 1919.3,
       "text": "Uh, as, as you know, Mr. Chairman, as everybody knows, the poultry industry is one of our largest and most important, uh, agriculture industries in the state, and these projects, uh, are supporting uh some 50 new uh uh poultry houses uh uh spread out among around 15 farms."
     },
     {
       "end": 1949.7,
+      "speaker": "Robert Highsmith",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 1935.2,
       "text": "Uh and I'd be remiss, Mr. Chairman, if I didn't uh acknowledge uh Mr. uh Mr. Giles, who of course has been with Georgia Poultry Federation and known to many of us uh uh for decades and is now the and now leads that very important agricultural uh trade organization."
     },

@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:32:51Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 22.2,
@@ -127,6 +127,8 @@
     },
     {
       "end": 197.1,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 193.9,
       "text": "Great, we'll call to order the Facilities Protection Committee. Item C1, please."
     },
@@ -177,6 +179,8 @@
     },
     {
       "end": 261.7,
+      "speaker": "Ruth Somuah",
+      "speaker_role": "Commission Staff",
       "start": 260.1,
       "text": "My name is Ruth Somuah."
     },
@@ -247,6 +251,8 @@
     },
     {
       "end": 389.7,
+      "speaker": "Arni Parikh",
+      "speaker_role": "Commission Staff",
       "start": 388.3,
       "text": "My name is Arnie Parikh."
     },
@@ -872,56 +878,78 @@
     },
     {
       "end": 1563.3,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1556.2,
       "text": "Okay, item D1. Um, what I'd like to bring forward for consideration- I'll give you some background."
     },
     {
       "end": 1576.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1563.3,
       "text": "This is a motion regarding utility deposit requirements. So Georgia Power's current deposit requirement structure presents a barrier for many residential customers, including those with low credit scores or limited payment histories."
     },
     {
       "end": 1586.8,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1577.0,
       "text": "And the company may require residential customers to pay a security deposit equal to up to 2 times the average monthly bill at the residence, which for some could be 500 or more."
     },
     {
       "end": 1609.8,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1588.9,
       "text": "For customers enrolled in the Prepay program, no deposit is required, but if they would like to go to a different tariff where there are other options and and uh uh uh programs available to them, they're not able to do that if they can't uh escape this trap of having to be able to get past that upfront large lump sum payment."
     },
     {
       "end": 1622.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1611.2,
       "text": "There's also a lot of more disconnections with prepaid customers, higher effective costs due to transaction fees, and just fewer options for arrearage management or payment plans."
     },
     {
       "end": 1636.6,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1622.8,
       "text": "So this is a barrier. And what I would like to do is move that Georgia Power Company be required to offer residential customers the option to pay any assessed security deposit in 12 equal monthly installments."
     },
     {
       "end": 1645.4,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1636.7,
       "text": "Installment option shall be available to new customers and to customers transitioning from the prepaid program to to traditional postpaid service."
     },
     {
       "end": 1665.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1646.4,
       "text": "Customers electing this option shall not be required to pay the full deposit up front. Additionally, Georgia Power shall offer alternative forms of deposit satisfaction, such as third-party guarantees, letters of credit, automatic bank draft enrollment, etc., consistent with the best practice approaches used in other states."
     },
     {
       "end": 1671.7,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1665.6,
       "text": "Furthermore, Georgia Power shall evaluate options for deposit exemptions for low-income customers."
     },
     {
       "end": 1693.9,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1671.7,
       "text": "So there's a requirement here to offer alternatives and then also to evaluate further options. In conclusion, these measures help ensure that customers are not structurally trapped in the prepaid program due to an inability to pay large upfront deposits, while allowing Georgia Power to maintain adequate protections against bad debt risk and cost shifting."
     },
     {
       "end": 1695.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 1694.4,
       "text": "That's the motion."
     },

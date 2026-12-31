@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:21:31Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 22.1,
@@ -52,11 +52,15 @@
     },
     {
       "end": 79.8,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 71.6,
       "text": "Good morning, everyone. Uh, we will now open the proposed uh agenda for telecommunications."
     },
     {
       "end": 81.7,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 80.7,
       "text": "Item C1."
     },
@@ -102,61 +106,85 @@
     },
     {
       "end": 160.5,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 140.3,
       "text": "My name is Erica Wilson. I am a telecommunications analyst. R1 is docket number 27825, consideration of the petition by Cobb County Board of Commissioners to implement— excuse me— the abbreviated N11 dialing code 311 for non-emergency government services in Cobb County, Georgia."
     },
     {
       "end": 178.5,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 161.1,
       "text": "In its order dated September 18th, 2008, the Georgia Public Service Commission approved assignment of the abbreviated dialing code 311 to Cobb County for use to provide access to the county's non-emergency government services through customer service- through its customer service center."
     },
     {
       "end": 193.1,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 179.6,
       "text": "The order further provided that Cobb County shall be allowed 6 months to implement its 311 service. On November 10th, 2008, Coppe County filed a letter requesting a 12-month extension to implement its 311 service."
     },
     {
       "end": 207.7,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 194.2,
       "text": "Coppe County was unable to meet the March 18th, 2009 implementation deadline due to financial setbacks, in turn delaying the projected date for implementation of the 311 service."
     },
     {
       "end": 215.3,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 208.5,
       "text": "On December 2nd, 2008 administrative session, the Commission adopted staff's recommendation to grant the extension."
     },
     {
       "end": 227.1,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 216.9,
       "text": "On October 13th, 2009, Cobb County requested another extension, noting financial hardships due to flood damages to the call center and slow economic recovery."
     },
     {
       "end": 236.3,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 227.6,
       "text": "Commission staff acknowledged the hardship and determined that an extension from the Commission was not required, as 311 was already in service as required by the approval order."
     },
     {
       "end": 245.8,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 236.9,
       "text": "Cobb County was informed to continue to notify in writing the Commission staff of its progress in placing the 311 dialing code- excuse me- into service."
     },
     {
       "end": 267.5,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 247.2,
       "text": "On October 22nd, 2006, Cobb County filed a letter noting full implementation of the 311 service by Cobb County government, consistent with the September 18th, 2008 order, additionally noting that back on July 28th, 2026, Cobb County government approved funding for staffing the 311 call center."
     },
     {
       "end": 277.3,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 267.9,
       "text": "And are now ready to implement the 311 service to citizens of Cobb County, Georgia. The anticipated launch date of the customer service call center is January 7th, 2027."
     },
     {
       "end": 288.4,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 278.1,
       "text": "Staff recommends that Commission approve Cobb County's request to implement the abbreviated N1 dialing code 311 for non-emergency government services in Cobb County, Georgia."
     },
     {
       "end": 299.8,
+      "speaker": "Erica Wilson",
+      "speaker_role": "Commission Staff",
       "start": 289.0,
       "text": "Excuse me. Additionally, Cobb County shall notify in writing the Commission staff upon approval I'm sorry, upon full implementation of the 311 call center."
     },
@@ -222,6 +250,8 @@
     },
     {
       "end": 394.7,
+      "speaker": "Jason Shaw",
+      "speaker_role": "Commissioner",
       "start": 386.2,
       "text": "All right, Commissioner Wise is out. I'll, uh, handle Energy. We'll start with C1 on the consent agenda."
     },
@@ -282,26 +312,36 @@
     },
     {
       "end": 496.1,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 481.7,
       "text": "Good morning, Commissioners. My name is Irma Ormeno from the gas, um, unit. C3 is docket number Item 5.72060, 2027-2029, regulated provider of natural gas."
     },
     {
       "end": 505.2,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 496.7,
       "text": "Consideration of staff's recommendation to issue a request for proposal for the selection of the regulated provider for the upcoming term."
     },
     {
       "end": 521.9,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 506.1,
       "text": "In light of the current regulated provider term coming to an end on August 31st, 2027, staff is bringing before the Commission a request for proposal to select a new regulated provider for the 2027-2029 term."
     },
     {
       "end": 532.4,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 524.0,
       "text": "Pursuant to the timeline on the RFP, the deadline to submit bids to staff will be January 20th, 2027, by 4:00 PM."
     },
     {
       "end": 539.1,
+      "speaker": "Irma Ormeno",
+      "speaker_role": "Commission Staff",
       "start": 532.5,
       "text": "The Commission will be selecting a new regulated provider by no later than May 2027. Staff recommends approval."
     },

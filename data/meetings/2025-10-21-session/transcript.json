@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T22:20:32Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 1.6,
@@ -117,21 +117,29 @@
     },
     {
       "end": 176.8,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 170.8,
       "text": "Good morning, Chairman, Commissioners. Item R2 is docket number 32235, generic proceeding document, House Bill 168."
     },
     {
       "end": 193.5,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 176.9,
       "text": "It's consideration of issuance of request for proposals. Item A is to conduct agreed-upon procedures, deviations on one or more contributors to the Universal Access Fund, and B is to conduct the fund procedures engagements on one or more applications for disbursements from the Universal Access Fund."
     },
     {
       "end": 203.9,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 194.1,
       "text": "Um, just wanted to point out we made uh corrected two dates in the procurement timetable. Uh, both RFPs now correctly state that they will be issued today, October 21st."
     },
     {
       "end": 214.5,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 204.4,
       "text": "Uh, the deadline for receipt of proposals is still November 20th, and then the proposal award will be, uh, at administrative session on December 7th."
     },

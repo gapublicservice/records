@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T22:06:17Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 1.2,
@@ -102,16 +102,22 @@
     },
     {
       "end": 171.2,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 146.8,
       "text": "Uh, what I wanted to know was, uh, for the customer-identified resource, um, program there, my understanding is— and this is a clarification question— uh, you know, in the July 31st, 2025 order, uh, adopting the stipulation, there was the target of the 1,000 megawatts of, uh, utility-scale solar resources that was gonna go into the CARES program."
     },
     {
       "end": 179.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 171.4,
       "text": "My understanding is that the CARES program has a cap of 2,100 megawatts, and it's fully subscribed right now."
     },
     {
       "end": 189.0,
+      "speaker": "Peter Hubbard",
+      "speaker_role": "Commissioner",
       "start": 179.0,
       "text": "So the question is whether or not that cap has been raised above the 2,100 megawatts for the CARES program as a result of the customer-identified resource."
     },
@@ -297,31 +303,43 @@
     },
     {
       "end": 453.8,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 441.6,
       "text": "I've been privileged to serve on this commission for over 23 years. Never have I ever objected to staff attending meetings, but I do today."
     },
     {
       "end": 474.2,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 454.6,
       "text": "As I described earlier this year that I would not be attending the NARUC in Minneapolis, Minnesota, And I would not be voting for any revenues, no matter where they come from, to support staff going to Minneapolis, Minnesota."
     },
     {
       "end": 483.7,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 475.4,
       "text": "Number one, I'm concerned about the safety. There's been so much obstruction."
     },
     {
       "end": 493.0,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 483.7,
       "text": "And anyway, I, I, I I heard the governor, I heard the mayor of Minneapolis."
     },
     {
       "end": 510.0,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 493.0,
       "text": "They, they, they talked as if they weren't a part of America. And for that reason, and that reason only, is that I will vote against the funding from any revenue source for staff to go to Minneapolis, Minnesota."
     },
     {
       "end": 511.3,
+      "speaker": "Lauren \"Bubba\" McDonald",
+      "speaker_role": "Commissioner",
       "start": 510.4,
       "text": "Mr. Chairman, thank you."
     },

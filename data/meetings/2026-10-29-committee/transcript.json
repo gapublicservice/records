@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:23:56Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 35.8,
@@ -37,6 +37,8 @@
     },
     {
       "end": 84.2,
+      "speaker": "Maritza Rivera",
+      "speaker_role": "Commission Staff",
       "start": 72.5,
       "text": "Good morning, Commissioners. My name is Maritza Rivera from the GUFPA department. Uh, C1, consideration of Commission approval of signed consent agreements and resolution of the following GUFPA violations, that is A through J."
     },
@@ -52,36 +54,50 @@
     },
     {
       "end": 110.7,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 101.5,
       "text": "Good morning. Alicia McBride from Electric. C1A, docket number 57408, Carol EMC application for financing authority."
     },
     {
       "end": 131.2,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 111.0,
       "text": "Carry EMC filed a request on October 15th, 2026, seeking to obtain a $25 million long-term loan from CFC to support Phase 3 of a fiber-to-the-home broadband buildout that supports access to high-speed internet service for Carry EMC's members with a 31-year term."
     },
     {
       "end": 137.9,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 131.7,
       "text": "Carry EMC is in Carrollton, Georgia, and serves over 44,000 customers in 7 counties."
     },
     {
       "end": 146.8,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 139.4,
       "text": "C1B, docket number 57420, Excelsior EMC, application for financing authority."
     },
     {
       "end": 158.8,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 147.4,
       "text": "On October 21st, 2026, Excelsior EMC filed a request in the amount of $80,205,000 from RUS with a term of 35 years."
     },
     {
       "end": 169.7,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 159.1,
       "text": "The purpose of the loan is to finance the construction of distribution facilities. Excelsior EMC is in Metro Georgia and serves over 18,000 customers in 8 counties."
     },
     {
       "end": 171.4,
+      "speaker": "Alicia McBride",
+      "speaker_role": "Commission Staff",
       "start": 170.1,
       "text": "Staff recommends approval."
     },

@@ -1186,9 +1186,17 @@ TRANSCRIPT_LAG = ("New administrative sessions and committee meetings are transc
                   "the one to rely on.")
 TRANSCRIPT_NOTE = ("<strong>This is an unofficial transcript, made by a machine from the Commission's "
                    "video.</strong> It is not a Commission record. It will have mistakes, including in "
-                   "names, numbers and docket numbers, and it does not say who is speaking. Before you "
-                   "quote it, check the words against the video at the time mark: each time mark "
-                   "opens the video at that moment.")
+                   "names, numbers and docket numbers, and most of it does not say who is speaking. Before "
+                   "you quote it, check the words against the "
+                   "video at the time mark: each time mark opens the video at that moment.")
+# Paul, Dec 30, 2026: names only for Commissioners, Commission Staff and lawyers, where the room backs them.
+SPEAKER_NOTE = ("<strong>Names on this page.</strong> A paragraph starts with a name only for a Commissioner, a member of Commission Staff or a "
+                "lawyer, and only when something said in the room shows who it is: the person gives their "
+                "own name, or they are called on by name and then speak, or two such signs agree (for "
+                "example, the agenda lists them for the item and the Chairman thanks them by name). Nobody "
+                "else gets a name, including members of the public, even when they say their name. A name covers only its own paragraph; a paragraph with "
+                "no name may be anyone, including the person named just before it. Check the speaker "
+                "against the video too.")
 
 
 def _clock(sec: float) -> str:
@@ -1214,17 +1222,33 @@ def transcript_link(ev: dict, by_day: dict, up: str = "") -> str:
 
 def transcript_paras(segs: list[dict], gap: float = 50.0) -> list[tuple[float, str]]:
     """Segments joined into paragraphs of about a minute, each with its start time."""
-    out, start, buf = [], None, []
+    return [(t, txt) for t, txt, _who, _role in transcript_blocks(segs, gap)]
+
+
+def transcript_blocks(segs: list[dict], gap: float = 50.0) -> list[tuple[float, str, str | None, str | None]]:
+    """Paragraphs of about a minute, each with its start time and, where the lines carry one, the
+    speaker's name and role. A change of named speaker always starts a new paragraph."""
+    out, start, buf, who, role = [], None, [], None, None
     for s in segs:
+        sw = s.get("speaker")
+        if buf and sw != who:
+            out.append((start or 0, " ".join(buf), who, role))
+            start, buf = None, []
         if start is None:
-            start = s["start"]
+            start, who, role = s["start"], sw, s.get("speaker_role")
         buf.append(s["text"])
         if s["end"] - start >= gap and s["text"].rstrip().endswith((".", "?", "!")):
-            out.append((start, " ".join(buf)))
+            out.append((start, " ".join(buf), who, role))
             start, buf = None, []
     if buf:
-        out.append((start or 0, " ".join(buf)))
+        out.append((start or 0, " ".join(buf), who, role))
     return out
+
+
+def _who(name: str | None, role: str | None) -> str:
+    if not name:
+        return ""
+    return f'<b class="tr-who">{e(name)}</b> <span class="tr-role">({e(role or "")})</span>: '
 
 
 def transcript_page(m: dict, ev_url: str | None, agendas: dict, known=None) -> str:
@@ -1236,15 +1260,18 @@ def transcript_page(m: dict, ev_url: str | None, agendas: dict, known=None) -> s
         agenda = f' <a href="../../agenda/{e(agenda_slug(ev_url))}/">The agenda</a>.'
     elif ev_url:
         agenda = f' <a href="{e(ev_url)}">The Commission\'s page for this meeting</a>.'
+    segs = m.get("segments") or []
+    named = any(s.get("speaker") for s in segs)
     paras = "".join(
-        f'<p class="tr-p"><a class="mono tr-t" href="{e(_yt_at(src, t))}" title="Open the video at {_clock(t)}">{_clock(t)}</a> {e(txt)}</p>'
-        for t, txt in transcript_paras(m.get("segments") or []))
+        f'<p class="tr-p{" tr-named" if who else ""}"><a class="mono tr-t" href="{e(_yt_at(src, t))}" title="Open the video at {_clock(t)}">{_clock(t)}</a> {_who(who, role)}{e(txt)}</p>'
+        for t, txt, who, role in transcript_blocks(segs))
     length = f" The video runs {_clock(m['duration'])}." if m.get("duration") else ""
     return f"""<div class="kicker"><a href="../../calendar.html">Commission calendar</a> · <a href="../../transcripts.html">Transcripts</a></div>
 <h1>{e(kind)}, {e(f"{d:%b} {d.day}, {d.year}")}: unofficial transcript</h1>
 <p class="lede"><a href="{e(src)}">The Commission's video of this meeting</a>.{agenda}{e(length)}</p>
 {official.transcript_official(m, ev_url, agendas, known)}
 <div class="note">{TRANSCRIPT_NOTE}</div>
+{f'<div class="note">{SPEAKER_NOTE}</div>' if named else ""}
 <p class="copied"><b>Transcribed {e(_when(m.get("made")))}.</b> {e(TRANSCRIPT_LAG)}</p>
 <p class="muted">Made with {e(m.get("model") or "speech-to-text")} from the video's sound. The text and the fingerprint of the sound it was made from are in <a href="https://github.com/gapublicservice/records/tree/main/data/meetings/{e(m["id"])}">the public data</a>.</p>
 <div class="transcript">{paras or '<p class="muted">No speech was found in this video.</p>'}</div>"""

@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T22:14:43Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 31.0,
@@ -117,31 +117,43 @@
     },
     {
       "end": 176.5,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 164.9,
       "text": "Good morning. Item R3 is docket number 44280, Georgia Power Company's storm damage cost recovery application, consideration of staff's proposed procedural and scheduling order."
     },
     {
       "end": 187.7,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 177.3,
       "text": "Uh, on February 17th, 2026, Georgia Power will file its application and direct testimony for adjustment for the recovery of under-recovered storm damage."
     },
     {
       "end": 201.4,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 188.4,
       "text": "Uh, on April 17th, the Commission PIA staff and intervenors will file their direct testimony. On April 30th, uh, Georgia Power Company can file rebuttal testimony."
     },
     {
       "end": 214.6,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 202.0,
       "text": "Uh, May 13th, beginning at 9:30 AM, the Commission will convene its hearing in this docket, and that will continue to after scheduled committee meetings on May 14th, if necessary."
     },
     {
       "end": 232.1,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 215.1,
       "text": "Briefs and proposed orders are due May 20th. Uh, then at the regularly scheduled Energy Committee meeting on May 28th, the Commission will hear from parties, and then at the same special administrative session, the Commission can render a final decision in this proceeding."
     },
     {
       "end": 237.0,
+      "speaker": "Ben Deitchman",
+      "speaker_role": "Commission Staff",
       "start": 232.5,
       "text": "Um, staff recommends approval of the proposed procedural and scheduling order."
     },

@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:54:13Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 28.1,
@@ -42,21 +42,29 @@
     },
     {
       "end": 89.5,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 73.2,
       "text": "Yes, thank you, Commissioner Hubbard. I just have some uh really general questions around these Um, do we keep any trended data on these violations in terms of um the types of folks?"
     },
     {
       "end": 96.0,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 89.6,
       "text": "Are there repeat offenders? How how do we uh take a look at this?"
     },
     {
       "end": 105.0,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 96.1,
       "text": "And then is there any mitigation strategy or training or, you know, uh recommendations provided?"
     },
     {
       "end": 125.9,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 105.8,
       "text": "Particularly, my my primary concern and interest around this is some of the really small, smaller businesses, or, you know, kind of mom-and-pop shops that uh continue to have some of these violations, maybe just out of not knowing procedure, or— um"
     },
@@ -217,6 +225,8 @@
     },
     {
       "end": 339.8,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 332.8,
       "text": "Call the Energy Committee to order for Thursday, July 16th. We have one item on the consent agenda, item C1."
     },

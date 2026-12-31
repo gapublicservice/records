@@ -420,3 +420,13 @@ class MacScriptRedo(unittest.TestCase):
             tm.redo_pending("k", None, "small.en", "aai", have)
             tm.redo_pending("k", None, "small.en", "aai", have)
         self.assertEqual(sorted(done), sorted(have))  # each once
+
+
+def test_transcript_blocks_start_a_paragraph_at_each_named_speaker():
+    from harvester import site
+    segs = [{"start": 0, "end": 2, "text": "Item R1."}, {"start": 2, "end": 4, "text": "Staff recommends approval.",
+            "speaker": "Janey Chauvet", "speaker_role": "Commission Staff"},
+            {"start": 4, "end": 5, "text": "Any questions?"}]
+    got = site.transcript_blocks(segs)
+    assert [(b[1], b[2]) for b in got] == [("Item R1.", None), ("Staff recommends approval.", "Janey Chauvet"),
+                                          ("Any questions?", None)]

@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T22:21:01Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 7.3,
@@ -177,16 +177,22 @@
     },
     {
       "end": 282.3,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 273.4,
       "text": "Item R2 is docket number 32235, generic proceeding to implement House Bill 168. This consideration of issuance of 2 requests for proposals."
     },
     {
       "end": 295.6,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 282.3,
       "text": "Uh, Item A is to conduct agreed-upon procedures, engagements on one or more contributors to the Universal Access Fund, and Item B is to conduct agreed-upon procedures on one or more applications for disbursements through Universal Access Fund."
     },
     {
       "end": 299.4,
+      "speaker": "Patrick Reinhardt",
+      "speaker_role": "Commission Staff",
       "start": 296.2,
       "text": "Um, everything's in order. Staff recommends, uh, this should be issued."
     },

@@ -212,6 +212,8 @@ details summary{cursor:pointer;margin:4px 0 8px}
 .tr-p{margin:0 0 .9rem;line-height:1.6}
 .tr-t{display:inline-block;min-width:4.2rem;margin-right:.4rem;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
 .tr-t:hover,.tr-t:focus{color:var(--ink);border-bottom-color:var(--amber)}
+.tr-who{font-weight:600}
+.tr-role{color:var(--muted)}
 /* Docket pages: how to comment, and the official record (Nov 25, 2026) */
 .comment-box{border:1.5px solid var(--ink);padding:14px 18px;margin:22px 0;max-width:820px}
 .comment-box h2{margin-top:0}

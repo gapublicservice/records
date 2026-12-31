@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:09:21Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 11.7,
@@ -47,6 +47,8 @@
     },
     {
       "end": 113.2,
+      "speaker": "Maritza Rivera",
+      "speaker_role": "Commission Staff",
       "start": 100.2,
       "text": "Good morning, Commissioners. My name is Maritza Rivera from the GUFPA Department. Consideration of Commission approval of signed consent agreements in resolution of the following GUFPA violations, that is A through P."
     },
@@ -92,6 +94,8 @@
     },
     {
       "end": 178.2,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 164.8,
       "text": "Good morning, Commissioners. Uh, we have nothing on the telecom agenda today, so I'm gonna go ahead and push you back to work and get some on that telecom agenda."
     },
@@ -527,16 +531,22 @@
     },
     {
       "end": 901.8,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 891.9,
       "text": "Morning, Commissioners. Lindsay Williamson with Holland and Knight on behalf of Liberty. Uh, you can't do a proper comparison because this won't go into service until 2030."
     },
     {
       "end": 914.0,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 902.0,
       "text": "Um, as to the question about reliability, it is always more reliable for the utility to have its own capacity than to rely on a third party to deliver gas to its customers."
     },
     {
       "end": 922.3,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 915.8,
       "text": "It also would provide a more diverse portfolio as well and open different opportunities because there's a different receipt point as well."
     },
@@ -712,51 +722,71 @@
     },
     {
       "end": 1307.3,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1294.7,
       "text": "Item R4 is docket 41559, Atlanta Gas Light Econ 1 2027 tariff, consideration of staff's recommendation to approve the annual economic development rider."
     },
     {
       "end": 1316.1,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1309.4,
       "text": "I'm sorry, one second. Okay."
     },
     {
       "end": 1326.3,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1316.2,
       "text": "On October 10th, 2017, the commission approved Atlanta Gas Light Company's Econ 1 tariff as part of efficiency changes to its customer growth initiatives."
     },
     {
       "end": 1337.9,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1326.8,
       "text": "The Econ 1 tariff was approved for large economic development projects with economic development parameters based on customer class, capital investment, new jobs created, and new gas load."
     },
     {
       "end": 1355.2,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1338.6,
       "text": "The current annual limit is 25 million per year. Per the order, by October 1st of each year, the company must file a petition with the commission to support an adjustment to the Econ 1 rider rate to become effective the following January 1st."
     },
     {
       "end": 1364.9,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1355.8,
       "text": "Atlanta Gas Light will also file with the Commission a quarterly report 45 days after the end of each quarter. AGL did make this filing on October 1st as required."
     },
     {
       "end": 1378.2,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1365.2,
       "text": "The filing contained detailed analysis of the forecasted revenue requirement using criteria in the company's tariff and the cumulative cumulative balance of over- or under-recoveries from prior ECON1 rate-effective periods."
     },
     {
       "end": 1388.9,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1378.6,
       "text": "The company is proposing a monthly surcharge in the amounts of $0.12 for residential customers, $0.36 for G11 customers, and $3 for G12 customers."
     },
     {
       "end": 1398.7,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1389.2,
       "text": "To be effective January 1st, January 2027. Staff has reviewed the petition and in the course of our due diligence issued data requests."
     },
     {
       "end": 1407.4,
+      "speaker": "Janey Chauvet",
+      "speaker_role": "Commission Staff",
       "start": 1398.7,
       "text": "The company provided responses, and staff recommends approval of the 2027 Econ 1 rider with the effective date of January 1st, 2027."
     },
@@ -1222,71 +1252,99 @@
     },
     {
       "end": 2368.1,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2360.5,
       "text": "Good morning, Commissioners. R7 is docket number 57460, Liberty Utilities proposed PSO."
     },
     {
       "end": 2377.0,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2368.8,
       "text": "The PSO provides the legal citations for a rate case. It also lists the team members for the public interest advocacy staff and the advisory staff."
     },
     {
       "end": 2386.8,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2378.6,
       "text": "It also lists the hearing schedule and filing dates. Friday, October 1st, 2027, Liberty shall file its general rate case."
     },
     {
       "end": 2397.3,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2388.0,
       "text": "Tuesday, January 25th, 2028, through Thursday, January 27th, 2028, the Commission will convene the hearings on the company's direct testimony."
     },
     {
       "end": 2406.6,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2398.6,
       "text": "Thursday, February 10th, 2028, the PIA staff and intervenors shall pre-file their testimony."
     },
     {
       "end": 2418.6,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2408.2,
       "text": "Monday, February 21st, 2028 through Wednesday, February 23rd, the commission will proceed to hear direct testimony from the PIA staff and intervenors."
     },
     {
       "end": 2433.3,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2420.6,
       "text": "Wednesday, March 1st, Liberty may file rebuttal testimony. Tuesday, March 14th through Wednesday, March 15th, 2028, hearing will continue or proceed concerning the company's rebuttal testimony."
     },
     {
       "end": 2444.8,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2434.6,
       "text": "Wednesday, March 22nd, all recommendations, briefs, and proposed orders are due. Tuesday, March 28th, the Commission will hold a special Energy Committee."
     },
     {
       "end": 2455.3,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2445.7,
       "text": "Thursday, March 30th, the Commission will hold a special administrative session. Part 2 discusses intervention and hearing procedures."
     },
     {
       "end": 2464.5,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2456.1,
       "text": "Part 3 discusses legal authority. Part 4 discusses issues involved, and it's minimum issues involved."
     },
     {
       "end": 2473.1,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2465.6,
       "text": "And also, you could recommend changes to- you could make additions to our issues before Tuesday. That could be if there's any concerns."
     },
     {
       "end": 2480.5,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2474.0,
       "text": "Part 4 discusses alternative form regulation- I mean, Part 5 discusses alternative form regulation."
     },
     {
       "end": 2488.7,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2481.0,
       "text": "Part 6 discusses the rights of the parties, and Part 7 discusses specialized testimony. That's the cost of our consultants."
     },
     {
       "end": 2491.9,
+      "speaker": "Nancy Tyer",
+      "speaker_role": "Commission Staff",
       "start": 2489.7,
       "text": "The staff recommends approval of the PSO."
     },
@@ -1367,21 +1425,29 @@
     },
     {
       "end": 2689.3,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 2680.8,
       "text": "Morning, Commissioners. Uh Lindsay Williamson with Holland and Knight, again appearing on behalf of Liberty. Um, so your question was to have they executed a contract already?"
     },
     {
       "end": 2696.1,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 2689.4,
       "text": "Yeah. Um, so they- they currently would fall under an 8.60 tariff."
     },
     {
       "end": 2702.4,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 2696.2,
       "text": "Um, there is also pending before the Commission another tariff revision. But they are ready to execute a contract."
     },
     {
       "end": 2703.1,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Liberty",
       "start": 2702.8,
       "text": "Okay."
     },

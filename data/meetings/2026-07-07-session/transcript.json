@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-12T00:01:15Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 13.9,
@@ -52,31 +52,43 @@
     },
     {
       "end": 86.6,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 76.8,
       "text": "Good morning, commissioners. Item R1 is docket number 29309, docket number 30 DOCKET NO."
     },
     {
       "end": 98.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 86.7,
       "text": "41159. Consideration of staff's recommendation to grant the petitions to amend the Meriwether Countywide Safety Plan, the associated certificates, and waiver of the hearing requirements."
     },
     {
       "end": 105.0,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 99.0,
       "text": "AGO, Liberty, and Grantville have filed an amended joint petition to amend the Meriwether Countywide Safety Plan."
     },
     {
       "end": 115.9,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 105.6,
       "text": "Per the petition, the amendment will divide unserved and unassigned areas so that new customers will be able to receive service in a timelier manner and as grant billed to the CWSP."
     },
     {
       "end": 126.2,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 117.1,
       "text": "AGL and Liberty have also filed an amend- filed to amend their certificates to conform their boundaries with the safety-based boundaries requested in the CWSP."
     },
     {
       "end": 139.1,
+      "speaker": "Nijah James",
+      "speaker_role": "Commission Staff",
       "start": 127.0,
       "text": "Both will be providing the same distribution service they have- they are currently certificated to provide. Staff recommends that the Commission grant the amendment to the CWSP certificates and waivers of the associated hearing requirements."
     },
@@ -662,11 +674,15 @@
     },
     {
       "end": 1183.4,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer",
       "start": 1174.3,
       "text": "Good morning, Commissioners. Lindsay Williamson with Holland and Knight. Um, as has been stated, the USF statute and the rules do not call for an economic analysis."
     },
     {
       "end": 1193.2,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer",
       "start": 1183.4,
       "text": "The purpose of the USF is for otherwise uneconomic projects, um, and I think to the extent the Commission is going to require-"
     },
@@ -1002,21 +1018,29 @@
     },
     {
       "end": 1790.4,
+      "speaker": "Rob Trokey",
+      "speaker_role": "Commission Staff",
       "start": 1784.1,
       "text": "Morning, Chairman, Commissioners. Item R3 is docket number 57171."
     },
     {
       "end": 1800.5,
+      "speaker": "Rob Trokey",
+      "speaker_role": "Commission Staff",
       "start": 1790.8,
       "text": "This is consideration of staff's proposed procedural scheduling order for the RTP revenue credit and cost allocation methodology proceeding."
     },
     {
       "end": 1813.6,
+      "speaker": "Rob Trokey",
+      "speaker_role": "Commission Staff",
       "start": 1801.5,
       "text": "Um, as discussed in Energy Committee last week, um, and in the revised, um, backup, um, staff is recommending approval of the proposed order."
     },
     {
       "end": 1815.9,
+      "speaker": "Rob Trokey",
+      "speaker_role": "Commission Staff",
       "start": 1814.0,
       "text": "I would be happy to answer any questions."
     },

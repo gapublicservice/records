@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:52:30Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 25.6,
@@ -62,6 +62,8 @@
     },
     {
       "end": 108.7,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 101.3,
       "text": "Good morning, Commissioners. We will now open the telecommunications proposed Senate agenda item C1."
     },
@@ -132,26 +134,36 @@
     },
     {
       "end": 197.4,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 189.6,
       "text": "Good morning. Call together the Energy Committee for Thursday, July 30th, 2026. On the consent agenda, item C1."
     },
     {
       "end": 205.1,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 197.8,
       "text": "Good morning. C1, docket number 57264, Greystone Power application for financing authority."
     },
     {
       "end": 215.1,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 205.4,
       "text": "Greystone Power has requested a 285,700,000 $21,000 RUS Treasury loan with a term of up to 30 years."
     },
     {
       "end": 226.9,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 215.2,
       "text": "The loan is for the purpose of a 4-year construction work plan. Greystone Power is in Hiram, Georgia, with services over 134,000 customers in 8 counties."
     },
     {
       "end": 233.4,
+      "speaker": "Tricia Pridemore",
+      "speaker_role": "Commissioner",
       "start": 227.2,
       "text": "Staff recommends approval. Questions or comments on C1?"
     },
@@ -337,6 +349,8 @@
     },
     {
       "end": 632.5,
+      "speaker": "Alicia M. Johnson",
+      "speaker_role": "Commissioner",
       "start": 605.5,
       "text": "Is um there a mechanism in place to periodically revisit whether the uh DDDC-based fixed uh charge recovery remains the most equitable and efficient way to allocate capacity costs relative to any other alternatives, such as minimal bills or more heavy uh uh rate design, volumetric rate design."
     },

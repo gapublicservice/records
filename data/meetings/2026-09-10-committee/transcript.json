@@ -3,7 +3,7 @@
   "language": "en",
   "made": "2026-12-11T21:37:29Z",
   "model": "AssemblyAI assemblyai-stt-3-7",
-  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes, and speakers are not identified. Check any quote against the video at its time mark.",
+  "note": "Unofficial machine transcript, made by speech-to-text from the Commission's video. It will contain mistakes. A speaker is named only for Commissioners, Commission Staff and lawyers, and only where something said in the room shows who it is; a name covers only the lines that carry it. Check any quote and any name against the video at its time mark.",
   "segments": [
     {
       "end": 25.6,
@@ -697,11 +697,15 @@
     },
     {
       "end": 1037.8,
+      "speaker": "Erin Connolly",
+      "speaker_role": "lawyer for Verizon",
       "start": 1029.1,
       "text": "Good morning, Commissioners. My name is Erin Connolly, and I am in-house counsel for Verizon. Thank you for your time to address this complaint. I'll be brief because the facts and the law here are straightforward."
     },
     {
       "end": 1044.7,
+      "speaker": "Erin Connolly",
+      "speaker_role": "lawyer for Verizon",
       "start": 1038.2,
       "text": "The dispute arises from a reimbursement agreement signed in July 2025 between Verizon and Eskandari Dynasty."
     },
@@ -1327,21 +1331,29 @@
     },
     {
       "end": 2023.0,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 2016.7,
       "text": "Good morning, Commissioners. Lindsay Williamson with Holland and Knight appearing on behalf of Atlanta Gas Light Company. The company has worked with Ms."
     },
     {
       "end": 2038.8,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 2023.0,
       "text": "Etheridge on this matter for uh quite a while, and there is no error in her billing. Um, we have explained to her that the DDDC calculation is based on the prior year's usage, and so her DDC at the time she moved in would have been based on the prior owner's year."
     },
     {
       "end": 2049.9,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 2038.9,
       "text": "As a courtesy, the company went ahead and moved up her DDC to assist. Um, there are no errors in it, and so she is still responsible for those bills, but we are happy to continue talking with her."
     },
     {
       "end": 2051.9,
+      "speaker": "Lindsay Williamson",
+      "speaker_role": "lawyer for Atlanta Gas Light Company",
       "start": 2049.9,
       "text": "We've also been working with commission staff as well."
     },
